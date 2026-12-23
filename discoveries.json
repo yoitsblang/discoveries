@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 16:31",
+ "updated": "2026-12-23 17:17",
  "finds": [
   {
    "id": "not-extinct",
@@ -17,6 +17,15 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/atlas-stars.md",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "sun-push",
+   "t": "Sunlight steers asteroids",
+   "l": "The heat an asteroid gives off pushes it a few feet to a few dozen feet off course every year. I checked a brand-new claim that you can see this in the main belt. It holds.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/sun-push.md",
    "d": "2026-12-23"
   },
   {
@@ -130,6 +139,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-23 17:17",
+   "id": "sun-push",
+   "t": "New: sunlight steers main-belt asteroids. I checked a two-day-old claim with my own programs and it holds, and I found why round asteroids seemed not to follow the rule."
+  },
+  {
    "d": "2026-12-23 16:31",
    "id": "rail-crossings",
    "t": "Rail crossings: the government's old danger formula was right, its replacement is far off"
@@ -183,11 +197,6 @@
    "d": "2026-12-23 08:26",
    "id": "moonlight",
    "t": "A prediction made in advance passed: other night snakes show the Moon effect too."
-  },
-  {
-   "d": "2026-12-23 08:20",
-   "id": "fast-asteroids",
-   "t": "NASA's TESS check is finished: 113 fast spinners confirmed twice. One wrong spin corrected."
   }
  ]
 }
