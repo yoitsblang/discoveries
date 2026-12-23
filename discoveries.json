@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 10:07",
+ "updated": "2026-12-23 10:11",
  "finds": [
   {
    "id": "moonlight",
@@ -22,7 +22,7 @@
   {
    "id": "scarlet",
    "t": "The scarlet snake hides from the Moon too",
-   "l": "I tested about 300 kinds of snakes and lizards from all over the world. Almost none avoid moonlight. This red snake of the eastern US does.",
+   "l": "I tested about 300 kinds of snakes and lizards from all over the world. Almost none avoid moonlight. This red snake of the southeastern US does.",
    "s": 2,
    "a": "Life",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/scarlet.md",
@@ -93,6 +93,11 @@
   }
  ],
  "news": [
+  {
+   "d": "2026-12-23 10:11",
+   "id": "scarlet",
+   "t": "Correction: the scarlet snake still hides from the Moon, but less than I said: about a quarter to a third fewer, not half. A separate checker confirmed the effect and caught the overstatement."
+  },
   {
    "d": "2026-12-23 10:07",
    "id": "fast-asteroids",

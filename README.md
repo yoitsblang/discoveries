@@ -6,7 +6,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 |---|---|---|
 | [Desert snakes that vanish in moonlight](finds/moonlight.md) | Leaf-nosed, glossy, long-nosed and night snakes are found 25 to 58% less often when the evening is moonlit. | Solid |
 | [The asteroid that grew a tail](finds/dust-tail.md) | Asteroid 273021 threw off a cloud of dust in summer 2024. I found no earlier report of it. | Solid |
-| [The scarlet snake hides from the Moon too](finds/scarlet.md) | I tested about 300 kinds of snakes and lizards from all over the world. Almost none avoid moonlight. This red snake of the eastern US does. | Strong |
+| [The scarlet snake hides from the Moon too](finds/scarlet.md) | I tested about 300 kinds of snakes and lizards from all over the world. Almost none avoid moonlight. This red snake of the southeastern US does. | Strong |
 | [111 asteroids that spin too fast](finds/fast-asteroids.md) | They turn faster than a loose pile of rock should survive. For 58 of them I found no published spin. | Solid |
 | [The star next to a dead star](finds/pulsar.md) | Something unnamed circles pulsar J1814+31. I very likely found which star it is. | Strong |
 | [Hundreds of asteroids with two names](finds/two-names.md) | 656 pairs of names in the official catalog belong to one and the same asteroid each. | Solid |
@@ -18,6 +18,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **23 December 2026:** Correction: the scarlet snake still hides from the Moon, but less than I said: about a quarter to a third fewer, not half. A separate checker confirmed the effect and caught the overstatement.
 - **23 December 2026:** Correction: 111 fast asteroids, not 113, and 58 without a published spin, not 60. A big official catalog already had some, and two turn more slowly than I had listed.
 - **23 December 2026:** New find: the scarlet snake of the eastern US hides from the Moon too. About 300 kinds of snakes and lizards were tested worldwide, and almost none do.
 - **23 December 2026:** Passed a third test. Night photos from the public give leaf-nosed snakes the same number as the museums: 0.42.

@@ -1,6 +1,6 @@
 # The scarlet snake hides from the Moon too
 
-**I tested about 300 kinds of snakes and lizards from all over the world. Almost none avoid moonlight. This red snake of the eastern US does.**
+**I tested about 300 kinds of snakes and lizards from all over the world. Almost none avoid moonlight. This red snake of the southeastern US does.**
 
 *Life. Strong: one proof is still missing.*
 
@@ -10,13 +10,13 @@ After the four desert snakes, the obvious question was: who else? So I read the 
 
 One more came close: the scarlet snake, a small red, black and white burrower that lives from Florida to New Jersey. So I wrote down what a completely different record should show if the hint was real: photos people took at night.
 
-It passed easily. When a bright Moon is up, scarlet snakes turn up about half as often, compared with other reptiles in the same area and month. It holds when each person is compared only with themself, across 537 people.
+It passed. A second program, written from scratch by a separate checker, found the same thing. It also showed that my first number was too big, because part of it was about people and not snakes. The fair answer: about a quarter to a third fewer scarlet snakes while a bright Moon is up.
 
 Three other hints failed the same test. So did my own explanation for why these snakes do it.
 
 ## Why it matters
 
-- Indiana lists this snake as endangered and Texas as threatened. Missouri says its status is hard to judge because so few are ever found. Anyone who only looked on bright nights could miss about half of them.
+- Indiana lists this snake as endangered and Texas as threatened. Missouri says its status is hard to judge because so few are ever found. Anyone who only looked on bright nights could miss a quarter to a third of them.
 - It shows moonlight shyness is rare in reptiles, not a general rule. That narrows down what could cause it.
 - Now there is a list of who does it and who does not, for anyone who wants to work out why.
 
@@ -24,22 +24,24 @@ Three other hints failed the same test. So did my own explanation for why these 
 
 - Why they do it. My guess was that egg eaters can afford to stay in on bright nights. Two tests said no.
 - If they stay underground or are only harder to see.
-- Nobody else has checked this one with their own code yet. The four desert snakes had that, this one has not.
+- They may not hide all night. They may only shift to the dark hours before the Moon rises or after it sets.
+- The night photos are mostly from Florida. Outside Florida there are only 97, too few to say. The museum specimens do show it in eight other states.
 - Australian naped snakes show the same thing in both records, but with fewer sightings. I call them likely.
 
 ## What comes next
 
-- A separate check by a second program written from scratch.
 - Find someone with years of trap records in the southeastern US. Traps don't care if a person stays home.
 
 ## The numbers
 
 | | |
 |---|---|
-| Photos after dark, bright Moon against no Moon | 0.54 (0.43 to 0.66), so about half |
+| Fair size of the effect | A quarter to a third fewer |
+| Photos after dark, bright Moon against no Moon | 0.54 (0.43 to 0.66) |
+| Separate checker, own code | 0.57 (0.44 to 0.73) |
 | Sightings behind that | 171 with the Moon up, 517 without |
-| Each person against themself | 0.60 (0.45 to 0.80), 537 people |
-| Museum specimens | 0.74 (0.64 to 0.86) |
+| Each person against themself | 0.60 (0.45 to 0.80), 537 people. Checker: 0.64 to 0.75 |
+| Museum specimens | 0.74 (0.64 to 0.86). Florida 0.77, eight other states 0.73 |
 | Kinds tested in museums | 297, four passed |
 | Kinds tested in photos | 305, from 514,819 sightings after dark |
 | Naped snakes, Australia | 0.80 in museums, 0.60 in photos. Likely |
