@@ -14,6 +14,8 @@ Meanwhile millions of people post photos of plants on a site called iNaturalist,
 
 Then a separate checker tried to prove me wrong, and it paid off. I had thought 35 of them were news. For 34 of the 52, somebody had already said they were alive, in a newsletter, a paper or a local news story, 13 of them five years or more ago. The word just never reached the list. For 16 I found no earlier report.
 
+Then I asked the same question for the United States and Canada, state by state. 772 species that are marked as gone from a state have photo records there since 2000. Two AI readers checked a random sample of 150: about half were really alive and wild. A few of them are listed as possibly extinct in the whole world.
+
 ## Why it matters
 
 - If a plant is marked extinct, people stop looking for it and may not protect the spot. Getting it off the list is a first step to keeping it alive.
@@ -23,13 +25,14 @@ Then a separate checker tried to prove me wrong, and it paid off. I had thought 
 ## What is not proven
 
 - The names rest on photos and on the people who named them. Nobody has checked the plants themselves for this.
+- One of the 52, the paintbrush Castilleja guadalupensis, grows on an island with other paintbrushes. The specialist for that group is convinced by the photos, but only a pressed plant would settle it.
 - Alive in a photo does not mean safe. Most are extremely rare, and some may be gone again.
 - Kew edits its list all the time. A few may already be fixed since June.
 - For the 16, “no earlier report” means I found none. There may be one.
 
 ## What comes next
 
-- Wait for Kew's answer to the e-mail of December 23.
+- See which entries change in the next version of the list.
 - A short paper about it is written (number 4 in the Papers folder) and waits for Brandon to read it.
 - Go through 74 more plants that have a museum specimen since 1990.
 
@@ -84,5 +87,6 @@ The people with the cameras, and the botanists who put a name to the pictures. S
 ## Links
 
 - [Full table, method and limits](https://github.com/yoitsblang/not-extinct)
+- [United States and Canada, state by state](https://github.com/yoitsblang/not-extinct/blob/main/us-canada/README.md)
 
 [All finds](../README.md)
