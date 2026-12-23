@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 15:20",
+ "updated": "2026-12-23 15:27",
  "finds": [
   {
    "id": "not-extinct",
@@ -8,6 +8,15 @@
    "s": 2,
    "a": "Life",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/not-extinct.md",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "atlas-stars",
+   "t": "The asteroid alarm uses a star map from 2015",
+   "l": "ATLAS watches the whole sky for asteroids heading our way. It measures them against stars where they stood in 2015, and the stars have moved since.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/atlas-stars.md",
    "d": "2026-12-23"
   },
   {
@@ -121,6 +130,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-23 15:27",
+   "id": "atlas-stars",
+   "t": "New find: the ATLAS asteroid alarm measures asteroids against stars where they stood in 2015. The error grows every year, and it is easy to fix."
+  },
+  {
    "d": "2026-12-23 15:20",
    "id": "rail-crossings",
    "t": "New find: the government's rail-crossing danger tool expects far too few crashes at quiet crossings. Two slips in its math explain it."
@@ -174,11 +188,6 @@
    "d": "2026-12-23 08:04",
    "id": "dust-tail",
    "t": "A second telescope gives the same start date for the dust: 30 July 2024."
-  },
-  {
-   "d": "2026-12-23 07:46",
-   "id": "split-pairs",
-   "t": "TESS confirmed 8 spins and showed one was wrong. Corrected."
   }
  ]
 }
