@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-23 10:11",
+ "updated": "2026-12-23 11:28",
  "finds": [
   {
-   "id": "moonlight",
-   "t": "Desert snakes that vanish in moonlight",
-   "l": "Leaf-nosed, glossy, long-nosed and night snakes are found 25 to 58% less often when the evening is moonlit.",
-   "s": 3,
+   "id": "not-extinct",
+   "t": "52 “extinct” plants that are alive",
+   "l": "A world plant list marks 848 kinds of plants as extinct. 52 of them have been photographed alive. Local plant lovers knew about most of them. The list didn't.",
+   "s": 2,
    "a": "Life",
-   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/moonlight.md",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/not-extinct.md",
    "d": "2026-12-23"
   },
   {
@@ -26,6 +26,15 @@
    "s": 2,
    "a": "Life",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/scarlet.md",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "moonlight",
+   "t": "Desert snakes that vanish in moonlight",
+   "l": "Leaf-nosed, glossy, long-nosed and night snakes are found 25 to 58% less often when the evening is moonlit.",
+   "s": 3,
+   "a": "Life",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/moonlight.md",
    "d": "2026-12-23"
   },
   {
@@ -94,6 +103,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-23 11:28",
+   "id": "not-extinct",
+   "t": "52 plants marked extinct in a world list have been photographed alive. Local plant lovers knew most of them, the list didn't."
+  },
+  {
    "d": "2026-12-23 10:11",
    "id": "scarlet",
    "t": "Correction: the scarlet snake still hides from the Moon, but less than I said: about a quarter to a third fewer, not half. A separate checker confirmed the effect and caught the overstatement."
@@ -147,11 +161,6 @@
    "d": "2026-12-23 04:10",
    "id": "fast-asteroids",
    "t": "Published, together with the double entries and the split pairs."
-  },
-  {
-   "d": "2026-12-22 12:53",
-   "id": "chytrids",
-   "t": "Corrected: two scientists saw the swap first, in 2023."
   }
  ]
 }

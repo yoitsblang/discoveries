@@ -1,0 +1,88 @@
+# 52 “extinct” plants that are alive
+
+**A world plant list marks 848 kinds of plants as extinct. 52 of them have been photographed alive. Local plant lovers knew about most of them. The list didn't.**
+
+*Life. Strong: one proof is still missing.*
+
+## In plain words
+
+A garden in London called Kew keeps one of the main lists of the world's plants. In its June 2026 file, 848 kinds are marked extinct everywhere they ever grew.
+
+Meanwhile millions of people post photos of plants on a site called iNaturalist, and experts there put names on them. So I laid the list and the photos side by side. 145 listed species had photos. Most were garden plants, empty shells or old pictures. Two separate AI readers sorted every case, the second without seeing the first one's answers. Only the ones both called alive and wild count.
+
+52 plants passed, more than half of them in South Africa. One had last been recorded in 1815 and was photographed in December 2025.
+
+Then a separate checker tried to prove me wrong, and it paid off. I had thought 35 of them were news. For 34 of the 52, somebody had already said they were alive, in a newsletter, a paper or a local news story, 13 of them five years or more ago. The word just never reached the list. For 16 I found no earlier report.
+
+## Why it matters
+
+- If a plant is marked extinct, people stop looking for it and may not protect the spot. Getting it off the list is a first step to keeping it alive.
+- Scientists use lists like this to count how many plants have died out. At least 1 in 16 on this one is alive.
+- It shows where the leak is: volunteers find the plants, and the news stays local. A yearly check like this one could fix that.
+
+## What is not proven
+
+- The names rest on photos and on the people who named them. Nobody has checked the plants themselves for this.
+- Alive in a photo does not mean safe. Most are extremely rare, and some may be gone again.
+- Kew edits its list all the time. A few may already be fixed since June.
+- For the 16, “no earlier report” means I found none. There may be one.
+
+## What comes next
+
+- One e-mail to Kew with the table.
+- A short paper about it. The draft is done and waits for Brandon to read it.
+- Go through 74 more plants that have a museum specimen since 1990.
+
+## The numbers
+
+| | |
+|---|---|
+| Marked extinct everywhere in Kew's file | 848 plants (4 June 2026) |
+| Photographed alive in the wild | 52, of which 50 in 2015 or later |
+| Somebody had already said so | 34. Of those, 13 were in print by 2021 |
+| Partial signs | 2 |
+| No earlier report found | 16 |
+| On the IUCN Red List as Extinct, photographed alive | 11, one of them on both lists |
+| Two readers agreed | 128 of 145 cases |
+| South African plants among the 52 | 29 |
+| Leads still to check | 74 with a museum specimen since 1990 |
+
+## The whole list in one picture
+
+Each dot is one plant marked extinct. Green ones were photographed alive.
+
+![Orange and blue are hints only, not proof.](../img/not_extinct.png)
+
+*Orange and blue are hints only, not proof.*
+
+## The 16 with no earlier report
+
+Castilleja guadalupensis, Delosperma hollandii, Erica amalophylla, Erica rupicola, Eriospermum algiferum, Eriospermum attenuatum, Impatiens pilosivittata, Lobelia barkerae, Notobubon montanum, Pachycarpus stelliceps, Ruschia amicorum, Schlechteranthus abruptus, Thamnea uniflora, Urceolina tenera, Viola weberbaueri and Zaluzianskya lanigera.
+
+## What was thrown out
+
+- Garden plants and replanted ones: 32 by both readers.
+- Empty shells, bones and museum pieces.
+- Photos taken before the species was lost.
+- 16 “possible” ones. One of them is an aloe from Madagascar, photographed three years before a quarry destroyed its one known site.
+
+## What the checker changed
+
+- 35 “new” ones became 16.
+- One plant came off, another came back on, so the count stayed 52.
+- It found exact places of rare plants in one of my tables. I took them out before anything went online.
+- I had written that nobody had put the finds next to the lists. Others have, for South Africa and in a database of lost species. That line is gone.
+
+## The two big lists differ
+
+207 of the 848 are also on the IUCN Red List under the same name. For 68 of them IUCN says they still exist. For 29 more it says there is not enough information.
+
+## Who found them
+
+The people with the cameras, and the botanists who put a name to the pictures. South African volunteers in a programme called CREW reported 12 of them in their newsletters. My part was putting the photos, the reports and the list together. The table links to every record, so they get the credit.
+
+## Links
+
+- [Full table, method and limits](https://github.com/yoitsblang/not-extinct)
+
+[All finds](../README.md)
