@@ -29,8 +29,8 @@ Then a separate checker tried to prove me wrong, and it paid off. I had thought 
 
 ## What comes next
 
-- One e-mail to Kew with the table.
-- A short paper about it. The draft is done and waits for Brandon to read it.
+- Wait for Kew's answer to the e-mail of December 23.
+- A short paper about it is written (number 4 in the Papers folder) and waits for Brandon to read it.
 - Go through 74 more plants that have a museum specimen since 1990.
 
 ## The numbers
