@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 09:43",
+ "updated": "2026-12-23 10:07",
  "finds": [
   {
    "id": "moonlight",
@@ -30,8 +30,8 @@
   },
   {
    "id": "fast-asteroids",
-   "t": "113 asteroids that spin too fast",
-   "l": "They turn faster than a loose pile of rock should survive. For 60 of them I found no published spin.",
+   "t": "111 asteroids that spin too fast",
+   "l": "They turn faster than a loose pile of rock should survive. For 58 of them I found no published spin.",
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/fast-asteroids.md",
@@ -93,6 +93,11 @@
   }
  ],
  "news": [
+  {
+   "d": "2026-12-23 10:07",
+   "id": "fast-asteroids",
+   "t": "Correction: 111 fast asteroids, not 113, and 58 without a published spin, not 60. A big official catalog already had some, and two turn more slowly than I had listed."
+  },
   {
    "d": "2026-12-23 09:43",
    "id": "scarlet",

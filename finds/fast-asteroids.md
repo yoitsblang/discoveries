@@ -1,6 +1,6 @@
-# 113 asteroids that spin too fast
+# 111 asteroids that spin too fast
 
-**They turn faster than a loose pile of rock should survive. For 60 of them I found no published spin.**
+**They turn faster than a loose pile of rock should survive. For 58 of them I found no published spin.**
 
 *Space. Solid: two separate ways of checking agree.*
 
@@ -10,7 +10,7 @@ Most asteroids bigger than about 200 metres are thought to be loose piles of rub
 
 I searched the brightness records of 620,333 asteroids for ones that break that limit. A tumbling rock gets brighter and dimmer as it turns, so the flicker gives away the spin.
 
-Then I checked them with a NASA space telescope called TESS, which stares at one patch of sky for weeks. 113 came out the same in both. The fastest of those turns once every 31 minutes, and it is more than a kilometre across.
+Then I checked them with a NASA space telescope called TESS, which stares at one patch of sky for weeks. 111 came out the same in both. The fastest of those turns once every 31 minutes, and it is more than a kilometre across.
 
 ## Why it matters
 
@@ -21,7 +21,7 @@ Then I checked them with a NASA space telescope called TESS, which stares at one
 
 - What holds them together: weak sticking between grains, solid rock inside, or something else.
 - The ones just under 2.2 hours may simply be a bit denser than usual.
-- Another 205 candidates had a lower grade. TESS confirmed 62 of those (counted in the 113), showed that 18 turn slower than I had listed, and gave another spin for 8. The rest are unclear, too faint or not observed.
+- Another 205 candidates had a lower grade. TESS confirmed 61 of those (counted in the 111), showed that 18 turn slower than I had listed, and gave another spin for 8. The rest are unclear, too faint or not observed.
 
 ## What comes next
 
@@ -32,8 +32,8 @@ Then I checked them with a NASA space telescope called TESS, which stares at one
 | | |
 |---|---|
 | Searched | 620,333 numbered asteroids |
-| Confirmed twice | 113 (18 secure, 62 from the lower grades, 33 extra) |
-| No published spin found | 60 of the 113 |
+| Confirmed twice | 111 (18 secure, 61 from the lower grades, 32 extra) |
+| No published spin found | 58 of the 111 |
 | Fastest confirmed twice | 225120 (2008 EE82), 31.37 minutes, 1.2 to 2.5 km |
 | Secure list | 35: TESS confirmed 18, saw 2 weakly at the right spin, had no answer for 3, could not look at 12 |
 | Contradicted by TESS | None of the secure list |
