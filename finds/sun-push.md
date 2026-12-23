@@ -12,7 +12,7 @@ This was measured for small asteroids near Earth. In the main belt, between Mars
 
 Two days before my test, a researcher named M. M. Bayraktar said he had seen it there for the first time. I had already written my own programs and rules for the same test. With 16,773 asteroids and 30 years of telescope data I get the same answer. The odds of that by chance are far below one in a billion.
 
-He had left one riddle open: long asteroids show the push clearly, round ones barely. I found a big part of the reason. For round asteroids the listed spin direction is often wrong, because a ball looks the same from every side as it turns. About 1 in 5 of the roundest are listed the wrong way around, against 1 in 20 of the long ones.
+He had left one riddle open: long asteroids show the push clearly, round ones barely. I found a big part of the reason. For round asteroids the listed spin direction is often wrong, because a ball looks the same from every side as it turns. About 1 in 5 of the roundest spin the other way in separate models, against 1 in 20 of the long ones.
 
 ## Why it matters
 
