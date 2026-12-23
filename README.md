@@ -8,6 +8,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [The asteroid alarm uses a star map from 2015](finds/atlas-stars.md) | ATLAS watches the whole sky for asteroids heading our way. It measures them against stars where they stood in 2015, and the stars have moved since. | Solid |
 | [Sunlight steers asteroids](finds/sun-push.md) | The heat an asteroid gives off pushes it a few feet to a few dozen feet off course every year. I checked a brand-new claim that you can see this in the main belt. It holds. | Solid |
 | [The government replaced a formula that worked](finds/rail-crossings.md) | A public tool says how many crashes to expect at every US rail crossing. Its formula from the 1980s was almost exactly right. The one that replaced it in 2020 is far off. | Solid |
+| [Four in ten bridges that closed were not labelled poor](finds/bridge-closings.md) | The government labels every highway bridge Good, Fair or Poor. A forecast from the same public records finds more of the bridges that close, and it can say so five years ahead. | Solid |
 | [Power cuts that wake up with the sun](finds/sun-clock.md) | When the clocks change, the sun does not. That simple trick shows which things run on nature and which run on people. | Strong |
 | [The asteroid that grew a tail](finds/dust-tail.md) | Asteroid 273021 threw off a cloud of dust in summer 2024. I found no earlier report of it. | Solid |
 | [The scarlet snake hides from the Moon too](finds/scarlet.md) | I tested about 300 kinds of snakes and lizards from all over the world. Almost none avoid moonlight. This red snake of the southeastern US does. | Strong |
@@ -23,6 +24,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **23 December 2026:** New: four in ten US bridges that closed were not labelled poor the year before. A forecast from the same public records finds more of them, up to five years ahead.
 - **23 December 2026:** New: sunlight steers main-belt asteroids. I checked a two-day-old claim with my own programs and it holds, and I found why round asteroids seemed not to follow the rule.
 - **23 December 2026:** Rail crossings: the government's old danger formula was right, its replacement is far off
 - **23 December 2026:** New find: the ATLAS asteroid alarm measures asteroids against stars where they stood in 2015. The error grows every year, and it is easy to fix.
