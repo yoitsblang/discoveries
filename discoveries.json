@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 11:31",
+ "updated": "2026-12-23 12:43",
  "finds": [
   {
    "id": "not-extinct",
@@ -8,6 +8,15 @@
    "s": 2,
    "a": "Life",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/not-extinct.md",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "sun-clock",
+   "t": "Power cuts that wake up with the sun",
+   "l": "When the clocks change, the sun does not. That simple trick shows which things run on nature and which run on people.",
+   "s": 2,
+   "a": "Life",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/sun-clock.md",
    "d": "2026-12-23"
   },
   {
@@ -103,6 +112,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-23 12:43",
+   "id": "sun-clock",
+   "t": "New find: small power cuts on calm days start with the sunrise, and move with the sun when the clocks change. Births partly do the same."
+  },
+  {
    "d": "2026-12-23 11:28",
    "id": "not-extinct",
    "t": "52 plants marked extinct in a world list have been photographed alive. Local plant lovers knew most of them, the list didn't."
@@ -156,11 +170,6 @@
    "d": "2026-12-23 04:57",
    "id": "two-names",
    "t": "The first 56 double entries went to the Minor Planet Center."
-  },
-  {
-   "d": "2026-12-23 04:10",
-   "id": "fast-asteroids",
-   "t": "Published, together with the double entries and the split pairs."
   }
  ]
 }
