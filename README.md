@@ -5,6 +5,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | Find | In one line | How sure |
 |---|---|---|
 | [52 “extinct” plants that are alive](finds/not-extinct.md) | A world plant list marks 848 kinds of plants as extinct. 52 of them have been photographed alive. Local plant lovers knew about most of them. The list didn't. | Strong |
+| [The government's rail-crossing numbers are off](finds/rail-crossings.md) | A public safety tool says how many crashes to expect at every rail crossing in America. Two slips in its arithmetic make it far too calm about most of them. | Strong |
 | [Power cuts that wake up with the sun](finds/sun-clock.md) | When the clocks change, the sun does not. That simple trick shows which things run on nature and which run on people. | Strong |
 | [The asteroid that grew a tail](finds/dust-tail.md) | Asteroid 273021 threw off a cloud of dust in summer 2024. I found no earlier report of it. | Solid |
 | [The scarlet snake hides from the Moon too](finds/scarlet.md) | I tested about 300 kinds of snakes and lizards from all over the world. Almost none avoid moonlight. This red snake of the southeastern US does. | Strong |
@@ -20,6 +21,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **23 December 2026:** New find: the government's rail-crossing danger tool expects far too few crashes at quiet crossings. Two slips in its math explain it.
 - **23 December 2026:** New find: small power cuts on calm days start with the sunrise, and move with the sun when the clocks change. Births partly do the same.
 - **23 December 2026:** 52 plants marked extinct in a world list have been photographed alive. Local plant lovers knew most of them, the list didn't.
 - **23 December 2026:** Correction: the scarlet snake still hides from the Moon, but less than I said: about a quarter to a third fewer, not half. A separate checker confirmed the effect and caught the overstatement.
