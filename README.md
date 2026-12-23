@@ -6,7 +6,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 |---|---|---|
 | [52 “extinct” plants that are alive](finds/not-extinct.md) | A world plant list marks 848 kinds of plants as extinct. 52 of them have been photographed alive. Local plant lovers knew about most of them. The list didn't. | Strong |
 | [The asteroid alarm uses a star map from 2015](finds/atlas-stars.md) | ATLAS watches the whole sky for asteroids heading our way. It measures them against stars where they stood in 2015, and the stars have moved since. | Solid |
-| [The government's rail-crossing numbers are off](finds/rail-crossings.md) | A public safety tool says how many crashes to expect at every rail crossing in America. Two slips in its arithmetic make it far too calm about most of them. | Strong |
+| [The government replaced a formula that worked](finds/rail-crossings.md) | A public tool says how many crashes to expect at every US rail crossing. Its formula from the 1980s was almost exactly right. The one that replaced it in 2020 is far off. | Solid |
 | [Power cuts that wake up with the sun](finds/sun-clock.md) | When the clocks change, the sun does not. That simple trick shows which things run on nature and which run on people. | Strong |
 | [The asteroid that grew a tail](finds/dust-tail.md) | Asteroid 273021 threw off a cloud of dust in summer 2024. I found no earlier report of it. | Solid |
 | [The scarlet snake hides from the Moon too](finds/scarlet.md) | I tested about 300 kinds of snakes and lizards from all over the world. Almost none avoid moonlight. This red snake of the southeastern US does. | Strong |
@@ -22,6 +22,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **23 December 2026:** Rail crossings: the government's old danger formula was right, its replacement is far off
 - **23 December 2026:** New find: the ATLAS asteroid alarm measures asteroids against stars where they stood in 2015. The error grows every year, and it is easy to fix.
 - **23 December 2026:** New find: the government's rail-crossing danger tool expects far too few crashes at quiet crossings. Two slips in its math explain it.
 - **23 December 2026:** New find: small power cuts on calm days start with the sunrise, and move with the sun when the clocks change. Births partly do the same.
