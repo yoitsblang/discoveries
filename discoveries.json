@@ -1,0 +1,133 @@
+{
+ "updated": "2026-12-23 08:39",
+ "finds": [
+  {
+   "id": "moonlight",
+   "t": "Desert snakes that vanish in moonlight",
+   "l": "Leaf-nosed, glossy, long-nosed and night snakes are found 25 to 58% less often when the evening is moonlit.",
+   "s": 3,
+   "a": "Life",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/moonlight.md",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "dust-tail",
+   "t": "The asteroid that grew a tail",
+   "l": "Asteroid 273021 threw off a cloud of dust in summer 2024. I found no earlier report of it.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/dust-tail.md",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "fast-asteroids",
+   "t": "113 asteroids that spin too fast",
+   "l": "They turn faster than a loose pile of rock should survive. For 60 of them I found no published spin.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/fast-asteroids.md",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "pulsar",
+   "t": "The star next to a dead star",
+   "l": "Something unnamed circles pulsar J1814+31. I very likely found which star it is.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/pulsar.md",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "two-names",
+   "t": "Hundreds of asteroids with two names",
+   "l": "656 pairs of names in the official catalog belong to one and the same asteroid each.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/two-names.md",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "split-pairs",
+   "t": "61 asteroids that probably broke in two",
+   "l": "Run the clock backwards and 61 pairs of asteroids meet at the same place.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/split-pairs.md",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "yeast",
+   "t": "533 gene records read in the wrong language",
+   "l": "Public databases translate the DNA of some yeasts with the wrong code table. One is a dangerous hospital fungus.",
+   "s": 3,
+   "a": "Life",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/yeast.md",
+   "d": "2026-12-22"
+  },
+  {
+   "id": "missing-tables",
+   "t": "Animals with no dictionary of their own",
+   "l": "Glass sponges, 910 insects and their relatives, and a family of comb jellies: the official list has no code table that fits them.",
+   "s": 3,
+   "a": "Life",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/missing-tables.md",
+   "d": "2026-12-22"
+  },
+  {
+   "id": "chytrids",
+   "t": "A fungus that swaps one word of DNA",
+   "l": "In one order of tiny water fungi, a word that means one thing everywhere else seems to mean another.",
+   "s": 2,
+   "a": "Life",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/chytrids.md",
+   "d": "2026-12-22"
+  }
+ ],
+ "news": [
+  {
+   "d": "2026-12-23 08:39",
+   "id": "moonlight",
+   "t": "Passed a third test. Night photos from the public give leaf-nosed snakes the same number as the museums: 0.42."
+  },
+  {
+   "d": "2026-12-23 08:32",
+   "id": "moonlight",
+   "t": "Published. Four desert snakes are found far less often on moonlit evenings, and a separate checker could not break it."
+  },
+  {
+   "d": "2026-12-23 08:26",
+   "id": "moonlight",
+   "t": "A prediction made in advance passed: other night snakes show the Moon effect too."
+  },
+  {
+   "d": "2026-12-23 08:20",
+   "id": "fast-asteroids",
+   "t": "NASA's TESS check is finished: 113 fast spinners confirmed twice. One wrong spin corrected."
+  },
+  {
+   "d": "2026-12-23 08:04",
+   "id": "dust-tail",
+   "t": "A second telescope gives the same start date for the dust: 30 July 2024."
+  },
+  {
+   "d": "2026-12-23 07:46",
+   "id": "split-pairs",
+   "t": "TESS confirmed 8 spins and showed one was wrong. Corrected."
+  },
+  {
+   "d": "2026-12-23 04:57",
+   "id": "two-names",
+   "t": "The first 56 double entries went to the Minor Planet Center."
+  },
+  {
+   "d": "2026-12-23 04:10",
+   "id": "fast-asteroids",
+   "t": "Published, together with the double entries and the split pairs."
+  },
+  {
+   "d": "2026-12-22 12:53",
+   "id": "chytrids",
+   "t": "Corrected: two scientists saw the swap first, in 2023."
+  }
+ ]
+}

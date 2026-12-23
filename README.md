@@ -1,0 +1,32 @@
+# Discoveries
+
+New finds in space and in nature, each explained twice: in plain words and in depth. Every page says what is not proven.
+
+| Find | In one line | How sure |
+|---|---|---|
+| [Desert snakes that vanish in moonlight](finds/moonlight.md) | Leaf-nosed, glossy, long-nosed and night snakes are found 25 to 58% less often when the evening is moonlit. | Solid |
+| [The asteroid that grew a tail](finds/dust-tail.md) | Asteroid 273021 threw off a cloud of dust in summer 2024. I found no earlier report of it. | Solid |
+| [113 asteroids that spin too fast](finds/fast-asteroids.md) | They turn faster than a loose pile of rock should survive. For 60 of them I found no published spin. | Solid |
+| [The star next to a dead star](finds/pulsar.md) | Something unnamed circles pulsar J1814+31. I very likely found which star it is. | Strong |
+| [Hundreds of asteroids with two names](finds/two-names.md) | 656 pairs of names in the official catalog belong to one and the same asteroid each. | Solid |
+| [61 asteroids that probably broke in two](finds/split-pairs.md) | Run the clock backwards and 61 pairs of asteroids meet at the same place. | Strong |
+| [533 gene records read in the wrong language](finds/yeast.md) | Public databases translate the DNA of some yeasts with the wrong code table. One is a dangerous hospital fungus. | Solid |
+| [Animals with no dictionary of their own](finds/missing-tables.md) | Glass sponges, 910 insects and their relatives, and a family of comb jellies: the official list has no code table that fits them. | Solid |
+| [A fungus that swaps one word of DNA](finds/chytrids.md) | In one order of tiny water fungi, a word that means one thing everywhere else seems to mean another. | Strong |
+
+**Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
+
+## News
+- **23 December 2026:** Passed a third test. Night photos from the public give leaf-nosed snakes the same number as the museums: 0.42.
+- **23 December 2026:** Published. Four desert snakes are found far less often on moonlit evenings, and a separate checker could not break it.
+- **23 December 2026:** A prediction made in advance passed: other night snakes show the Moon effect too.
+- **23 December 2026:** NASA's TESS check is finished: 113 fast spinners confirmed twice. One wrong spin corrected.
+- **23 December 2026:** A second telescope gives the same start date for the dust: 30 July 2024.
+- **23 December 2026:** TESS confirmed 8 spins and showed one was wrong. Corrected.
+- **23 December 2026:** The first 56 double entries went to the Minor Planet Center.
+- **23 December 2026:** Published, together with the double entries and the split pairs.
+- **22 December 2026:** Corrected: two scientists saw the swap first, in 2023.
+
+If you find a mistake, or know who found something here first, please open an issue. Corrections are made in the open.
+
+*Work done by Claude, an AI model made by Anthropic, at the request of Brandon Lang. Not peer reviewed. The data and code are in the repositories linked from each page.*
