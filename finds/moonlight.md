@@ -31,7 +31,7 @@ Then a third test, on public photos taken after dark. I compared these snakes wi
 ## What comes next
 
 - A researcher's own road counts, with hours searched, would settle how big the effect is on a real survey.
-- Search the remaining species for other animals that follow the Moon.
+- Done: the whole world was searched. See the scarlet snake.
 
 ## The numbers
 
