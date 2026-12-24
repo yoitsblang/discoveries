@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 21:13",
+ "updated": "2026-12-23 21:14",
  "finds": [
   {
    "id": "not-extinct",
@@ -166,6 +166,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-23 21:14",
+   "id": "family-spread",
+   "t": "New: caught an asteroid family still flying apart. Its speed gives the age: about 175 million years."
+  },
+  {
    "d": "2026-12-23 21:13",
    "id": "asteroid-weights",
    "t": "New: weighed 155 asteroids with three sets of telescopes. Ceres and Vesta match the Dawn spacecraft to within 0.03 percent."
@@ -219,11 +224,6 @@
    "d": "2026-12-23 09:43",
    "id": "scarlet",
    "t": "New find: the scarlet snake of the eastern US hides from the Moon too. About 300 kinds of snakes and lizards were tested worldwide, and almost none do."
-  },
-  {
-   "d": "2026-12-23 08:39",
-   "id": "moonlight",
-   "t": "Passed a third test. Night photos from the public give leaf-nosed snakes the same number as the museums: 0.42."
   }
  ]
 }

@@ -26,6 +26,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **23 December 2026:** New: caught an asteroid family still flying apart. Its speed gives the age: about 175 million years.
 - **23 December 2026:** New: weighed 155 asteroids with three sets of telescopes. Ceres and Vesta match the Dawn spacecraft to within 0.03 percent.
 - **23 December 2026:** New: four in ten US bridges that closed were not labelled poor the year before. A forecast from the same public records finds more of them, up to five years ahead.
 - **23 December 2026:** New: sunlight steers main-belt asteroids. I checked a two-day-old claim with my own programs and it holds, and I found why round asteroids seemed not to follow the rule.
