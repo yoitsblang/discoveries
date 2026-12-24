@@ -25,6 +25,8 @@ Then I checked with a second space telescope, TESS. If we see an orbit from the 
 - For a single asteroid this is strong evidence, not proof.
 - Only orbits under 10 days are checked. 38 more with longer ones are kept apart, because I don't trust them yet.
 - For (19235) a dip should have shown up in TESS, and it didn't. That one is doubtful now.
+- (14379) is doubtful too: Gaia should have seen it dim, and it didn't.
+- Gaia's own brightness shows the dimming for all orbits together, but the known doubles carry that. For the new ones alone it is too weak to count.
 - A few may be one lopsided rock instead of two.
 - I can't say how big the moons are.
 - Not checked by other scientists yet.
@@ -43,6 +45,7 @@ Then I checked with a second space telescope, TESS. If we see an orbit from the 
 | Best control, (4350) Shibecha | 1.04128 days here, 1.0413 published |
 | (6364), Gaia against TESS | 2.304 and 2.306 days |
 | Chance that shuffled data does as well for (6364) | None of 12,000 tries |
+| How fast (6364) itself spins | 2.73 hours, or 5.46 if its light has two humps per turn |
 | Best date to check (6364) | July to October 2028 |
 
 ## What a moon looks like
