@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 21:42",
+ "updated": "2026-12-23 21:55",
  "finds": [
   {
    "id": "not-extinct",
@@ -62,6 +62,15 @@
    "s": 3,
    "a": "Safety",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/rail-crossings.md",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "deadly-roads",
+   "t": "Five years of crashes is too short to find the next deadly one",
+   "l": "Cities pick dangerous streets from about five years of crashes. A list that uses all the years we have finds far more of the deaths that come next.",
+   "s": 3,
+   "a": "Safety",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/deadly-roads.md",
    "d": "2026-12-23"
   },
   {
@@ -175,6 +184,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-23 21:55",
+   "id": "deadly-roads",
+   "t": "Five years of crashes is too short: a list that uses all years found 29% more of the deadly crashes that came next."
+  },
+  {
    "d": "2026-12-23 21:42",
    "id": "telescope-clocks",
    "t": "New find: a famous sky survey stamped its asteroid positions 15 seconds too early for three years, and the wrong times are still in the official records."
@@ -228,11 +242,6 @@
    "d": "2026-12-23 11:28",
    "id": "not-extinct",
    "t": "52 plants marked extinct in a world list have been photographed alive. Local plant lovers knew most of them, the list didn't."
-  },
-  {
-   "d": "2026-12-23 10:11",
-   "id": "scarlet",
-   "t": "Correction: the scarlet snake still hides from the Moon, but less than I said: about a quarter to a third fewer, not half. A separate checker confirmed the effect and caught the overstatement."
   }
  ]
 }

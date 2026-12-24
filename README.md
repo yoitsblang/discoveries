@@ -11,6 +11,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [The asteroid alarm uses a star map from 2015](finds/atlas-stars.md) | ATLAS watches the whole sky for asteroids heading our way. It measures them against stars where they stood in 2015, and the stars have moved since. | Solid |
 | [Sunlight steers asteroids](finds/sun-push.md) | The heat an asteroid gives off pushes it a few feet to a few dozen feet off course every year. I checked a brand-new claim that you can see this in the main belt. It holds. | Solid |
 | [The government replaced a formula that worked](finds/rail-crossings.md) | A public tool says how many crashes to expect at every US rail crossing. Its formula from the 1980s was almost exactly right. The one that replaced it in 2020 is far off. | Solid |
+| [Five years of crashes is too short to find the next deadly one](finds/deadly-roads.md) | Cities pick dangerous streets from about five years of crashes. A list that uses all the years we have finds far more of the deaths that come next. | Solid |
 | [Four in ten bridges that closed were not labelled poor](finds/bridge-closings.md) | The government labels every highway bridge Good, Fair or Poor. A forecast from the same public records finds more of the bridges that close, and it can say so five years ahead. | Solid |
 | [Power cuts that wake up with the sun](finds/sun-clock.md) | When the clocks change, the sun does not. That simple trick shows which things run on nature and which run on people. | Strong |
 | [The asteroid that grew a tail](finds/dust-tail.md) | Asteroid 273021 threw off a cloud of dust in summer 2024. I found no earlier report of it. | Solid |
@@ -27,6 +28,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **23 December 2026:** Five years of crashes is too short: a list that uses all years found 29% more of the deadly crashes that came next.
 - **23 December 2026:** New find: a famous sky survey stamped its asteroid positions 15 seconds too early for three years, and the wrong times are still in the official records.
 - **23 December 2026:** Nine more plants on the extinct list turn out to be alive, going by published reports. The 787 still missing are now listed by place, so people can go and look.
 - **23 December 2026:** New: caught an asteroid family still flying apart. Its speed gives the age: about 175 million years.
