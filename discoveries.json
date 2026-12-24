@@ -1,14 +1,23 @@
 {
- "updated": "2026-12-23 22:36",
+ "updated": "2026-12-24 00:01",
  "finds": [
   {
-   "id": "not-extinct",
-   "t": "52 “extinct” plants that are alive",
-   "l": "A world plant list marks 848 kinds of plants as extinct. 52 of them have been photographed alive. Local plant lovers knew about most of them. The list didn't.",
+   "id": "hidden-moons",
+   "t": "Asteroids that seem to have a hidden moon",
+   "l": "40 asteroids wobble in a neat little circle, the way they would if a moon was pulling on them. 21 of them are on no list I could find.",
    "s": 2,
-   "a": "Life",
-   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/not-extinct.md",
-   "d": "2026-12-23"
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hidden-moons.md",
+   "d": "2026-12-24"
+  },
+  {
+   "id": "asteroid-sizes",
+   "t": "Slow asteroids are listed too big",
+   "l": "I built a ruler out of light to measure asteroids. It shows that slowly spinning ones are listed 11 to 15% too big in some of the lists everybody uses.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/asteroid-sizes.md",
+   "d": "2026-12-24"
   },
   {
    "id": "telescope-clocks",
@@ -110,6 +119,15 @@
    "d": "2026-12-23"
   },
   {
+   "id": "not-extinct",
+   "t": "52 “extinct” plants that are alive",
+   "l": "A world plant list marks 848 kinds of plants as extinct. 52 of them have been photographed alive. Local plant lovers knew about most of them. The list didn't.",
+   "s": 2,
+   "a": "Life",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/not-extinct.md",
+   "d": "2026-12-23"
+  },
+  {
    "id": "dust-tail",
    "t": "The asteroid that grew a tail",
    "l": "Asteroid 273021 threw off a cloud of dust in summer 2024. I found no earlier report of it.",
@@ -202,6 +220,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-24 00:01",
+   "id": "asteroid-sizes",
+   "t": "New: a ruler made of light. Slowly spinning asteroids are listed 11 to 15% too big in some of the lists everybody uses."
+  },
+  {
    "d": "2026-12-23 22:36",
    "id": "tap-water",
    "t": "New: once a water system gets an official order it drops down the EPA's list, but about half break a limit again within a year. Look up your town."
@@ -255,11 +278,6 @@
    "d": "2026-12-23 16:31",
    "id": "rail-crossings",
    "t": "Rail crossings: the government's old danger formula was right, its replacement is far off"
-  },
-  {
-   "d": "2026-12-23 15:27",
-   "id": "atlas-stars",
-   "t": "New find: the ATLAS asteroid alarm measures asteroids against stars where they stood in 2015. The error grows every year, and it is easy to fix."
   }
  ]
 }
