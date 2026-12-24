@@ -1,4 +1,4 @@
-# Seven asteroids that are really pairs
+# Seven asteroids that look like pairs
 
 **Henyey, Goffin, Magni and four more are in every catalog as single rocks. Each one looks like two, circling face to face and hiding each other twice per turn.**
 
@@ -57,7 +57,7 @@ Goffin is the prettiest. Each of its drops has two dips. In one, a rock passes i
 
 ## Goffin's double dips
 
-On the left one full turn, seen by TESS in December 2021. In the middle and on the right the two drops, close up. The red lines are not fitted. They stand where the angle between Sun and telescope says they must.
+On top one full turn, seen by TESS in December 2021. Below the two drops, close up. The red lines are not fitted to the dots. Their distance is the angle between Sun and telescope.
 
 ![(1722) Goffin: a rock passes, then its shadow.](../img/double_goffin.png)
 

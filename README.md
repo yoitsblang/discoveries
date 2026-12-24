@@ -4,7 +4,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
-| [Seven asteroids that are really pairs](finds/locked-doubles.md) | Henyey, Goffin, Magni and four more are in every catalog as single rocks. Each one looks like two, circling face to face and hiding each other twice per turn. | Strong |
+| [Seven asteroids that look like pairs](finds/locked-doubles.md) | Henyey, Goffin, Magni and four more are in every catalog as single rocks. Each one looks like two, circling face to face and hiding each other twice per turn. | Strong |
 | [Asteroids that seem to have a hidden moon](finds/hidden-moons.md) | 40 asteroids wobble in a neat little circle, the way they would if a moon was pulling on them. 21 of them are on no list I could find. | Strong |
 | [Slow asteroids are listed too big](finds/asteroid-sizes.md) | I built a ruler out of light to measure asteroids. It shows that slowly spinning ones are listed 11 to 15% too big in some of the lists everybody uses. | Strong |
 | [A famous sky survey sent in the wrong time for three years](finds/telescope-clocks.md) | The ZTF telescope in California reported its asteroid positions about 15 seconds too early from 2017 to 2020. I found it by using the asteroids themselves as a clock. | Solid |

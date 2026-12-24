@@ -3,7 +3,7 @@
  "finds": [
   {
    "id": "locked-doubles",
-   "t": "Seven asteroids that are really pairs",
+   "t": "Seven asteroids that look like pairs",
    "l": "Henyey, Goffin, Magni and four more are in every catalog as single rocks. Each one looks like two, circling face to face and hiding each other twice per turn.",
    "s": 2,
    "a": "Space",
