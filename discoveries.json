@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 21:14",
+ "updated": "2026-12-23 21:42",
  "finds": [
   {
    "id": "not-extinct",
@@ -8,6 +8,15 @@
    "s": 2,
    "a": "Life",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/not-extinct.md",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "telescope-clocks",
+   "t": "A famous sky survey sent in the wrong time for three years",
+   "l": "The ZTF telescope in California reported its asteroid positions about 15 seconds too early from 2017 to 2020. I found it by using the asteroids themselves as a clock.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/telescope-clocks.md",
    "d": "2026-12-23"
   },
   {
@@ -166,6 +175,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-23 21:42",
+   "id": "not-extinct",
+   "t": "Nine more plants on the extinct list turn out to be alive, going by published reports. The 787 still missing are now listed by place, so people can go and look."
+  },
+  {
    "d": "2026-12-23 21:14",
    "id": "family-spread",
    "t": "New: caught an asteroid family still flying apart. Its speed gives the age: about 175 million years."
@@ -219,11 +233,6 @@
    "d": "2026-12-23 10:07",
    "id": "fast-asteroids",
    "t": "Correction: 111 fast asteroids, not 113, and 58 without a published spin, not 60. A big official catalog already had some, and two turn more slowly than I had listed."
-  },
-  {
-   "d": "2026-12-23 09:43",
-   "id": "scarlet",
-   "t": "New find: the scarlet snake of the eastern US hides from the Moon too. About 300 kinds of snakes and lizards were tested worldwide, and almost none do."
   }
  ]
 }

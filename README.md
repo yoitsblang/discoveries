@@ -5,6 +5,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | Find | In one line | How sure |
 |---|---|---|
 | [52 “extinct” plants that are alive](finds/not-extinct.md) | A world plant list marks 848 kinds of plants as extinct. 52 of them have been photographed alive. Local plant lovers knew about most of them. The list didn't. | Strong |
+| [A famous sky survey sent in the wrong time for three years](finds/telescope-clocks.md) | The ZTF telescope in California reported its asteroid positions about 15 seconds too early from 2017 to 2020. I found it by using the asteroids themselves as a clock. | Solid |
 | [An asteroid family caught flying apart](finds/family-spread.md) | Long ago an asteroid was smashed to pieces. I measured the pieces still moving apart today, and their speed tells how long ago it happened: about 175 million years. | Solid |
 | [Weighing 155 asteroids](finds/asteroid-weights.md) | When a small asteroid flies past a big one, the big one bends its path. From 11,018 small ones I worked out the weight of 155 big ones, three of them never weighed this way before. | Solid |
 | [The asteroid alarm uses a star map from 2015](finds/atlas-stars.md) | ATLAS watches the whole sky for asteroids heading our way. It measures them against stars where they stood in 2015, and the stars have moved since. | Solid |
@@ -26,6 +27,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **23 December 2026:** Nine more plants on the extinct list turn out to be alive, going by published reports. The 787 still missing are now listed by place, so people can go and look.
 - **23 December 2026:** New: caught an asteroid family still flying apart. Its speed gives the age: about 175 million years.
 - **23 December 2026:** New: weighed 155 asteroids with three sets of telescopes. Ceres and Vesta match the Dawn spacecraft to within 0.03 percent.
 - **23 December 2026:** New: four in ten US bridges that closed were not labelled poor the year before. A forecast from the same public records finds more of them, up to five years ahead.

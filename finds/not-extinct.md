@@ -16,6 +16,8 @@ Then a separate checker tried to prove me wrong, and it paid off. I had thought 
 
 Then I asked the same question for the United States and Canada, state by state. 772 species that are marked as gone from a state have photo records there since 2000. Two AI readers checked a random sample of 150: about half were really alive and wild. A few of them are listed as possibly extinct in the whole world.
 
+Kew changed its list the same day. After that I went through the plants that have no photos and found nine more that a paper or an official report says are alive. That leaves 787 that nobody has shown to be alive, as far as I can find. They are listed by place, so people can go and look.
+
 ## Why it matters
 
 - If a plant is marked extinct, people stop looking for it and may not protect the spot. Getting it off the list is a first step to keeping it alive.
@@ -27,12 +29,12 @@ Then I asked the same question for the United States and Canada, state by state.
 - The names rest on photos and on the people who named them. Nobody has checked the plants themselves for this.
 - One of the 52, the paintbrush Castilleja guadalupensis, grows on an island with other paintbrushes. The specialist for that group is convinced by the photos, but only a pressed plant would settle it.
 - Alive in a photo does not mean safe. Most are extremely rare, and some may be gone again.
-- Kew edits its list all the time. A few may already be fixed since June.
+- Kew has changed these entries. The tables on the page still describe the June file.
 - For the 16, “no earlier report” means I found none. There may be one.
 
 ## What comes next
 
-- See which entries change in the next version of the list.
+- People looking: the 787 missing plants are public now, sorted by place.
 - A short paper about it is written (number 4 in the Papers folder) and waits for Brandon to read it.
 - Go through 74 more plants that have a museum specimen since 1990.
 
@@ -45,6 +47,8 @@ Then I asked the same question for the United States and Canada, state by state.
 | Somebody had already said so | 34. Of those, 13 were in print by 2021 |
 | Partial signs | 2 |
 | No earlier report found | 16 |
+| Nine more with a published report (no photo) | Not counted in the 52 |
+| Still missing | 787, most of them from South Africa, Hawaii and Sri Lanka |
 | On the IUCN Red List as Extinct, photographed alive | 11, one of them on both lists |
 | Two readers agreed | 128 of 145 cases |
 | South African plants among the 52 | 29 |
