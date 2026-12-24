@@ -13,6 +13,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [Weighing 155 asteroids](finds/asteroid-weights.md) | When a small asteroid flies past a big one, the big one bends its path. From 11,018 small ones I worked out the weight of 155 big ones, three of them never weighed this way before. | Solid |
 | [The asteroid alarm uses a star map from 2015](finds/atlas-stars.md) | ATLAS watches the whole sky for asteroids heading our way. It measures them against stars where they stood in 2015, and the stars have moved since. | Solid |
 | [Sunlight steers asteroids](finds/sun-push.md) | The heat an asteroid gives off pushes it a few feet to a few dozen feet off course every year. I checked a brand-new claim that you can see this in the main belt. It holds. | Solid |
+| [When will a federal rule really come out? One date in seven is kept](finds/rule-dates.md) | Twice a year the US government publishes the month in which each of its new rules is due. 14% of those dates were kept. I can tell much better which rules will show up and which will not. | Solid |
 | [The government replaced a formula that worked](finds/rail-crossings.md) | A public tool says how many crashes to expect at every US rail crossing. Its formula from the 1980s was almost exactly right. The one that replaced it in 2020 is far off. | Solid |
 | [Which tap water breaks a limit next: an order is not a fix](finds/tap-water.md) | The EPA keeps a list of water systems to go after first. A list of the same length that looks at repeat offenders finds twice as many of the systems that break a health limit in the next year. | Solid |
 | [Five years of crashes is too short to find the next deadly one](finds/deadly-roads.md) | Cities pick dangerous streets from about five years of crashes. A list that uses all the years we have finds far more of the deaths that come next. | Solid |
@@ -33,6 +34,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **24 December 2026:** New find: the US government keeps one in seven of the dates it gives for new rules. You can look up 1,702 open rules on the predictions site.
 - **24 December 2026:** Seven asteroids that everybody lists as single rocks look like pairs. Henyey and Goffin are the clearest.
 - **24 December 2026:** New find: two asteroids that eclipse themselves. Each one is a double that hides behind itself twice per turn, and two telescopes saw it.
 - **24 December 2026:** The first paper is out: 58 fast asteroids went to a journal, the Minor Planet Bulletin.

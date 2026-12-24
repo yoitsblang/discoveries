@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 04:53",
+ "updated": "2026-12-24 10:52",
  "finds": [
   {
    "id": "locked-doubles",
@@ -81,6 +81,15 @@
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/sun-push.md",
    "d": "2026-12-23"
+  },
+  {
+   "id": "rule-dates",
+   "t": "When will a federal rule really come out? One date in seven is kept",
+   "l": "Twice a year the US government publishes the month in which each of its new rules is due. 14% of those dates were kept. I can tell much better which rules will show up and which will not.",
+   "s": 3,
+   "a": "Government",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/rule-dates.md",
+   "d": "2026-12-24"
   },
   {
    "id": "rail-crossings",
@@ -229,6 +238,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-24 10:52",
+   "id": "rule-dates",
+   "t": "New find: the US government keeps one in seven of the dates it gives for new rules. You can look up 1,702 open rules on the predictions site."
+  },
+  {
    "d": "2026-12-24 04:53",
    "id": "locked-doubles",
    "t": "Seven asteroids that everybody lists as single rocks look like pairs. Henyey and Goffin are the clearest."
@@ -282,11 +296,6 @@
    "d": "2026-12-23 21:42",
    "id": "telescope-clocks",
    "t": "New find: a famous sky survey stamped its asteroid positions 15 seconds too early for three years, and the wrong times are still in the official records."
-  },
-  {
-   "d": "2026-12-23 21:42",
-   "id": "not-extinct",
-   "t": "Nine more plants on the extinct list turn out to be alive, going by published reports. The 787 still missing are now listed by place, so people can go and look."
   }
  ]
 }

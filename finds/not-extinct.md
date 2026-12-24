@@ -16,7 +16,7 @@ Then a separate checker tried to prove me wrong, and it paid off. I had thought 
 
 Then I asked the same question for the United States and Canada, state by state. 772 species that are marked as gone from a state have photo records there since 2000. Two AI readers checked a random sample of 150: about half were really alive and wild. A few of them are listed as possibly extinct in the whole world.
 
-Kew changed its list the same day. After that I went through the plants that have no photos and found nine more that a paper or an official report says are alive. That leaves 787 that nobody has shown to be alive, as far as I can find. They are listed by place, so people can go and look.
+Kew changed its list the same day. After that I went through the plants that have no photos and found nine more that a paper or an official report says are alive. Kew corrected those on December 24 too. That leaves 787 that nobody has shown to be alive, as far as I can find. They are listed by place, so people can go and look.
 
 ## Why it matters
 
