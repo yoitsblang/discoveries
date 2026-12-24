@@ -12,6 +12,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [The asteroid alarm uses a star map from 2015](finds/atlas-stars.md) | ATLAS watches the whole sky for asteroids heading our way. It measures them against stars where they stood in 2015, and the stars have moved since. | Solid |
 | [Sunlight steers asteroids](finds/sun-push.md) | The heat an asteroid gives off pushes it a few feet to a few dozen feet off course every year. I checked a brand-new claim that you can see this in the main belt. It holds. | Solid |
 | [The government replaced a formula that worked](finds/rail-crossings.md) | A public tool says how many crashes to expect at every US rail crossing. Its formula from the 1980s was almost exactly right. The one that replaced it in 2020 is far off. | Solid |
+| [Which tap water breaks a limit next: an order is not a fix](finds/tap-water.md) | The EPA keeps a list of water systems to go after first. A list of the same length that looks at repeat offenders finds twice as many of the systems that break a health limit in the next year. | Solid |
 | [Five years of crashes is too short to find the next deadly one](finds/deadly-roads.md) | Cities pick dangerous streets from about five years of crashes. A list that uses all the years we have finds far more of the deaths that come next. | Solid |
 | [Four in ten bridges that closed were not labelled poor](finds/bridge-closings.md) | The government labels every highway bridge Good, Fair or Poor. A forecast from the same public records finds more of the bridges that close, and it can say so five years ahead. | Solid |
 | [Power cuts that wake up with the sun](finds/sun-clock.md) | When the clocks change, the sun does not. That simple trick shows which things run on nature and which run on people. | Strong |
@@ -29,6 +30,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **23 December 2026:** New: once a water system gets an official order it drops down the EPA's list, but about half break a limit again within a year. Look up your town.
 - **23 December 2026:** New: 150,017 asteroids checked for hidden comets. Almost none. At most 1 in 18,000 can be like the big ones near Earth, and two are worth watching.
 - **23 December 2026:** Correction: the smashed asteroid family. A tougher check found two problems, so the age is withdrawn and the cause is open.
 - **23 December 2026:** Five years of crashes is too short: a list that uses all years found 29% more of the deadly crashes that came next.

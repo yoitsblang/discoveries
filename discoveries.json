@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 22:27",
+ "updated": "2026-12-23 22:36",
  "finds": [
   {
    "id": "not-extinct",
@@ -71,6 +71,15 @@
    "s": 3,
    "a": "Safety",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/rail-crossings.md",
+   "d": "2026-12-23"
+  },
+  {
+   "id": "tap-water",
+   "t": "Which tap water breaks a limit next: an order is not a fix",
+   "l": "The EPA keeps a list of water systems to go after first. A list of the same length that looks at repeat offenders finds twice as many of the systems that break a health limit in the next year.",
+   "s": 3,
+   "a": "Safety",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/tap-water.md",
    "d": "2026-12-23"
   },
   {
@@ -193,6 +202,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-23 22:36",
+   "id": "tap-water",
+   "t": "New: once a water system gets an official order it drops down the EPA's list, but about half break a limit again within a year. Look up your town."
+  },
+  {
    "d": "2026-12-23 22:27",
    "id": "dark-comets",
    "t": "New: 150,017 asteroids checked for hidden comets. Almost none. At most 1 in 18,000 can be like the big ones near Earth, and two are worth watching."
@@ -246,11 +260,6 @@
    "d": "2026-12-23 15:27",
    "id": "atlas-stars",
    "t": "New find: the ATLAS asteroid alarm measures asteroids against stars where they stood in 2015. The error grows every year, and it is easy to fix."
-  },
-  {
-   "d": "2026-12-23 15:20",
-   "id": "rail-crossings",
-   "t": "New find: the government's rail-crossing danger tool expects far too few crashes at quiet crossings. Two slips in its math explain it."
   }
  ]
 }
