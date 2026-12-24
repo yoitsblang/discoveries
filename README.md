@@ -27,6 +27,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **23 December 2026:** New find: a famous sky survey stamped its asteroid positions 15 seconds too early for three years, and the wrong times are still in the official records.
 - **23 December 2026:** Nine more plants on the extinct list turn out to be alive, going by published reports. The 787 still missing are now listed by place, so people can go and look.
 - **23 December 2026:** New: caught an asteroid family still flying apart. Its speed gives the age: about 175 million years.
 - **23 December 2026:** New: weighed 155 asteroids with three sets of telescopes. Ceres and Vesta match the Dawn spacecraft to within 0.03 percent.
