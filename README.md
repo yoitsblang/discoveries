@@ -4,6 +4,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
+| [Two asteroids that eclipse themselves](finds/locked-doubles.md) | (16941) and Lewispearce are listed as single rocks. But twice per turn, part of each one disappears behind the other part. They're doubles. | Strong |
 | [Asteroids that seem to have a hidden moon](finds/hidden-moons.md) | 40 asteroids wobble in a neat little circle, the way they would if a moon was pulling on them. 21 of them are on no list I could find. | Strong |
 | [Slow asteroids are listed too big](finds/asteroid-sizes.md) | I built a ruler out of light to measure asteroids. It shows that slowly spinning ones are listed 11 to 15% too big in some of the lists everybody uses. | Strong |
 | [A famous sky survey sent in the wrong time for three years](finds/telescope-clocks.md) | The ZTF telescope in California reported its asteroid positions about 15 seconds too early from 2017 to 2020. I found it by using the asteroids themselves as a clock. | Solid |
@@ -32,6 +33,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **24 December 2026:** New find: two asteroids that eclipse themselves. Each one is a double that hides behind itself twice per turn, and two telescopes saw it.
 - **24 December 2026:** The first paper is out: 58 fast asteroids went to a journal, the Minor Planet Bulletin.
 - **24 December 2026:** Hidden moons, one more test: Gaia's own brightness does not settle the new ones, and one of the 40 is now doubtful.
 - **24 December 2026:** New: 40 asteroids wobble as if a hidden moon pulls on them. 21 are on no list I could find, and for one a second telescope sees the same rhythm.
