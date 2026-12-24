@@ -1,4 +1,4 @@
-# When will a new power plant really switch on? Half of the power promised comes late or never
+# When will a new power plant really switch on? Almost half of the promised power comes late or never
 
 **The US government prints a list of every planned power plant with its start date. 23% of the units due within a year kept that date. I can tell better which ones will be running.**
 
