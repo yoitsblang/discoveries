@@ -221,6 +221,11 @@
  "news": [
   {
    "d": "2026-12-24 00:01",
+   "id": "hidden-moons",
+   "t": "New: 40 asteroids wobble as if a hidden moon pulls on them. 21 are on no list I could find, and for one a second telescope sees the same rhythm."
+  },
+  {
+   "d": "2026-12-24 00:01",
    "id": "asteroid-sizes",
    "t": "New: a ruler made of light. Slowly spinning asteroids are listed 11 to 15% too big in some of the lists everybody uses."
   },
@@ -273,11 +278,6 @@
    "d": "2026-12-23 17:17",
    "id": "sun-push",
    "t": "New: sunlight steers main-belt asteroids. I checked a two-day-old claim with my own programs and it holds, and I found why round asteroids seemed not to follow the rule."
-  },
-  {
-   "d": "2026-12-23 16:31",
-   "id": "rail-crossings",
-   "t": "Rail crossings: the government's old danger formula was right, its replacement is far off"
   }
  ]
 }

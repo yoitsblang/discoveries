@@ -32,6 +32,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **24 December 2026:** New: 40 asteroids wobble as if a hidden moon pulls on them. 21 are on no list I could find, and for one a second telescope sees the same rhythm.
 - **24 December 2026:** New: a ruler made of light. Slowly spinning asteroids are listed 11 to 15% too big in some of the lists everybody uses.
 - **23 December 2026:** New: once a water system gets an official order it drops down the EPA's list, but about half break a limit again within a year. Look up your town.
 - **23 December 2026:** New: 150,017 asteroids checked for hidden comets. Almost none. At most 1 in 18,000 can be like the big ones near Earth, and two are worth watching.
