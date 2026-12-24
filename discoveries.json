@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 21:55",
+ "updated": "2026-12-23 22:02",
  "finds": [
   {
    "id": "not-extinct",
@@ -21,9 +21,9 @@
   },
   {
    "id": "family-spread",
-   "t": "An asteroid family caught flying apart",
-   "l": "Long ago an asteroid was smashed to pieces. I measured the pieces still moving apart today, and their speed tells how long ago it happened: about 175 million years.",
-   "s": 3,
+   "t": "A smashed asteroid: are the pieces still flying apart?",
+   "l": "Corrected. I said this was seen and gave an age of 175 million years. A tougher check found two problems, so I took that back. The pattern is real, but the cause is open.",
+   "s": 1,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/family-spread.md",
    "d": "2026-12-23"
@@ -184,6 +184,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-23 22:02",
+   "id": "family-spread",
+   "t": "Correction: the smashed asteroid family. A tougher check found two problems, so the age is withdrawn and the cause is open."
+  },
+  {
    "d": "2026-12-23 21:55",
    "id": "deadly-roads",
    "t": "Five years of crashes is too short: a list that uses all years found 29% more of the deadly crashes that came next."
@@ -237,11 +242,6 @@
    "d": "2026-12-23 12:43",
    "id": "sun-clock",
    "t": "New find: small power cuts on calm days start with the sunrise, and move with the sun when the clocks change. Births partly do the same."
-  },
-  {
-   "d": "2026-12-23 11:28",
-   "id": "not-extinct",
-   "t": "52 plants marked extinct in a world list have been photographed alive. Local plant lovers knew most of them, the list didn't."
   }
  ]
 }
