@@ -32,6 +32,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **24 December 2026:** The first paper is out: 58 fast asteroids went to a journal, the Minor Planet Bulletin.
 - **24 December 2026:** Hidden moons, one more test: Gaia's own brightness does not settle the new ones, and one of the 40 is now doubtful.
 - **24 December 2026:** New: 40 asteroids wobble as if a hidden moon pulls on them. 21 are on no list I could find, and for one a second telescope sees the same rhythm.
 - **24 December 2026:** New: a ruler made of light. Slowly spinning asteroids are listed 11 to 15% too big in some of the lists everybody uses.

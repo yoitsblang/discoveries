@@ -25,6 +25,8 @@ Then I checked them with a NASA space telescope called TESS, which stares at one
 
 ## What comes next
 
+- Wait for the journal's answer.
+- Read the paper once more before the final proof comes.
 - Ask for a proper look at the fastest ones once the list has been public for a while.
 
 ## The numbers
