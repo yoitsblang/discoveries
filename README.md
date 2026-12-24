@@ -6,6 +6,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 |---|---|---|
 | [52 “extinct” plants that are alive](finds/not-extinct.md) | A world plant list marks 848 kinds of plants as extinct. 52 of them have been photographed alive. Local plant lovers knew about most of them. The list didn't. | Strong |
 | [A famous sky survey sent in the wrong time for three years](finds/telescope-clocks.md) | The ZTF telescope in California reported its asteroid positions about 15 seconds too early from 2017 to 2020. I found it by using the asteroids themselves as a clock. | Solid |
+| [No crowd of hidden comets](finds/dark-comets.md) | Some rocks near Earth are secretly comets. I checked the paths of 150,017 asteroids farther out for the same thing. At most 1 in 18,000 can be like the big ones we know. | Strong |
 | [A smashed asteroid: are the pieces still flying apart?](finds/family-spread.md) | Corrected. I said this was seen and gave an age of 175 million years. A tougher check found two problems, so I took that back. The pattern is real, but the cause is open. | Still testing |
 | [Weighing 155 asteroids](finds/asteroid-weights.md) | When a small asteroid flies past a big one, the big one bends its path. From 11,018 small ones I worked out the weight of 155 big ones, three of them never weighed this way before. | Solid |
 | [The asteroid alarm uses a star map from 2015](finds/atlas-stars.md) | ATLAS watches the whole sky for asteroids heading our way. It measures them against stars where they stood in 2015, and the stars have moved since. | Solid |
@@ -28,6 +29,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **23 December 2026:** New: 150,017 asteroids checked for hidden comets. Almost none. At most 1 in 18,000 can be like the big ones near Earth, and two are worth watching.
 - **23 December 2026:** Correction: the smashed asteroid family. A tougher check found two problems, so the age is withdrawn and the cause is open.
 - **23 December 2026:** Five years of crashes is too short: a list that uses all years found 29% more of the deadly crashes that came next.
 - **23 December 2026:** New find: a famous sky survey stamped its asteroid positions 15 seconds too early for three years, and the wrong times are still in the official records.

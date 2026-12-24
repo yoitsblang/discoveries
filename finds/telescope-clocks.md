@@ -24,12 +24,12 @@ They fixed it at the end of 2020. But the old measurements are still in the offi
 
 - For the Australian and the Chinese telescope I don't know the cause.
 - Errors under one second are too small for this method.
-- ZTF's own team must have noticed, since they changed it. I found nothing public about it.
+- ZTF's own team must have noticed, since they changed it. Their manual warns that the times inside their picture files are the start of the picture. It says nothing about the positions they sent in.
 - Not checked by other scientists yet.
 
 ## What comes next
 
-- Tell the people who keep the records.
+- The keepers of the records and the ZTF team have been told. Wait for an answer.
 - Check whether the Australian telescope is still off next year.
 
 ## The numbers
@@ -39,6 +39,7 @@ They fixed it at the end of 2020. But the old measurements are still in the offi
 | Telescopes checked | 211, over 23.2 million nights of measurements |
 | ZTF, December 2017 to December 2020 | 15 to 18 seconds early, in all 35 months measured |
 | ZTF, 2021 and 2022 | About 1 second early |
+| ZTF times compared with its own image log | 820,085. Before the change 99.9% are the start of a picture, after it all are the middle |
 | Asteroids near Earth against NASA's orbits | 15.5 ± 0.3 seconds early before the fix, 0.7 ± 1.0 after |
 | Wrong ZTF positions in my sample | 2.0 million, of 33,268 asteroids |
 | Australia (Space Surveillance Telescope), 2020 to 2026 | About 2 to 3 seconds early |
@@ -61,7 +62,7 @@ In 15 seconds a normal asteroid moves by a tiny amount, about the width of a qua
 
 - I wrote down what near-Earth asteroids should show before looking. They showed it.
 - East-west and north-south motion give the same seconds, though they have nothing to do with each other.
-- ZTF's own image log says when each picture started. Before the change the reported time is the start. After it, 15 seconds later.
+- ZTF's own image log, all 809,389 pictures: 466,299 times from before the change sit on the start of a picture (99.9%), 353,786 from after it sit 15.00 seconds later, in the middle (100%).
 - Six other big telescopes come out near zero in the same test, as they should.
 
 ## Links
