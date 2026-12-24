@@ -21,7 +21,7 @@ Goffin is the prettiest. Each of its drops has two dips. In one, a rock passes i
 - The best part is the test at the end. My fits had picked 51 new asteroids. The ATLAS telescopes had looked at them 86,737 times, and I had never used that. So I let ATLAS decide. On a scale where 0 means one rock and 1 means two, it says 0.84, give or take 0.02.
 - Pairs that always face each other are rare finds. They tell how rocks in space split up and settle down.
 - With a pair you can weigh both rocks, from nothing but light.
-- About 40 pairs of this kind were known in the light curve database of 2023. If my list holds up, it nearly doubles that.
+- About 40 pairs of this kind were known in the light curve database of 2023. If my list holds up, it about doubles that.
 - The method needs no new telescope. It works on pictures that already exist.
 
 ## What is not proven
