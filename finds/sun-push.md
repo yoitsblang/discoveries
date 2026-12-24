@@ -28,7 +28,7 @@ He had left one riddle open: long asteroids show the push clearly, round ones ba
 
 ## What comes next
 
-- The harder question is running now: are the pieces of broken asteroids still moving apart today?
+- The harder question is answered for one family: its pieces are still moving apart today. See “An asteroid family caught flying apart”.
 
 ## The numbers
 

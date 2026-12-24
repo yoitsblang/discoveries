@@ -5,6 +5,8 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | Find | In one line | How sure |
 |---|---|---|
 | [52 “extinct” plants that are alive](finds/not-extinct.md) | A world plant list marks 848 kinds of plants as extinct. 52 of them have been photographed alive. Local plant lovers knew about most of them. The list didn't. | Strong |
+| [An asteroid family caught flying apart](finds/family-spread.md) | Long ago an asteroid was smashed to pieces. I measured the pieces still moving apart today, and their speed tells how long ago it happened: about 175 million years. | Solid |
+| [Weighing 155 asteroids](finds/asteroid-weights.md) | When a small asteroid flies past a big one, the big one bends its path. From 11,018 small ones I worked out the weight of 155 big ones, three of them never weighed this way before. | Solid |
 | [The asteroid alarm uses a star map from 2015](finds/atlas-stars.md) | ATLAS watches the whole sky for asteroids heading our way. It measures them against stars where they stood in 2015, and the stars have moved since. | Solid |
 | [Sunlight steers asteroids](finds/sun-push.md) | The heat an asteroid gives off pushes it a few feet to a few dozen feet off course every year. I checked a brand-new claim that you can see this in the main belt. It holds. | Solid |
 | [The government replaced a formula that worked](finds/rail-crossings.md) | A public tool says how many crashes to expect at every US rail crossing. Its formula from the 1980s was almost exactly right. The one that replaced it in 2020 is far off. | Solid |
@@ -24,6 +26,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **23 December 2026:** New: weighed 155 asteroids with three sets of telescopes. Ceres and Vesta match the Dawn spacecraft to within 0.03 percent.
 - **23 December 2026:** New: four in ten US bridges that closed were not labelled poor the year before. A forecast from the same public records finds more of them, up to five years ahead.
 - **23 December 2026:** New: sunlight steers main-belt asteroids. I checked a two-day-old claim with my own programs and it holds, and I found why round asteroids seemed not to follow the rule.
 - **23 December 2026:** Rail crossings: the government's old danger formula was right, its replacement is far off
