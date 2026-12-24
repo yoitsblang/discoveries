@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 11:33",
+ "updated": "2026-12-24 12:00",
  "finds": [
   {
    "id": "locked-doubles",
@@ -81,6 +81,15 @@
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/sun-push.md",
    "d": "2026-12-23"
+  },
+  {
+   "id": "power-plants",
+   "t": "When will a new power plant really switch on? Half of the power promised comes late or never",
+   "l": "The US government prints a list of every planned power plant with its start date. 23% of the units due within a year kept that date. I can tell better which ones will be running.",
+   "s": 3,
+   "a": "Government",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/power-plants.md",
+   "d": "2026-12-24"
   },
   {
    "id": "rule-dates",
@@ -238,6 +247,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-24 12:00",
+   "id": "power-plants",
+   "t": "New find: of the new power plants due within a year, 23% start on time. You can look up every planned plant in your state on the predictions site."
+  },
+  {
    "d": "2026-12-24 11:33",
    "id": "locked-doubles",
    "t": "Not seven, but 46 asteroids look like pairs. I searched 5,933 of them, then let a telescope judge that I had never used. It says two rocks."
@@ -291,11 +305,6 @@
    "d": "2026-12-23 22:02",
    "id": "family-spread",
    "t": "Correction: the smashed asteroid family. A tougher check found two problems, so the age is withdrawn and the cause is open."
-  },
-  {
-   "d": "2026-12-23 21:55",
-   "id": "deadly-roads",
-   "t": "Five years of crashes is too short: a list that uses all years found 29% more of the deadly crashes that came next."
   }
  ]
 }
