@@ -4,7 +4,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
-| [Seven asteroids that look like pairs](finds/locked-doubles.md) | Henyey, Goffin, Magni and four more are in every catalog as single rocks. Each one looks like two, circling face to face and hiding each other twice per turn. | Strong |
+| [46 asteroids that look like pairs](finds/locked-doubles.md) | They are in every catalog as single rocks. Each one looks like two, circling face to face and hiding each other twice per turn. | Strong |
 | [Asteroids that seem to have a hidden moon](finds/hidden-moons.md) | 40 asteroids wobble in a neat little circle, the way they would if a moon was pulling on them. 21 of them are on no list I could find. | Strong |
 | [Slow asteroids are listed too big](finds/asteroid-sizes.md) | I built a ruler out of light to measure asteroids. It shows that slowly spinning ones are listed 11 to 15% too big in some of the lists everybody uses. | Strong |
 | [A famous sky survey sent in the wrong time for three years](finds/telescope-clocks.md) | The ZTF telescope in California reported its asteroid positions about 15 seconds too early from 2017 to 2020. I found it by using the asteroids themselves as a clock. | Solid |
@@ -34,6 +34,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **24 December 2026:** Not seven, but 46 asteroids look like pairs. I searched 5,933 of them, then let a telescope judge that I had never used. It says two rocks.
 - **24 December 2026:** New find: the US government keeps one in seven of the dates it gives for new rules. You can look up 1,702 open rules on the predictions site.
 - **24 December 2026:** Seven asteroids that everybody lists as single rocks look like pairs. Henyey and Goffin are the clearest.
 - **24 December 2026:** New find: two asteroids that eclipse themselves. Each one is a double that hides behind itself twice per turn, and two telescopes saw it.
