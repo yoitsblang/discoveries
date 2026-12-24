@@ -1,6 +1,33 @@
 {
- "updated": "2026-12-24 12:00",
+ "updated": "2026-12-24 17:39",
  "finds": [
+  {
+   "id": "white-dwarfs",
+   "t": "Two dead stars hiding behind red ones",
+   "l": "A white dwarf is the burnt-out core of a star like the Sun. These two are so faint that you only notice them when they go behind their neighbor.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/white-dwarfs.md",
+   "d": "2026-12-24"
+  },
+  {
+   "id": "not-planets",
+   "t": "43 “planets” that are really stars",
+   "l": "When a small dip repeats, everybody thinks of a planet passing in front. For these, a star is passing behind.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/not-planets.md",
+   "d": "2026-12-24"
+  },
+  {
+   "id": "planet-clocks",
+   "t": "New timetables for 50 planets",
+   "l": "If you want to watch a planet cross its star, you need to know when. Many public timetables have run off by now.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/planet-clocks.md",
+   "d": "2026-12-24"
+  },
   {
    "id": "locked-doubles",
    "t": "46 asteroids that look like pairs",
@@ -247,6 +274,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-24 17:39",
+   "id": "white-dwarfs",
+   "t": "Two dead stars hide behind red ones. For five years one of them was on a list as a possible planet."
+  },
+  {
    "d": "2026-12-24 12:00",
    "id": "power-plants",
    "t": "New find: of the new power plants due within a year, 23% start on time. You can look up every planned plant in your state on the predictions site."
@@ -300,11 +332,6 @@
    "d": "2026-12-23 22:27",
    "id": "dark-comets",
    "t": "New: 150,017 asteroids checked for hidden comets. Almost none. At most 1 in 18,000 can be like the big ones near Earth, and two are worth watching."
-  },
-  {
-   "d": "2026-12-23 22:02",
-   "id": "family-spread",
-   "t": "Correction: the smashed asteroid family. A tougher check found two problems, so the age is withdrawn and the cause is open."
   }
  ]
 }

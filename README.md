@@ -4,6 +4,9 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
+| [Two dead stars hiding behind red ones](finds/white-dwarfs.md) | A white dwarf is the burnt-out core of a star like the Sun. These two are so faint that you only notice them when they go behind their neighbor. | Strong |
+| [43 “planets” that are really stars](finds/not-planets.md) | When a small dip repeats, everybody thinks of a planet passing in front. For these, a star is passing behind. | Solid |
+| [New timetables for 50 planets](finds/planet-clocks.md) | If you want to watch a planet cross its star, you need to know when. Many public timetables have run off by now. | Solid |
 | [46 asteroids that look like pairs](finds/locked-doubles.md) | They are in every catalog as single rocks. Each one looks like two, circling face to face and hiding each other twice per turn. | Strong |
 | [Asteroids that seem to have a hidden moon](finds/hidden-moons.md) | 40 asteroids wobble in a neat little circle, the way they would if a moon was pulling on them. 21 of them are on no list I could find. | Strong |
 | [Slow asteroids are listed too big](finds/asteroid-sizes.md) | I built a ruler out of light to measure asteroids. It shows that slowly spinning ones are listed 11 to 15% too big in some of the lists everybody uses. | Strong |
@@ -35,6 +38,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **24 December 2026:** Two dead stars hide behind red ones. For five years one of them was on a list as a possible planet.
 - **24 December 2026:** New find: of the new power plants due within a year, 23% start on time. You can look up every planned plant in your state on the predictions site.
 - **24 December 2026:** Not seven, but 46 asteroids look like pairs. I searched 5,933 of them, then let a telescope judge that I had never used. It says two rocks.
 - **24 December 2026:** New find: the US government keeps one in seven of the dates it gives for new rules. You can look up 1,702 open rules on the predictions site.
