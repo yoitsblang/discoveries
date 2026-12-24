@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-24 02:22",
+ "updated": "2026-12-24 04:53",
  "finds": [
   {
    "id": "locked-doubles",
-   "t": "Two asteroids that eclipse themselves",
-   "l": "(16941) and Lewispearce are listed as single rocks. But twice per turn, part of each one disappears behind the other part. They're doubles.",
+   "t": "Seven asteroids that are really pairs",
+   "l": "Henyey, Goffin, Magni and four more are in every catalog as single rocks. Each one looks like two, circling face to face and hiding each other twice per turn.",
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/locked-doubles.md",
@@ -229,6 +229,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-24 04:53",
+   "id": "locked-doubles",
+   "t": "Seven asteroids that everybody lists as single rocks look like pairs. Henyey and Goffin are the clearest."
+  },
+  {
    "d": "2026-12-24 02:22",
    "id": "locked-doubles",
    "t": "New find: two asteroids that eclipse themselves. Each one is a double that hides behind itself twice per turn, and two telescopes saw it."
@@ -282,11 +287,6 @@
    "d": "2026-12-23 21:42",
    "id": "not-extinct",
    "t": "Nine more plants on the extinct list turn out to be alive, going by published reports. The 787 still missing are now listed by place, so people can go and look."
-  },
-  {
-   "d": "2026-12-23 21:14",
-   "id": "family-spread",
-   "t": "New: caught an asteroid family still flying apart. Its speed gives the age: about 175 million years."
   }
  ]
 }

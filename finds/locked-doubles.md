@@ -1,6 +1,6 @@
-# Two asteroids that eclipse themselves
+# Seven asteroids that are really pairs
 
-**(16941) and Lewispearce are listed as single rocks. But twice per turn, part of each one disappears behind the other part. They're doubles.**
+**Henyey, Goffin, Magni and four more are in every catalog as single rocks. Each one looks like two, circling face to face and hiding each other twice per turn.**
 
 *Space. Strong: one proof is still missing.*
 
@@ -8,91 +8,97 @@
 
 Almost every asteroid is only a dot of light, even in big telescopes. So you can't just look and see if it is one rock or two.
 
-As a pair turns, its dot of light wobbles a tiny bit. The Gaia telescope is good enough to see that. I checked 4,306 asteroids: whose light circles exactly once per turn, in step with the body? 43 stood out, where luck would give less than one.
+But if there are two, and you look from the side, one hides the other twice per turn. The light drops suddenly and deep. A single rock can only fade slowly.
 
-But one lopsided rock can wobble too. So I made a test before looking. If there are two rocks, one must hide the other twice per turn when we see them from the side. The light has to drop, suddenly and deep.
+ZTF, a telescope in California, photographs the sky every few nights. I took slowly turning asteroids whose shape is known and asked: is light missing at exactly the moments when a second rock would hide? For most the answer is no. A handful stood out.
 
-A second space telescope, TESS, had both in view at the right time. (16941) dropped to about half its light twice per turn, 45 times out of 45. Lewispearce did it 25 times out of 25. When TESS saw them more from above, the drops were gone, as they should be.
+Then I looked them up in TESS, a space telescope that had watched some of them for weeks. Henyey, listed as one rock since 1928, falls to about 40% of its light twice per turn. 45 drops were due, 45 came. When TESS saw it from another angle, the drops were gone, as they should be.
 
-Then I asked ZTF, a telescope in California. I worked out beforehand how much light should be missing each time it looked. For (16941) the answer came out at 1.02, where 1 is a perfect hit.
-
-One question is left. The two halves could be apart, circling each other face to face. Or they could be touching, like a peanut. The numbers favour apart, but they don't rule out touching.
+Goffin is the prettiest. Each of its drops has two dips. In one, a rock passes in front of the other. In the other, its shadow falls on it. The gap between them has to match the angle between the Sun and the telescope. In December 2021 that angle was 20 degrees and the gap 19.5. A month earlier it was 17 and the gap 16. A year earlier it was about 0, and there was only one dip.
 
 ## Why it matters
 
-- Pairs that always face each other are a special kind. The first one was only recognised in 2000.
-- If the two rocks are apart, you can weigh them. That tells you whether they are solid or a loose pile of rubble.
-- The Gaia team has hundreds of suspects like these. This shows a quick way to test them with pictures that already exist.
+- Pairs that always face each other are rare finds. They tell how rocks in space split up and settle down.
+- With a pair you can weigh both rocks, from nothing but light.
+- The method needs no new telescope. It works on pictures that already exist, for thousands of asteroids.
 
 ## What is not proven
 
-- The Gaia team had both on its list of suspects first. New are the eclipses.
-- Apart or touching is not settled. For (16941) the case for apart is strong, for Lewispearce it is weaker.
-- The light alone could be copied by a single rock of just the right shape. But that shape fails on what Gaia measured, and on the pictures it hadn't seen.
-- I found no earlier report of eclipses in either one, but I could have missed one.
-- Sizes and distances are rough.
-- Most of the 43 are probably just lopsided single rocks.
+- How sure: Henyey and Goffin very strong, Magni and (9557) strong, Cezanne, (49938) and (66770) probable.
+- A thin bridge between the two rocks, like a barbell, can't be ruled out from light alone. No asteroid like that is known. For Cezanne even a thicker neck would fit.
+- Nobody has seen the two rocks as two dots yet.
+- Distances are right to 20 or 30%, densities to about a factor of two. I tested that on two pairs that were known before.
+- Six more hide a part of themselves, but they could also be one body shaped like a peanut: (16941), Lewispearce, (41460), (51263), (24513) and the Jupiter Trojan Erichthonios.
+- I found no earlier report for any of the seven, but I could have missed one.
 - Not checked by other scientists yet.
 
 ## What comes next
 
-- Lewispearce can be seen from the side again from August 2027 to February 2028. A good amateur telescope can check it.
-- (7065) is the best suspect still open. No telescope I have data from saw it from the side.
-- The ZTF trick works for any asteroid with a known shape. I'm running it on 2,086 of them now.
+- Cezanne can be seen from the side right now, until the end of January 2027. I wrote down 68 drops before they happen, and the ZTF pictures of the next weeks will grade me.
+- 7,244 more asteroids are being tested.
+- Goffin is next seen from the side from December 2029, Henyey in spring 2032. Both are bright enough for good amateur telescopes.
 
 ## The numbers
 
 | | |
 |---|---|
-| (16941), one turn | 25.344 hours |
-| (16941), drops seen by TESS | 45 of 45, down to about half the light |
-| (16941), missing light in ZTF | 1.02 of what was foretold, plus or minus 0.08 |
-| (16941), the two parts, if apart | 35 to 50 km from centre to centre, the small one about 0.7 of the big one |
-| Lewispearce, one turn | 23.474 hours |
-| Lewispearce, drops seen by TESS | 25 of 25 (48 of 48 in the whole month) |
-| Lewispearce, missing light in ZTF | 1.20 of what was foretold, plus or minus 0.16 |
-| Known double that looks the same | (761) Brendelia |
-| Ordinary asteroids that look like this | 0 of 23 |
+| Asteroids tested so far | 1,581 |
+| Henyey, one turn | 31.5 hours |
+| Henyey, how badly each picture fits | one rock 3,027, touching 1,884, two rocks 952. Perfect: about 957 |
+| Goffin, one turn | 29.1 hours |
+| Goffin, gap between hiding and shadow | 19.5 degrees, give or take 1. Foretold: 20 |
+| Magni, one turn | 22.4 hours |
+| Magni, how badly each picture fits | one rock 1,315, touching 936, two rocks 786. Perfect: about 786 |
+| (9557), one turn | 53.6 hours |
+| (9557), how badly each picture fits | one rock 764, touching 619, two rocks 392. Perfect: about 614 |
+| Cezanne, how badly each picture fits | one rock 1,122, touching 734, two rocks 505. Perfect: about 535 |
+| (49938), how badly each picture fits | one rock 944, touching 568, two rocks 460. Perfect: about 589 |
+| (66770), how badly each picture fits | one rock 651, touching 700, two rocks 530. Perfect: about 579 |
 
-## The drops
+## Goffin's double dips
 
-Dots are what TESS saw. Blue is the published shape, made as one rock. Red is two rocks. The drops start and end with a sharp corner, and the second one has a flat bottom: that is when the small one is completely hidden, or right in front.
+On the left one full turn, seen by TESS in December 2021. In the middle and on the right the two drops, close up. The red lines are not fitted. They stand where the angle between Sun and telescope says they must.
 
-![(16941), January and February 2020, all turns laid on top of each other.](../img/double_16941.png)
+![(1722) Goffin: a rock passes, then its shadow.](../img/double_goffin.png)
 
-*(16941), January and February 2020, all turns laid on top of each other.*
+*(1722) Goffin: a rock passes, then its shadow.*
 
-## The second one
+## Henyey from two sides
 
-Lewispearce was seen from 7 degrees off. The drops are there, not quite as deep and with softer corners.
+Dots are what TESS saw. Red is two rocks. Blue is the best that any single rounded rock can do. On top we look from the side, below from 25 degrees off. The same asteroid, but the drops are gone.
 
-![(6916) Lewispearce, November 2022.](../img/double_6916.png)
+![(1365) Henyey in autumn 2023 and spring 2025, all turns laid on top of each other.](../img/double_1365.png)
 
-*(6916) Lewispearce, November 2022.*
+*(1365) Henyey in autumn 2023 and spring 2025, all turns laid on top of each other.*
 
-## The telescope in California
+## Cezanne, Magni and (49938)
 
-Red dots are the moments when we saw (16941) from the side. When the two parts line up, the light goes missing. Grey dots are from years when we saw it more from above, and nothing is missing.
+Cezanne's two rocks are not equal. One drop is deep and pointed, the other has a flat bottom: that is when the small one is completely hidden, or right in front. From that I worked out how much its light should wobble: 39% of its radius. The Gaia telescope had measured 45%, plus or minus 9.
 
-![(16941) in ZTF, 2019 to 2026, against the published one-rock shape.](../img/double_ztf.png)
+![Cezanne in April 2025, Magni in February 2021, (49938) in summer 2023.](../img/double_pairs.png)
 
-*(16941) in ZTF, 2019 to 2026, against the published one-rock shape.*
+*Cezanne in April 2025, Magni in February 2021, (49938) in summer 2023.*
 
-## Is the wobble real?
+## A third telescope as the judge
 
-Three asteroids were photographed by space probes, so their true shape is known. It says exactly how far their light must wobble. Gaia measured 0.99 of that for Ida, 1.00 for Gaspra and 1.06 for Eros.
+I froze my picture of each pair and asked it how bright the asteroid should have been each time Gaia looked, years earlier, from 2014 to 2020. Red dots are moments when light should be missing. On the line means exactly as foretold. For Cezanne, Magni and (49938) it was right there. Henyey had only three such moments: two hits, one miss.
+
+![Foretold loss of light against the loss that Gaia measured.](../img/double_gaia.png)
+
+*Foretold loss of light against the loss that Gaia measured.*
 
 ## How I tried to break it
 
-- A separate AI program went at it three times with its own code. It gave one rock and two rocks the same free shape, and only added the hiding. For (16941) the misfit fell from 464 to 235, for Lewispearce from 361 to 272. Put at the wrong moments, the hiding gained at most 2.
-- With Gaia's positions added, (16941) scores 192 as two rocks apart, 209 touching, 258 as one rock with a waist. Lower is better.
-- I cut the measurements in halves, and into odd and even turns. The drops stay.
-- (101890) was a suspect too. TESS saw no drops, so the test can say no.
-- For an hour I believed it was proven that (16941) is two rocks apart. Then the checking program found a mistake in its own numbers, and I toned it down.
+- One rock and two rocks get exactly the same free shape. Only the hiding is added. If I put the hiding at wrong moments, it gains nothing.
+- Could a lumpy rock fake it? I put real ones, Eros and Ida, photographed by spacecraft, and three made-up peanuts in the place of the pairs. None did.
+- A separate AI program started again from the raw pictures, with its own code and the order to kill the claims. Henyey and Goffin hold, it says, very strong. Magni, Cezanne and (49938) it calls probable. It didn't check (9557) and (66770).
+- Known pairs came out by themselves: 5 of 8. For two of them I compared the density with the published one. It fits, but only roughly.
+- Six that looked promising did not hold up, and I dropped them.
+- The first two I published last night, (16941) and Lewispearce, stay in the weaker group.
 
 ## Links
 
-- [Full page with the list of 43, data and code](https://github.com/yoitsblang/asteroid-finds/tree/main/locked-doubles)
-- [The Gaia team's list, December 2026](https://arxiv.org/abs/2612.04628)
+- [Full page with data, code and every mistake](https://github.com/yoitsblang/asteroid-finds/tree/main/locked-doubles)
+- [The shape archive I used](https://damit.cuni.cz/projects/damit/)
 
 [All finds](../README.md)
