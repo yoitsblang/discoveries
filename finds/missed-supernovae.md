@@ -1,6 +1,6 @@
-# 121 exploding stars nobody announced
+# 183 exploding stars nobody announced
 
-**A satellite saw 121 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them.**
+**A satellite saw 183 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them, and a telescope in Chile caught 14 of them by chance.**
 
 *Space. Strong: one proof is still missing.*
 
@@ -10,7 +10,9 @@ Now and then a whole star explodes. For a few weeks it can shine about as bright
 
 Astronomers keep an official list of these explosions. The Gaia satellite passes over every spot in the sky about once a month, so it caught some by accident. Its full record came out on 2 December 2026.
 
-I went through the whole sky in that record and looked for a new light on a galaxy that flares up and fades. Hundreds were already known. These 121 were in none of the lists I checked, the full official register included. The satellite's own computer had already sorted 62 of them under "supernova", 55 of those back in 2022, but nobody had followed that up or reported them one by one.
+I went through the whole sky in that record and looked for a new light on a galaxy that flares up and fades. Hundreds were already known. These 183 were in none of the lists I checked, the full official register included. The satellite's own computer had already sorted 124 of them under "supernova", 86 of those back in 2022, but nobody had followed that up or reported them one by one.
+
+Then came the best test. A telescope in Chile happened to photograph some of the same spots in those same weeks, for other reasons. On 14 of them the new star is right there, and in a photo from another year it is gone.
 
 It also shows where people miss them: close to the bright middle of a galaxy. Of the brighter explosions there, 12 of 32 went unnoticed. Farther out it was 10 of 224.
 
@@ -26,26 +28,34 @@ A few other people are doing the same right now. What they already registered is
 
 - Six from my first list were wrong or too doubtful and are out again. One was a supernova that two people had reported in 2015.
 - Nobody took a proper spectrum of them, as far as I know, so they stay "probable" supernovae.
-- 39 of the 121 sit right in the middle of their galaxy. There a black hole tearing up a star is also possible.
+- 39 of the 121 in larger galaxies sit right in the middle of their galaxy. There a black hole tearing up a star is also possible.
 - A survey team may have seen some and never told anyone.
 - Not checked by a professional astronomer.
 
 ## What comes next
 
-- Some were caught by chance on photos of a telescope in Chile. Those photos are being measured now.
-- A second group in smaller galaxies is being checked.
-- Official credit needs an account at that register, made by Brandon.
+- About 240 more candidates without a label are being looked at.
+- Official credit needs an account at that register, made by Brandon. Others are registering theirs every day.
 
 ## The numbers
 
 | | |
 |---|---|
-| Found | 121 |
+| Found | 183 |
 | Exploded | 2014 to 2019 |
-| Already labelled "supernova" by the satellite's computer | 62 of the 121 |
+| Also on photos from Chile | 14 |
+| Already labelled "supernova" by the satellite's computer | 124 of the 183 |
 | Missed near a galaxy's middle, brighter ones | 12 of 32 |
 | Missed farther out, same brightness | 10 of 224 |
 | Compared with the official register | all 217,852 entries, 25 December 2026 |
+
+## Caught by a second telescope
+
+Left: a photo taken in Chile while the satellite saw the explosion. Right: the same spot in another year. The circle marks the place the satellite gave.
+
+![Photos: Dark Energy Camera, NOIRLab Astro Data Archive.](../img/missed_sn2.png)
+
+*Photos: Dark Energy Camera, NOIRLab Astro Data Archive.*
 
 ## Four of them
 
