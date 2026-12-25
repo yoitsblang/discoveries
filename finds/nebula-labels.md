@@ -56,12 +56,12 @@ Each line is the light of one nebula, split by color. A tall spike means glowing
 ## What the checker changed
 
 - I had written that only nebulae were hit. Wrong: the tags of one kind of young hot star (Herbig stars) changed a lot too.
-- Of my examples, a third turned out to show mostly their star. So the fairest test above was added.
+- In 37 of the 57 I could look at, Gaia's data don't show both glows. Often it sees mostly the star. So the fairest test above was added.
 - Two of the "wrong" ones became Wolf-Rayet stars, which is not really wrong.
 
 ## Who was first
 
-The Gaia team says in its own paper how few nebula tags there are (45) and what many of them look like. That known nebulae mostly end up as young stars, I found written nowhere. A French and Slovak team checked the old map's nebula tags one by one in 2026.
+The Gaia team says in its own paper how few nebula tags there are (45) and what many of them look like. That known nebulae mostly end up as young stars, I found written nowhere. A team of amateur and professional astronomers checked the old map's nebula tags one by one in 2026.
 
 ## Links
 
