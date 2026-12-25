@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 17:39",
+ "updated": "2026-12-24 20:22",
  "finds": [
   {
    "id": "white-dwarfs",
@@ -179,7 +179,7 @@
    "s": 2,
    "a": "Life",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/not-extinct.md",
-   "d": "2026-12-23"
+   "d": "2026-12-24"
   },
   {
    "id": "dust-tail",
@@ -274,6 +274,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-24 20:22",
+   "id": "not-extinct",
+   "t": "69 more plants marked extinct in one country or state turn out to be alive there"
+  },
+  {
    "d": "2026-12-24 17:39",
    "id": "white-dwarfs",
    "t": "Two dead stars hide behind red ones. For five years one of them was on a list as a possible planet."
@@ -327,11 +332,6 @@
    "d": "2026-12-23 22:36",
    "id": "tap-water",
    "t": "New: once a water system gets an official order it drops down the EPA's list, but about half break a limit again within a year. Look up your town."
-  },
-  {
-   "d": "2026-12-23 22:27",
-   "id": "dark-comets",
-   "t": "New: 150,017 asteroids checked for hidden comets. Almost none. At most 1 in 18,000 can be like the big ones near Earth, and two are worth watching."
   }
  ]
 }

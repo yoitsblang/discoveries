@@ -38,6 +38,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **24 December 2026:** 69 more plants marked extinct in one country or state turn out to be alive there
 - **24 December 2026:** Two dead stars hide behind red ones. For five years one of them was on a list as a possible planet.
 - **24 December 2026:** New find: of the new power plants due within a year, 23% start on time. You can look up every planned plant in your state on the predictions site.
 - **24 December 2026:** Not seven, but 46 asteroids look like pairs. I searched 5,933 of them, then let a telescope judge that I had never used. It says two rocks.
