@@ -21,6 +21,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [Weighing 155 asteroids](finds/asteroid-weights.md) | When a small asteroid flies past a big one, the big one bends its path. From 11,018 small ones I worked out the weight of 155 big ones, three of them never weighed this way before. | Solid |
 | [The asteroid alarm uses a star map from 2015](finds/atlas-stars.md) | ATLAS watches the whole sky for asteroids heading our way. It measures them against stars where they stood in 2015, and the stars have moved since. | Solid |
 | [Sunlight steers asteroids](finds/sun-push.md) | The heat an asteroid gives off pushes it a few feet to a few dozen feet off course every year. I checked a brand-new claim that you can see this in the main belt. It holds. | Solid |
+| ["In theaters May 7." Will it be?](finds/release-dates.md) | A film dated half a year to a year ahead comes out on time only 54% of the time. In the last month before release it's 95%. | Solid |
 | ["Power back by 6 PM." Is it?](finds/power-back.md) | At a big California power company the first time shown was right for 84% of customers. In small neighborhood outages it was 70%. | Solid |
 | ["Fire contained by August 15." Is it?](finds/wildfire-dates.md) | For large US wildfires the first official date was met 56% of the time, but only 15% were contained within a day of it. Early and late are about equally common. | Solid |
 | [The official aftershock forecasts hold up. The archive makes them look wrong.](finds/aftershocks.md) | After each sizeable US quake the government publishes the chance of more. The forecasts that were followed by a bigger quake get deleted. Put them back, and the chances fit. | Solid |
@@ -49,6 +50,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **25 December 2026:** New: how often do release dates of films and games hold? Half a year ahead, about as often as a coin lands heads.
 - **25 December 2026:** Power outages: two more companies counted. In Utah 75% were over in time, in Nova Scotia 80%, in California 65%.
 - **25 December 2026:** Power cuts: the time on the map is right for 84% of customers, 70% when just your street is out.
 - **25 December 2026:** Now 183 exploding stars nobody announced, and 14 of them are on photos from a telescope in Chile.
