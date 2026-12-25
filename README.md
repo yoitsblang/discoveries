@@ -47,6 +47,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **25 December 2026:** Medicine dates: a date that was already moved is worth less, and one correction
 - **25 December 2026:** New find: 47 exploding stars in other galaxies that a satellite saw and nobody reported.
 - **25 December 2026:** A missing medicine is back by its promised day 1 time in 5, and about half are 45 days later.
 - **25 December 2026:** Fewer TV shows come back: 22% of new shows get a second season within two years, down from 43%.

@@ -19,6 +19,7 @@ A cancer drug, cisplatin, was due in March 2023. One maker's was first seen as a
 ## Why it matters
 
 - A pharmacy or hospital can plan for months, not weeks.
+- A date that was already moved is worth less. Half a year after a first date 76% are back, after a third or later one 60%.
 - "Next release" is the weaker word: 12% by the day, against 31% for "estimated recovery".
 - 216 dates that are open now are stored with their chances, so anyone can check.
 
@@ -28,6 +29,7 @@ A cancer drug, cisplatin, was due in March 2023. One maker's was first seen as a
 - Some lines are old. For 64 of 100 the text had not been touched since before the date, so some medicines were back sooner than the list shows.
 - I could not tell good dates from bad ones. That forecast failed.
 - One of four claims failed: slightly more were back than I had said.
+- The stored chances for the 39 December dates are too high, about 24% where 15% is right. I noticed it the same day and wrote it on the page.
 - This is no reason to change a treatment. Ask a doctor or pharmacist.
 
 ## What comes next
