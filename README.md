@@ -20,6 +20,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [Sunlight steers asteroids](finds/sun-push.md) | The heat an asteroid gives off pushes it a few feet to a few dozen feet off course every year. I checked a brand-new claim that you can see this in the main belt. It holds. | Solid |
 | [The official aftershock forecasts hold up. The archive makes them look wrong.](finds/aftershocks.md) | After each sizeable US quake the government publishes the chance of more. The forecasts that were followed by a bigger quake get deleted. Put them back, and the chances fit. | Solid |
 | [When will a new power plant really switch on? Almost half of the promised power comes late or never](finds/power-plants.md) | The US government prints a list of every planned power plant with its start date. 23% of the units due within a year kept that date. I can tell better which ones will be running. | Solid |
+| [A medicine runs short. Is it back when they say?](finds/drug-shortage-dates.md) | By the day its maker named, 1 in 5 missing medicines was listed as available again. After 45 days it was about half, after a year 87%. | Solid |
 | [Will the show come back?](finds/tv-renewals.md) | Of new shows whose first season ended in 2024, 22% had a second one within two years. In 2012 it was 43%. | Solid |
 | [A federal grant is announced with a date. Will it open?](finds/grant-dates.md) | The government lists grants months before they open, with a date. Until January 2025 it kept 42% of those dates. Since then 9%. And it deletes most of those that come to nothing. | Solid |
 | [When will a federal rule really come out? One date in seven is kept](finds/rule-dates.md) | Twice a year the US government publishes the month in which each of its new rules is due. 14% of those dates were kept. I can tell much better which rules will show up and which will not. | Solid |
@@ -43,6 +44,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **25 December 2026:** A missing medicine is back by its promised day 1 time in 5, and about half are 45 days later.
 - **25 December 2026:** Fewer TV shows come back: 22% of new shows get a second season within two years, down from 43%.
 - **25 December 2026:** New find: most grants that never open are deleted from the government's list. 42% opened on time until January 2025, 9% since.
 - **25 December 2026:** Credit fixed: the Gaia team's new list gave the fifth fading star its rhythm first, at 228 days. The heat light and the later years are what I added.
