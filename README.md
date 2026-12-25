@@ -41,6 +41,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **25 December 2026:** Heat light shows it: in three of the five fading stars something passes in front of the star. A fourth is unclear, and the fifth beats every 230 days in heat light too.
 - **25 December 2026:** New find: five stars that fade behind something, probably dust, while a small oxygen glow beside them never changes. What they are is not known yet.
 - **25 December 2026:** New find: the new Gaia star map calls most known planetary nebulae young stars. The old map did it much better.
 - **24 December 2026:** New find: the official aftershock forecasts hold up. The archive makes them look wrong, because a forecast is deleted when a bigger quake follows.

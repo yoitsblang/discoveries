@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 02:54",
+ "updated": "2026-12-25 04:10",
  "finds": [
   {
    "id": "white-dwarfs",
@@ -301,6 +301,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-25 04:10",
+   "id": "steady-glow",
+   "t": "Heat light shows it: in three of the five fading stars something passes in front of the star. A fourth is unclear, and the fifth beats every 230 days in heat light too."
+  },
+  {
    "d": "2026-12-25 02:54",
    "id": "steady-glow",
    "t": "New find: five stars that fade behind something, probably dust, while a small oxygen glow beside them never changes. What they are is not known yet."
@@ -354,11 +359,6 @@
    "d": "2026-12-24 01:09",
    "id": "fast-asteroids",
    "t": "The first paper is out: 58 fast asteroids went to a journal, the Minor Planet Bulletin."
-  },
-  {
-   "d": "2026-12-24 00:06",
-   "id": "hidden-moons",
-   "t": "Hidden moons, one more test: Gaia's own brightness does not settle the new ones, and one of the 40 is now doubtful."
   }
  ]
 }
