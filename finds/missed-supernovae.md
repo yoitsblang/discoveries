@@ -22,7 +22,7 @@ A few other people are doing the same right now. What they already registered is
 ## What is not proven
 
 - Nobody took a proper spectrum of them, as far as I know, so they stay "probable" supernovae.
-- 11 or more sit right in the middle of their galaxy. There a black hole tearing up a star is also possible.
+- 24 of the 47 sit right in the middle of their galaxy. There a black hole tearing up a star is also possible.
 - A survey team may have seen some and never told anyone.
 - Not checked by a professional astronomer.
 
