@@ -5,6 +5,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | Find | In one line | How sure |
 |---|---|---|
 | [Two dead stars hiding behind red ones](finds/white-dwarfs.md) | A white dwarf is the burnt-out core of a star like the Sun. These two are so faint that you only notice them when they go behind their neighbor. | Strong |
+| [Five stars that fade while their glow stays on](finds/steady-glow.md) | Five dusty stars grow dim and bright again, up to 12 times. A faint oxygen glow beside each one doesn't change at all, as far as Gaia can tell. What they are, nobody knows yet. | Strong |
 | [The star map that mistakes nebulae for baby stars](finds/nebula-labels.md) | Europe's Gaia telescope released its new star map this month. Most known glowing gas clouds in it carry the wrong name tag. The last version did it much better. | Solid |
 | [43 “planets” that are really stars](finds/not-planets.md) | When a small dip repeats, everybody thinks of a planet passing in front. For these, a star is passing behind. | Solid |
 | [New timetables for 50 planets](finds/planet-clocks.md) | If you want to watch a planet cross its star, you need to know when. Many public timetables have run off by now. | Solid |
@@ -40,6 +41,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **25 December 2026:** New find: five stars that fade behind something, probably dust, while a small oxygen glow beside them never changes. What they are is not known yet.
 - **25 December 2026:** New find: the new Gaia star map calls most known planetary nebulae young stars. The old map did it much better.
 - **24 December 2026:** New find: the official aftershock forecasts hold up. The archive makes them look wrong, because a forecast is deleted when a bigger quake follows.
 - **24 December 2026:** 69 more plants marked extinct in one country or state turn out to be alive there

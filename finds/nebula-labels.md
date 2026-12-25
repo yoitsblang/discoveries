@@ -32,7 +32,7 @@ The likely reason is schooling. The computer learned from only 23 nebulae this t
 ## What comes next
 
 - Wait for the Gaia help desk.
-- 11 stars with a good nebula score are on no list I have. One of them is a strange one and is being checked now.
+- 11 stars with a good nebula score are on no list I have. One of them led to the five stars with a steady glow.
 
 ## The numbers
 

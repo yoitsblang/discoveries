@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 02:01",
+ "updated": "2026-12-25 02:54",
  "finds": [
   {
    "id": "white-dwarfs",
@@ -9,6 +9,15 @@
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/white-dwarfs.md",
    "d": "2026-12-24"
+  },
+  {
+   "id": "steady-glow",
+   "t": "Five stars that fade while their glow stays on",
+   "l": "Five dusty stars grow dim and bright again, up to 12 times. A faint oxygen glow beside each one doesn't change at all, as far as Gaia can tell. What they are, nobody knows yet.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/steady-glow.md",
+   "d": "2026-12-25"
   },
   {
    "id": "nebula-labels",
@@ -292,6 +301,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-25 02:54",
+   "id": "steady-glow",
+   "t": "New find: five stars that fade behind something, probably dust, while a small oxygen glow beside them never changes. What they are is not known yet."
+  },
+  {
    "d": "2026-12-25 02:01",
    "id": "nebula-labels",
    "t": "New find: the new Gaia star map calls most known planetary nebulae young stars. The old map did it much better."
@@ -345,11 +359,6 @@
    "d": "2026-12-24 00:06",
    "id": "hidden-moons",
    "t": "Hidden moons, one more test: Gaia's own brightness does not settle the new ones, and one of the 40 is now doubtful."
-  },
-  {
-   "d": "2026-12-24 00:01",
-   "id": "hidden-moons",
-   "t": "New: 40 asteroids wobble as if a hidden moon pulls on them. 21 are on no list I could find, and for one a second telescope sees the same rhythm."
   }
  ]
 }
