@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 20:22",
+ "updated": "2026-12-24 20:30",
  "finds": [
   {
    "id": "white-dwarfs",
@@ -108,6 +108,15 @@
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/sun-push.md",
    "d": "2026-12-23"
+  },
+  {
+   "id": "aftershocks",
+   "t": "The official aftershock forecasts hold up. The archive makes them look wrong.",
+   "l": "After each sizeable US quake the government publishes the chance of more. The forecasts that were followed by a bigger quake get deleted. Put them back, and the chances fit.",
+   "s": 3,
+   "a": "Safety",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/aftershocks.md",
+   "d": "2026-12-24"
   },
   {
    "id": "power-plants",
@@ -274,6 +283,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-24 20:30",
+   "id": "aftershocks",
+   "t": "New find: the official aftershock forecasts hold up. The archive makes them look wrong, because a forecast is deleted when a bigger quake follows."
+  },
+  {
    "d": "2026-12-24 20:22",
    "id": "not-extinct",
    "t": "69 more plants marked extinct in one country or state turn out to be alive there"
@@ -327,11 +341,6 @@
    "d": "2026-12-24 00:01",
    "id": "asteroid-sizes",
    "t": "New: a ruler made of light. Slowly spinning asteroids are listed 11 to 15% too big in some of the lists everybody uses."
-  },
-  {
-   "d": "2026-12-23 22:36",
-   "id": "tap-water",
-   "t": "New: once a water system gets an official order it drops down the EPA's list, but about half break a limit again within a year. Look up your town."
   }
  ]
 }

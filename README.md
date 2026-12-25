@@ -16,6 +16,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [Weighing 155 asteroids](finds/asteroid-weights.md) | When a small asteroid flies past a big one, the big one bends its path. From 11,018 small ones I worked out the weight of 155 big ones, three of them never weighed this way before. | Solid |
 | [The asteroid alarm uses a star map from 2015](finds/atlas-stars.md) | ATLAS watches the whole sky for asteroids heading our way. It measures them against stars where they stood in 2015, and the stars have moved since. | Solid |
 | [Sunlight steers asteroids](finds/sun-push.md) | The heat an asteroid gives off pushes it a few feet to a few dozen feet off course every year. I checked a brand-new claim that you can see this in the main belt. It holds. | Solid |
+| [The official aftershock forecasts hold up. The archive makes them look wrong.](finds/aftershocks.md) | After each sizeable US quake the government publishes the chance of more. The forecasts that were followed by a bigger quake get deleted. Put them back, and the chances fit. | Solid |
 | [When will a new power plant really switch on? Almost half of the promised power comes late or never](finds/power-plants.md) | The US government prints a list of every planned power plant with its start date. 23% of the units due within a year kept that date. I can tell better which ones will be running. | Solid |
 | [When will a federal rule really come out? One date in seven is kept](finds/rule-dates.md) | Twice a year the US government publishes the month in which each of its new rules is due. 14% of those dates were kept. I can tell much better which rules will show up and which will not. | Solid |
 | [The government replaced a formula that worked](finds/rail-crossings.md) | A public tool says how many crashes to expect at every US rail crossing. Its formula from the 1980s was almost exactly right. The one that replaced it in 2020 is far off. | Solid |
@@ -38,6 +39,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **24 December 2026:** New find: the official aftershock forecasts hold up. The archive makes them look wrong, because a forecast is deleted when a bigger quake follows.
 - **24 December 2026:** 69 more plants marked extinct in one country or state turn out to be alive there
 - **24 December 2026:** Two dead stars hide behind red ones. For five years one of them was on a list as a possible planet.
 - **24 December 2026:** New find: of the new power plants due within a year, 23% start on time. You can look up every planned plant in your state on the predictions site.
