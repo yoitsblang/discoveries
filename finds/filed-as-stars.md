@@ -1,6 +1,6 @@
 # 82 exploding stars filed as ordinary ones
 
-**A computer sorted 780,000 flickering stars. Some of them were not flickering. They blew up once, in other galaxies. I found 82 that nobody seems to have reported.**
+**A computer sorted 780,000 flickering stars. Some of them were not flickering. They blew up once, in other galaxies. I found 82 that nobody seems to have reported to the official register.**
 
 *Space. Strong: one proof is still missing.*
 
@@ -14,7 +14,7 @@ Then I took photos from the week of the flare and removed everything that is als
 
 The brightest is F1. It lit up a galaxy 370 million light-years away in spring 2018, bright enough that such a thing is normally reported within days. It still shows up in three separate sets of data. I found no report of it.
 
-11 of the 82 were already in this app, because they also left a hole in the survey's master pictures. Finding them twice, in two different ways, is a good sign. So 71 are new.
+11 of the 82 were already in this app, because they also left a hole in the survey's master pictures. Finding them twice, in two different ways, is a good sign. 5 more were already in a 2021 table by Braden Garretson and others, who let a computer sort 12,993 light curves. I missed that at first. So 66 are new.
 
 That this star list contains some known supernovae was shown before me, by Jiashuo Zhang in July 2025. New are the ones that were in no list of explosions.
 
@@ -41,7 +41,7 @@ That this star list contains some known supernovae was shown before me, by Jiash
 | | |
 |---|---|
 | Found | 82 |
-| New in this app | 71 |
+| New | 66 |
 | Flared | March 2018 to January 2019 |
 | Known supernovae that pass the picture test | 22 of 22 |
 | Empty places that pass it | 0 of 20 |
