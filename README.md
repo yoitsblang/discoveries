@@ -5,6 +5,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | Find | In one line | How sure |
 |---|---|---|
 | [Two dead stars hiding behind red ones](finds/white-dwarfs.md) | A white dwarf is the burnt-out core of a star like the Sun. These two are so faint that you only notice them when they go behind their neighbor. | Strong |
+| [The star map that mistakes nebulae for baby stars](finds/nebula-labels.md) | Europe's Gaia telescope released its new star map this month. Most known glowing gas clouds in it carry the wrong name tag. The last version did it much better. | Solid |
 | [43 “planets” that are really stars](finds/not-planets.md) | When a small dip repeats, everybody thinks of a planet passing in front. For these, a star is passing behind. | Solid |
 | [New timetables for 50 planets](finds/planet-clocks.md) | If you want to watch a planet cross its star, you need to know when. Many public timetables have run off by now. | Solid |
 | [46 asteroids that look like pairs](finds/locked-doubles.md) | They are in every catalog as single rocks. Each one looks like two, circling face to face and hiding each other twice per turn. | Strong |
@@ -39,6 +40,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **25 December 2026:** New find: the new Gaia star map calls most known planetary nebulae young stars. The old map did it much better.
 - **24 December 2026:** New find: the official aftershock forecasts hold up. The archive makes them look wrong, because a forecast is deleted when a bigger quake follows.
 - **24 December 2026:** 69 more plants marked extinct in one country or state turn out to be alive there
 - **24 December 2026:** Two dead stars hide behind red ones. For five years one of them was on a list as a possible planet.

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 20:30",
+ "updated": "2026-12-25 02:01",
  "finds": [
   {
    "id": "white-dwarfs",
@@ -11,13 +11,22 @@
    "d": "2026-12-24"
   },
   {
+   "id": "nebula-labels",
+   "t": "The star map that mistakes nebulae for baby stars",
+   "l": "Europe's Gaia telescope released its new star map this month. Most known glowing gas clouds in it carry the wrong name tag. The last version did it much better.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/nebula-labels.md",
+   "d": "2026-12-25"
+  },
+  {
    "id": "not-planets",
    "t": "43 “planets” that are really stars",
    "l": "When a small dip repeats, everybody thinks of a planet passing in front. For these, a star is passing behind.",
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/not-planets.md",
-   "d": "2026-12-24"
+   "d": "2026-12-25"
   },
   {
    "id": "planet-clocks",
@@ -26,7 +35,7 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/planet-clocks.md",
-   "d": "2026-12-24"
+   "d": "2026-12-25"
   },
   {
    "id": "locked-doubles",
@@ -283,6 +292,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-25 02:01",
+   "id": "nebula-labels",
+   "t": "New find: the new Gaia star map calls most known planetary nebulae young stars. The old map did it much better."
+  },
+  {
    "d": "2026-12-24 20:30",
    "id": "aftershocks",
    "t": "New find: the official aftershock forecasts hold up. The archive makes them look wrong, because a forecast is deleted when a bigger quake follows."
@@ -336,11 +350,6 @@
    "d": "2026-12-24 00:01",
    "id": "hidden-moons",
    "t": "New: 40 asteroids wobble as if a hidden moon pulls on them. 21 are on no list I could find, and for one a second telescope sees the same rhythm."
-  },
-  {
-   "d": "2026-12-24 00:01",
-   "id": "asteroid-sizes",
-   "t": "New: a ruler made of light. Slowly spinning asteroids are listed 11 to 15% too big in some of the lists everybody uses."
   }
  ]
 }
