@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-25 14:55",
+ "updated": "2026-12-25 16:38",
  "finds": [
+  {
+   "id": "filed-as-stars",
+   "t": "82 exploding stars filed as ordinary ones",
+   "l": "A computer sorted 780,000 flickering stars. Some of them were not flickering. They blew up once, in other galaxies. I found 82 that nobody seems to have reported.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/filed-as-stars.md",
+   "d": "2026-12-25"
+  },
   {
    "id": "hidden-2018",
    "t": "95 exploding stars hidden as holes",
@@ -391,6 +400,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-25 16:38",
+   "id": "filed-as-stars",
+   "t": "82 exploding stars were filed as ordinary flickering stars. 71 of them are new here. The brightest lit up a galaxy 370 million light-years away in spring 2018, and I found no report of it."
+  },
+  {
    "d": "2026-12-25 14:55",
    "id": "hidden-2018",
    "t": "New: 95 probable exploding stars of 2018 that a sky survey only sees as holes, because their light got baked into its master pictures."
@@ -444,11 +458,6 @@
    "d": "2026-12-25 09:07",
    "id": "drug-shortage-dates",
    "t": "Medicine dates: a date that was already moved is worth less, and one correction"
-  },
-  {
-   "d": "2026-12-25 08:44",
-   "id": "missed-supernovae",
-   "t": "New find: 47 exploding stars in other galaxies that a satellite saw and nobody reported."
   }
  ]
 }
