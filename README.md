@@ -4,7 +4,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
-| [209 exploding stars nobody announced](finds/missed-supernovae.md) | A satellite saw 209 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them, and a telescope in Chile caught 45 of them by chance. | Strong |
+| [211 exploding stars nobody announced](finds/missed-supernovae.md) | A satellite saw 211 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them, and a telescope in Chile caught 46 of them by chance. | Strong |
 | [A star flare-up in our own galaxy, missed in 2013](finds/missed-nova.md) | Between September 2013 and April 2014 a dead star in our galaxy probably blew off its skin. I found no report of it. | Strong |
 | [94 planet sizes that cannot be trusted](finds/hidden-partners.md) | 94 stars with a possible planet have a second star right beside them that the usual lists do not mention. That makes the planet size wrong. | Solid |
 | [Two dead stars hiding behind red ones](finds/white-dwarfs.md) | A white dwarf is the burnt-out core of a star like the Sun. These two are so faint that you only notice them when they go behind their neighbor. | Strong |
@@ -50,6 +50,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **25 December 2026:** Two exploding stars I had thrown out are back: a survey's master picture had caught their light. Now 211.
 - **25 December 2026:** Now 209 exploding stars nobody announced: 45 are on photos from Chile, and four left a hole in a survey's master pictures.
 - **25 December 2026:** New: how often do release dates of films and games hold? Half a year ahead, about as often as a coin lands heads.
 - **25 December 2026:** Power outages: two more companies counted. In Utah 75% were over in time, in Nova Scotia 80%, in California 65%.
