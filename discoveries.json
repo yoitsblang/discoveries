@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 04:10",
+ "updated": "2026-12-25 04:42",
  "finds": [
   {
    "id": "white-dwarfs",
@@ -301,6 +301,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-25 04:42",
+   "id": "steady-glow",
+   "t": "Credit fixed: the Gaia team's new list gave the fifth fading star its rhythm first, at 228 days. The heat light and the later years are what I added."
+  },
+  {
    "d": "2026-12-25 04:10",
    "id": "steady-glow",
    "t": "Heat light shows it: in three of the five fading stars something passes in front of the star. A fourth is unclear, and the fifth beats every 230 days in heat light too."
@@ -354,11 +359,6 @@
    "d": "2026-12-24 02:22",
    "id": "locked-doubles",
    "t": "New find: two asteroids that eclipse themselves. Each one is a double that hides behind itself twice per turn, and two telescopes saw it."
-  },
-  {
-   "d": "2026-12-24 01:09",
-   "id": "fast-asteroids",
-   "t": "The first paper is out: 58 fast asteroids went to a journal, the Minor Planet Bulletin."
   }
  ]
 }

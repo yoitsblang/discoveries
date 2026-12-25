@@ -16,7 +16,7 @@ The night light is oxygen gas. It shines almost only in one exact blue-green col
 
 So the gas must sit outside the shadow. Gas like this only glows under very hard light, harder than an ordinary star gives, or in a violent crash of gas. Something hot may be hiding in there, or these are young stars that still swallow gas.
 
-The fifth star has a rhythm. It gets brighter about every 230 days, and its heat light beats at the same 230 days. Something there keeps time. What it is, I don't know.
+The fifth star has a rhythm. It gets brighter about every 230 days, and its heat light beats at the same 230 days. The Gaia team listed that rhythm first, at 228 days. I found it separately and added the heat light and the later years. What keeps the time, nobody knows yet.
 
 ## Why it matters
 
@@ -31,7 +31,7 @@ The fifth star has a rhythm. It gets brighter about every 230 days, and its heat
 - How far away they are. Three of them have a second, steady light close by that disturbs the distance measurement.
 - What the curtain is. Dust fits best, but it isn't proven.
 - What keeps the 230-day time. A partner on an orbit is one idea. I looked for its pull and found none.
-- Gaia already listed all five as stars with glowing gas. The steady glow is what I found on no list. I couldn't search two big star catalogues with a program, so somebody may know one of them.
+- Gaia already listed all five as changing stars with glowing gas, and the rhythm of the fifth one too. The steady glow is what I found on no list. I couldn't search two big star catalogues with a program, so somebody may know one of them.
 
 ## What comes next
 
@@ -71,6 +71,7 @@ Top: how bright the star was at each visit. Bottom: the same visits in five grou
 
 - I had called them old. That holds for none of them for sure.
 - I had said that the calcium glow of one star triples when it brightens. It only grows 1.2 to 1.5 times.
+- I had missed that the Gaia team's new list already gives the fifth star a rhythm of 228 days. They were first.
 - I had a much better chance figure for the 230-day rhythm. The honest one is about 0.7%.
 
 ## The star that keeps time: J1838+0818
