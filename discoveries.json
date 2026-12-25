@@ -148,7 +148,7 @@
   {
    "id": "grant-dates",
    "t": "A federal grant is announced with a date. Will it open?",
-   "l": "The government lists grants months before they open, with a date. Until January 2025 it kept 42% of those dates. Since then 9%. And it deletes the ones that come to nothing.",
+   "l": "The government lists grants months before they open, with a date. Until January 2025 it kept 42% of those dates. Since then 9%. And it deletes most of those that come to nothing.",
    "s": 3,
    "a": "Government",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/grant-dates.md",
@@ -312,7 +312,7 @@
   {
    "d": "2026-12-25 05:15",
    "id": "grant-dates",
-   "t": "New find: the government deletes the grants that never open. 42% opened on time until January 2025, 9% since."
+   "t": "New find: most grants that never open are deleted from the government's list. 42% opened on time until January 2025, 9% since."
   },
   {
    "d": "2026-12-25 04:42",

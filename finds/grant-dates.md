@@ -1,6 +1,6 @@
 # A federal grant is announced with a date. Will it open?
 
-**The government lists grants months before they open, with a date. Until January 2025 it kept 42% of those dates. Since then 9%. And it deletes the ones that come to nothing.**
+**The government lists grants months before they open, with a date. Until January 2025 it kept 42% of those dates. Since then 9%. And it deletes most of those that come to nothing.**
 
 *Government. Solid: two separate ways of checking agree.*
 
