@@ -4,6 +4,9 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
+| [47 exploding stars nobody reported](finds/missed-supernovae.md) | A satellite saw 47 stars blow up in other galaxies between 2014 and 2019. I found no report of any of them. | Strong |
+| [A star flare-up in our own galaxy, missed in 2013](finds/missed-nova.md) | Between September 2013 and April 2014 a dead star in our galaxy probably blew off its skin. I found no report of it. | Strong |
+| [94 planet sizes that cannot be trusted](finds/hidden-partners.md) | 94 stars with a possible planet have a second star right beside them that the usual lists do not mention. That makes the planet size wrong. | Solid |
 | [Two dead stars hiding behind red ones](finds/white-dwarfs.md) | A white dwarf is the burnt-out core of a star like the Sun. These two are so faint that you only notice them when they go behind their neighbor. | Strong |
 | [Five stars that fade while their glow stays on](finds/steady-glow.md) | Five dusty stars grow dim and bright again, up to 12 times. A faint oxygen glow beside each one doesn't change at all, as far as Gaia can tell. What they are, nobody knows yet. | Strong |
 | [The star map that mistakes nebulae for baby stars](finds/nebula-labels.md) | Europe's Gaia telescope released its new star map this month. Most known glowing gas clouds in it carry the wrong name tag. The last version did it much better. | Solid |
@@ -44,6 +47,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **25 December 2026:** New find: 47 exploding stars in other galaxies that a satellite saw and nobody reported.
 - **25 December 2026:** A missing medicine is back by its promised day 1 time in 5, and about half are 45 days later.
 - **25 December 2026:** Fewer TV shows come back: 22% of new shows get a second season within two years, down from 43%.
 - **25 December 2026:** New find: most grants that never open are deleted from the government's list. 42% opened on time until January 2025, 9% since.
