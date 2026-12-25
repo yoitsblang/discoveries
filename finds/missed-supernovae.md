@@ -14,7 +14,7 @@ I went through the whole sky in that record and looked for a new light on a gala
 
 Then came the best test. A telescope in Chile happened to photograph some of the same spots in those same weeks, for other reasons. On 46 of them the new star is right there, and in a photo from another year it is gone.
 
-Six stars left a trace that I found no mention of anywhere. A survey in California made its master pictures of the sky in 2018, just while they were exploding. Ever since, it sees a hole at those spots: light that should be there and is gone. Two of the six I had already thrown out as too faint. This brought them back.
+Six stars left a special trace. A survey in California made its master pictures of the sky in 2018, just while they were exploding. Ever since, it sees a hole at those spots: light that should be there and is gone. Two of the six I had already thrown out as too faint. This brought them back, and it led to a search of its own: "95 exploding stars hidden as holes".
 
 It also shows where people miss them: close to the bright middle of a galaxy. Of the brighter explosions there, 12 of 32 went unnoticed. Farther out it was 10 of 224.
 
