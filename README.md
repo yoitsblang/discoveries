@@ -4,7 +4,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
-| [47 exploding stars nobody announced](finds/missed-supernovae.md) | A satellite saw 47 stars blow up in other galaxies between 2014 and 2019. I found no announcement of any of them. | Strong |
+| [121 exploding stars nobody announced](finds/missed-supernovae.md) | A satellite saw 121 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them. | Strong |
 | [A star flare-up in our own galaxy, missed in 2013](finds/missed-nova.md) | Between September 2013 and April 2014 a dead star in our galaxy probably blew off its skin. I found no report of it. | Strong |
 | [94 planet sizes that cannot be trusted](finds/hidden-partners.md) | 94 stars with a possible planet have a second star right beside them that the usual lists do not mention. That makes the planet size wrong. | Solid |
 | [Two dead stars hiding behind red ones](finds/white-dwarfs.md) | A white dwarf is the burnt-out core of a star like the Sun. These two are so faint that you only notice them when they go behind their neighbor. | Strong |
@@ -48,6 +48,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **25 December 2026:** The list of exploding stars nobody announced grew to 121. Six were thrown out after a second check, one because it was known since 2015.
 - **25 December 2026:** New find: the first containment date of a big wildfire is right to the day one time in seven.
 - **25 December 2026:** Corrected: Gaia's own computer had already labelled 24 of the 47 as supernova.
 - **25 December 2026:** Medicine dates: a date that was already moved is worth less, and one correction

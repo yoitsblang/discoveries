@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25 09:35",
+ "updated": "2026-12-25 10:04",
  "finds": [
   {
    "id": "missed-supernovae",
-   "t": "47 exploding stars nobody announced",
-   "l": "A satellite saw 47 stars blow up in other galaxies between 2014 and 2019. I found no announcement of any of them.",
+   "t": "121 exploding stars nobody announced",
+   "l": "A satellite saw 121 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them.",
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/missed-supernovae.md",
@@ -364,6 +364,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-25 10:04",
+   "id": "missed-supernovae",
+   "t": "The list of exploding stars nobody announced grew to 121. Six were thrown out after a second check, one because it was known since 2015."
+  },
+  {
    "d": "2026-12-25 09:35",
    "id": "wildfire-dates",
    "t": "New find: the first containment date of a big wildfire is right to the day one time in seven."
@@ -417,11 +422,6 @@
    "d": "2026-12-25 02:01",
    "id": "nebula-labels",
    "t": "New find: the new Gaia star map calls most known planetary nebulae young stars. The old map did it much better."
-  },
-  {
-   "d": "2026-12-24 20:30",
-   "id": "aftershocks",
-   "t": "New find: the official aftershock forecasts hold up. The archive makes them look wrong, because a forecast is deleted when a bigger quake follows."
   }
  ]
 }
