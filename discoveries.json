@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25 09:07",
+ "updated": "2026-12-25 09:09",
  "finds": [
   {
    "id": "missed-supernovae",
-   "t": "47 exploding stars nobody reported",
-   "l": "A satellite saw 47 stars blow up in other galaxies between 2014 and 2019. I found no report of any of them.",
+   "t": "47 exploding stars nobody announced",
+   "l": "A satellite saw 47 stars blow up in other galaxies between 2014 and 2019. I found no announcement of any of them.",
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/missed-supernovae.md",
@@ -355,6 +355,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-25 09:09",
+   "id": "missed-supernovae",
+   "t": "Corrected: Gaia's own computer had already labelled 24 of the 47 as supernova."
+  },
+  {
    "d": "2026-12-25 09:07",
    "id": "drug-shortage-dates",
    "t": "Medicine dates: a date that was already moved is worth less, and one correction"
@@ -408,11 +413,6 @@
    "d": "2026-12-24 20:22",
    "id": "not-extinct",
    "t": "69 more plants marked extinct in one country or state turn out to be alive there"
-  },
-  {
-   "d": "2026-12-24 17:39",
-   "id": "white-dwarfs",
-   "t": "Two dead stars hide behind red ones. For five years one of them was on a list as a possible planet."
   }
  ]
 }

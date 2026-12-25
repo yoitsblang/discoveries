@@ -1,6 +1,6 @@
-# 47 exploding stars nobody reported
+# 47 exploding stars nobody announced
 
-**A satellite saw 47 stars blow up in other galaxies between 2014 and 2019. I found no report of any of them.**
+**A satellite saw 47 stars blow up in other galaxies between 2014 and 2019. I found no announcement of any of them.**
 
 *Space. Strong: one proof is still missing.*
 
@@ -10,7 +10,7 @@ Now and then a whole star explodes. For a few weeks it can shine about as bright
 
 Astronomers keep an official list of these explosions. The Gaia satellite passes over every spot in the sky about once a month, so it caught some by accident. Its full record came out on 2 December 2026.
 
-I went through the whole sky in that record and looked for a new light on a galaxy that flares up and fades. Hundreds were already known. These 47 were in none of the lists I checked.
+I went through the whole sky in that record and looked for a new light on a galaxy that flares up and fades. Hundreds were already known. These 47 were in none of the lists I checked. The satellite's own computer had already sorted 24 of them under "supernova", but nobody had followed that up or reported them.
 
 A few other people are doing the same right now. What they already registered is not in this count.
 
@@ -37,6 +37,7 @@ A few other people are doing the same right now. What they already registered is
 |---|---|
 | Found | 47 so far |
 | Exploded | 2014 to 2019 |
+| Already labelled "supernova" by the satellite's computer | 24 of the 47 |
 | How often the method is right | 500 of 503 known, classified events it also caught were supernovae |
 | Looked up in the official register | 25 December 2026 |
 

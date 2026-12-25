@@ -4,7 +4,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
-| [47 exploding stars nobody reported](finds/missed-supernovae.md) | A satellite saw 47 stars blow up in other galaxies between 2014 and 2019. I found no report of any of them. | Strong |
+| [47 exploding stars nobody announced](finds/missed-supernovae.md) | A satellite saw 47 stars blow up in other galaxies between 2014 and 2019. I found no announcement of any of them. | Strong |
 | [A star flare-up in our own galaxy, missed in 2013](finds/missed-nova.md) | Between September 2013 and April 2014 a dead star in our galaxy probably blew off its skin. I found no report of it. | Strong |
 | [94 planet sizes that cannot be trusted](finds/hidden-partners.md) | 94 stars with a possible planet have a second star right beside them that the usual lists do not mention. That makes the planet size wrong. | Solid |
 | [Two dead stars hiding behind red ones](finds/white-dwarfs.md) | A white dwarf is the burnt-out core of a star like the Sun. These two are so faint that you only notice them when they go behind their neighbor. | Strong |
@@ -47,6 +47,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **25 December 2026:** Corrected: Gaia's own computer had already labelled 24 of the 47 as supernova.
 - **25 December 2026:** Medicine dates: a date that was already moved is worth less, and one correction
 - **25 December 2026:** New find: 47 exploding stars in other galaxies that a satellite saw and nobody reported.
 - **25 December 2026:** A missing medicine is back by its promised day 1 time in 5, and about half are 45 days later.
