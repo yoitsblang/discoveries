@@ -10,15 +10,15 @@ Think of a lamp behind a curtain that moves in the wind. The light flickers. Nex
 
 That is what I found at five stars. They fade and come back, by 3 to 12 times in five years, mostly without a clear pattern. The likely curtain is dust, because all five have the heat glow of warm dust around them.
 
-The night light is oxygen gas. It shines in one exact shade of green-blue. The Gaia satellite split the light of these stars into colors every few weeks for five years. The star changed a lot. The oxygen glow stayed the same.
+The night light is oxygen gas. It shines almost only in one exact blue-green color. The Gaia satellite split the light of these stars into colors every few weeks for five years. The star changed a lot. The oxygen glow stayed the same.
 
-So the gas must sit outside the shadow. Gas like this needs strong light to glow, stronger than an ordinary star gives. Something hot may be hiding in there, or these are young stars that still swallow gas.
+So the gas must sit outside the shadow. Gas like this only glows under very hard light, harder than an ordinary star gives, or in a violent crash of gas. Something hot may be hiding in there, or these are young stars that still swallow gas.
 
 One of the five also has a rhythm. It gets brighter about every 230 days, as if something goes around it.
 
 ## Why it matters
 
-- Stars where you can see the dust and the gas separately are rare. They show what sits where, without a giant telescope.
+- Each fading shows what sits where: what is behind the curtain and what isn't. You can't see that in a photo, the stars are too far away.
 - The list says exactly which star to look at, when, and with what kind of instrument. One good spectrum of each could settle what they are.
 - It cost nothing: the data were already public. The method can be run on thousands of other stars.
 
