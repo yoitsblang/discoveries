@@ -21,6 +21,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [Weighing 155 asteroids](finds/asteroid-weights.md) | When a small asteroid flies past a big one, the big one bends its path. From 11,018 small ones I worked out the weight of 155 big ones, three of them never weighed this way before. | Solid |
 | [The asteroid alarm uses a star map from 2015](finds/atlas-stars.md) | ATLAS watches the whole sky for asteroids heading our way. It measures them against stars where they stood in 2015, and the stars have moved since. | Solid |
 | [Sunlight steers asteroids](finds/sun-push.md) | The heat an asteroid gives off pushes it a few feet to a few dozen feet off course every year. I checked a brand-new claim that you can see this in the main belt. It holds. | Solid |
+| ["Fire contained by August 15." Is it?](finds/wildfire-dates.md) | For large US wildfires the first official date was met 56% of the time, but only 15% were contained within a day of it. Early and late are about equally common. | Solid |
 | [The official aftershock forecasts hold up. The archive makes them look wrong.](finds/aftershocks.md) | After each sizeable US quake the government publishes the chance of more. The forecasts that were followed by a bigger quake get deleted. Put them back, and the chances fit. | Solid |
 | [When will a new power plant really switch on? Almost half of the promised power comes late or never](finds/power-plants.md) | The US government prints a list of every planned power plant with its start date. 23% of the units due within a year kept that date. I can tell better which ones will be running. | Solid |
 | [A medicine runs short. Is it back when they say?](finds/drug-shortage-dates.md) | By the day its maker named, 1 in 5 missing medicines was listed as available again. After 45 days it was about half, after a year 87%. | Solid |
@@ -47,6 +48,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **25 December 2026:** New find: the first containment date of a big wildfire is right to the day one time in seven.
 - **25 December 2026:** Corrected: Gaia's own computer had already labelled 24 of the 47 as supernova.
 - **25 December 2026:** Medicine dates: a date that was already moved is worth less, and one correction
 - **25 December 2026:** New find: 47 exploding stars in other galaxies that a satellite saw and nobody reported.
