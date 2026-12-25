@@ -2,7 +2,7 @@
 
 **Of new shows whose first season ended in 2024, 22% had a second one within two years. In 2012 it was 43%.**
 
-*People. Solid: two separate ways of checking agree.*
+*Life. Solid: two separate ways of checking agree.*
 
 ## In plain words
 
