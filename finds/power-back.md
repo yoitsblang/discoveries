@@ -16,6 +16,8 @@ Big outages come back section by section. With 1,000 or more out, 90% are back i
 
 When the time gets moved, the warning comes late: the middle one came ten minutes before the old time ran out.
 
+It depends on the company. Outages with five or more homes were over in time 65% of the time in northern California, 75% in Utah and its neighbors, and 80% in Nova Scotia.
+
 ## Why it matters
 
 - People decide by that time: save the food, go to a hotel, buy batteries.
@@ -24,15 +26,16 @@ When the time gets moved, the warning comes late: the middle one came ten minute
 
 ## What is not proven
 
-- It is one company, and the main test ends in 2022.
+- The California test ends in 2022. The other two companies run to December 2026, but their maps give no outage numbers, so I had to match outages by start time and place.
 - I see when the map stops counting a customer, not when a lamp goes on.
 - Which times were set by a person is my reading of the data.
 - My first count of customers was wrong (58%). A second, separate count caught it before anything was public.
 - My own forecast was only a little better than a plain table (7 to 8%).
+- I had expected the other two to look like California. Seven of my twelve guesses about them were wrong.
 
 ## What comes next
 
-- The same count for a power company in Canada and one in Utah, already under way.
+- More companies, wherever someone keeps old copies of the outage map.
 
 ## The numbers
 
@@ -45,6 +48,7 @@ When the time gets moved, the warning comes late: the middle one came ten minute
 | Still dark at that time: back within 2 more hours | 50% |
 | Within 8 more hours | 84% |
 | Whole outages over within an hour of the time | 20% |
+| Whole outages over in time (5 or more homes): California, Utah area, Nova Scotia | 65%, 75%, 80% |
 
 ## The picture
 

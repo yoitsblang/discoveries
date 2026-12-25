@@ -49,6 +49,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **25 December 2026:** Power outages: two more companies counted. In Utah 75% were over in time, in Nova Scotia 80%, in California 65%.
 - **25 December 2026:** Power cuts: the time on the map is right for 84% of customers, 70% when just your street is out.
 - **25 December 2026:** Now 183 exploding stars nobody announced, and 14 of them are on photos from a telescope in Chile.
 - **25 December 2026:** The list of exploding stars nobody announced grew to 121. Six were thrown out after a second check, one because it was known since 2015.
