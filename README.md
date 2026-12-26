@@ -59,6 +59,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **26 December 2026:** 1,367 lights that look like exploding stars and never reached the register are public now, 213 more than this noon.
 - **26 December 2026:** New: a sleeping galaxy lit up in X-rays, and its centre flashed blue at the same time. It was on no list. Six more flashes belong to it, two of them new.
 - **26 December 2026:** Correction: one of the 24 flares was already explained by other astronomers. 23 are left, and the other team is named.
 - **26 December 2026:** 23 flares that may be stars torn apart by black holes are public. The best one also gave off X-rays that faded away.
