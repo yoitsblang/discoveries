@@ -4,8 +4,12 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
+| [885 flares that never made it into the register](finds/never-registered.md) | A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none has an entry in the official register. 362 of them I found reported nowhere. | Strong |
 | [82 exploding stars filed as ordinary ones](finds/filed-as-stars.md) | A computer sorted 780,000 flickering stars. Some of them were not flickering. They blew up once, in other galaxies. I found 82 that nobody seems to have reported to the official register. | Strong |
-| [95 exploding stars hidden as holes](finds/hidden-2018.md) | A sky survey made its master pictures in 2018, while these stars were probably blowing up. Ever since, it sees a hole at each spot. I found 95 that are in none of the lists I checked. | Strong |
+| [A star that erupts about every 3.6 years](finds/erupting-star.md) | The same star flared up in 2012, 2016, 2019/20 and 2023, almost like clockwork. If it keeps the beat, the next eruption starts around 22 February 2027. | Strong |
+| [A star magnified by gravity](finds/gravity-lens.md) | In autumn 2025 a faint star in the Milky Way slowly grew brighter and then just as slowly fainter again. Probably something heavy passed in front of it and bent its light like a magnifying glass. | Strong |
+| [A quiet galaxy that flared twice](finds/flared-twice.md) | The middle of a small faint galaxy lit up in spring 2019 and again in December 2020. Perhaps a giant black hole is tearing a star apart bit by bit. | Strong |
+| [231 exploding stars hidden as holes](finds/hidden-2018.md) | A sky survey made its master pictures in 2018, while these stars were probably blowing up. Ever since, it sees a hole at each spot. I found 231 that are in none of the lists I checked. | Strong |
 | [211 exploding stars nobody announced](finds/missed-supernovae.md) | A satellite saw 211 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them, and a telescope in Chile caught 46 of them by chance. | Strong |
 | [A star flare-up in our own galaxy, missed in 2013](finds/missed-nova.md) | Between September 2013 and April 2014 a dead star in our galaxy probably blew off its skin. I found no report of it. | Strong |
 | [94 planet sizes that cannot be trusted](finds/hidden-partners.md) | 94 stars with a possible planet have a second star right beside them that the usual lists do not mention. That makes the planet size wrong. | Solid |
@@ -52,6 +56,11 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **25 December 2026:** New: 885 lights that look like exploding stars and never made it into the official register. One can still be seen.
+- **25 December 2026:** The second round is done: 231 exploding stars hidden as holes, 136 more than before. The Gaia satellite saw 41 of them too.
+- **25 December 2026:** New: a quiet galaxy whose middle lit up twice, in 2019 and 2020. Perhaps a black hole tearing a star apart bit by bit.
+- **25 December 2026:** New: a faint star was magnified by the gravity of something heavy in front of it, in autumn 2025.
+- **25 December 2026:** New: a star that erupted in 2012, 2016, 2019/20 and 2023. If it keeps the beat, the next eruption starts around 22 February 2027.
 - **25 December 2026:** Correction: 5 of the 82 exploding stars filed as ordinary ones were already in a 2021 table by Garretson and others. They get the credit now. 66 are new.
 - **25 December 2026:** 82 exploding stars were filed as ordinary flickering stars. 71 of them are new here. The brightest lit up a galaxy 370 million light-years away in spring 2018, and I found no report of it.
 - **25 December 2026:** New: 95 probable exploding stars of 2018 that a sky survey only sees as holes, because their light got baked into its master pictures.

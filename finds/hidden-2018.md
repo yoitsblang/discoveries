@@ -1,6 +1,6 @@
-# 95 exploding stars hidden as holes
+# 231 exploding stars hidden as holes
 
-**A sky survey made its master pictures in 2018, while these stars were probably blowing up. Ever since, it sees a hole at each spot. I found 95 that are in none of the lists I checked.**
+**A sky survey made its master pictures in 2018, while these stars were probably blowing up. Ever since, it sees a hole at each spot. I found 231 that are in none of the lists I checked.**
 
 *Space. Strong: one proof is still missing.*
 
@@ -12,7 +12,9 @@ Most of those masters were made from photos of the first months of 2018. If a st
 
 I went through about 540,000 such holes. Most are stars that flicker, or errors. I kept those that sit on a galaxy and never change, and then looked at the survey's own photos from 2018. If the light there fades away in 2018, the hole was probably an exploding star.
 
-104 of them were already known, which shows that the search works. 95 were in none of the lists. One of these I had also found with the Gaia satellite, so 94 are new to this app.
+213 of them were already known, which shows that the search works. 231 were in none of the lists: 95 from a first round and 136 from a second one, which also looked at the middles of galaxies. A few of the 231 are also in two of my other lists, 1 in the one from the Gaia satellite and 11 in the one of stars filed under the wrong name.
+
+The Gaia satellite helps here. For 41 of the 231 it also saw a light at the spot that was there only for a short time, in just those weeks. That is a second telescope that knows nothing of the first.
 
 The nicest one is H26. It shone in the same galaxy and in the same weeks as another new star that Gaia had reported in 2018. So there were probably two explosions at once, and only one of them made the lists.
 
@@ -29,27 +31,29 @@ That explosions can hide in these masters was known. The survey's own team, and 
 - Nobody took a spectrum of them, as far as I know, and now nobody can. They stay "probable" supernovae.
 - The survey's team may have some of them in its own files.
 - A few could be another kind of outburst, or a flaring star of our own galaxy that happens to lie in front of another one.
-- Three (H2, H35 and H37) are so close to the middle of their galaxy that a flare of the black hole there is possible.
-- 31 more were too doubtful for the list. They are published separately with the reason.
+- 69 are so close to the middle of their galaxy that a flare of the black hole there is possible too. The seven known ones like that with a known type were all supernovae, but seven is a small number.
+- For 9 of the first 95 the photos show the explosion only weakly or not cleanly.
+- 179 more were too doubtful for the list. They are published separately with the reason.
 - Not checked by a professional astronomer.
 
 ## What comes next
 
-- The search is not finished. The bright middles of galaxies and many fainter holes are still to be tested.
-- A gentler test should find more: this one is strict and catches only about 4 in 10 of the known ones.
+- The same thing happens in every survey with master pictures. The masters of later years are not searched yet.
 
 ## The numbers
 
 | | |
 |---|---|
-| Found | 95 |
+| Found | 231 |
 | Exploded | 2018, seen in the survey's first months |
 | Holes looked at | about 540,000 |
-| Already known, found again by the same test | 104 |
-| Of those with a known type | 32 of 33 are supernovae |
-| Ordinary light sources that passed the test | 0 of 149 |
-| Too doubtful, listed separately | 31 |
-| Compared with the official register | full list of 25 December 2026 |
+| A sharp dot is left when later photos are taken off | 222 of 231 |
+| Also seen by the Gaia satellite | 41 |
+| Already known, found again by the same tests | 213 |
+| Of those with a known type | 68 of 69 are supernovae |
+| Ordinary light sources that passed the fading test | 0 of 149 |
+| Too doubtful, listed separately | 179 |
+| Compared with the official register | full list of 26 December 2026 |
 
 ## Six of them
 
@@ -71,7 +75,7 @@ Gaia reported a new star in this giant galaxy on 29 May 2018. The master picture
 
 They are as bright as supernovae should be at the distance of their galaxy. They sit in the same parts of galaxies as the known ones. And none is in the lists of flickering stars or active galaxies.
 
-Most of the distances are estimates from the colour of the galaxy. Only 10 of 73 are measured, so a single value can be well off.
+Most of the distances are estimates from the colour of the galaxy. Only 22 of 189 are measured, so a single value can be well off.
 
 ## Links
 
