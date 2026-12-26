@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 17:44",
+ "updated": "2026-12-26 18:24",
  "finds": [
   {
    "id": "never-registered",
@@ -8,6 +8,24 @@
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/never-registered.md",
+   "d": "2026-12-26"
+  },
+  {
+   "id": "moving-stars",
+   "t": "Nearby stars mistaken for new lights",
+   "l": "94 entries in the official register of new lights are no new lights. They are ordinary nearby stars that moved. Wolf 359 is in there three times.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/moving-stars.md",
+   "d": "2026-12-26"
+  },
+  {
+   "id": "siblings",
+   "t": "Two explosions, one galaxy",
+   "l": "33 galaxies with a known exploding star had at least one more that nobody registered. In one galaxy that makes four in eleven and a half years.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/siblings.md",
    "d": "2026-12-26"
   },
   {
@@ -67,7 +85,7 @@
   {
    "id": "flared-twice",
    "t": "Galaxies that flared twice",
-   "l": "Three quiet galaxies lit up in the middle, went dark and lit up again. Perhaps a giant black hole is tearing a star apart bit by bit. In eight more galaxies two stars seem to have exploded within a few years.",
+   "l": "Three quiet galaxies lit up in the middle, went dark and lit up again. Perhaps a giant black hole is tearing a star apart bit by bit. In nine more galaxies two stars seem to have exploded within a few years.",
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/flared-twice.md",
@@ -472,6 +490,16 @@
  ],
  "news": [
   {
+   "d": "2026-12-26 18:24",
+   "id": "moving-stars",
+   "t": "94 entries in the register of new lights are just nearby stars that moved. Wolf 359 is in there three times."
+  },
+  {
+   "d": "2026-12-26 18:24",
+   "id": "siblings",
+   "t": "33 galaxies with a registered explosion have a second one nobody registered. UGC 2270 had four in eleven and a half years."
+  },
+  {
    "d": "2026-12-26 17:44",
    "id": "dust-glows",
    "t": "New: for one dust glow in three I found the flash that caused it. 65 of these flashes are not in the register."
@@ -520,16 +548,6 @@
    "d": "2026-12-25 21:07",
    "id": "slow-lights",
    "t": "Three lights from 2018 stayed on for most of a year. They were hidden in the first pictures of a sky survey."
-  },
-  {
-   "d": "2026-12-25 20:01",
-   "id": "never-registered",
-   "t": "New: 885 lights that look like exploding stars and never made it into the official register. One can still be seen."
-  },
-  {
-   "d": "2026-12-25 20:01",
-   "id": "hidden-2018",
-   "t": "The second round is done: 231 exploding stars hidden as holes, 136 more than before. The Gaia satellite saw 41 of them too."
   }
  ]
 }

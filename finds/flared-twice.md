@@ -1,6 +1,6 @@
 # Galaxies that flared twice
 
-**Three quiet galaxies lit up in the middle, went dark and lit up again. Perhaps a giant black hole is tearing a star apart bit by bit. In eight more galaxies two stars seem to have exploded within a few years.**
+**Three quiet galaxies lit up in the middle, went dark and lit up again. Perhaps a giant black hole is tearing a star apart bit by bit. In nine more galaxies two stars seem to have exploded within a few years.**
 
 *Space. Strong: one proof is still missing.*
 
@@ -14,7 +14,7 @@ The best one is ZTF19abqyosy, about 2 billion light-years away. It flared in 201
 
 The second one flared smoothly in 2020 and again two years later. The third is a small faint galaxy that lit up in spring 2019 and in December 2020.
 
-I went through 6,030 unexplained flares to find them. On the way I found eight galaxies in which two ordinary supernovae seem to have gone off a few years apart. The survey gave both the same name, so the second one hid behind the first. Twelve of these sixteen explosions are not in the register.
+I went through 6,030 unexplained flares to find them. On the way I found eight galaxies in which two ordinary supernovae seem to have gone off a few years apart. The survey gave both the same name, so the second one hid behind the first. Twelve of these sixteen explosions are not in the register. A ninth such galaxy came from another search, and neither of its two is in the register.
 
 A black hole that is always fed a little and burps now and then could look the same. I cannot tell which it is.
 
@@ -40,8 +40,8 @@ A black hole that is always fed a little and burps now and then could look the s
 |---|---|
 | Unexplained flares searched | 6,030 |
 | Quiet galaxies that flared twice | 3 |
-| Galaxies with two supernova-like explosions | 8 |
-| Of these 16 explosions not in the register | 12 |
+| Galaxies with two supernova-like explosions | 9 |
+| Of these 18 explosions not in the register | 14 |
 | Best one | ZTF19abqyosy |
 | Its flares | summer 2019 and summer 2022, weak rise late 2024 |
 | Dust glow after each flare | 2.4 and 3.3 times the normal level |
@@ -61,6 +61,14 @@ ZTF19aasckgw. Each point is one night. The two bumps are the flares.
 ![Data: public ZTF light curves and photos (IRSA). Galaxy picture: Legacy Surveys / D. Lang (Perimeter Institute).](../img/twice_curve.jpg)
 
 *Data: public ZTF light curves and photos (IRSA). Galaxy picture: Legacy Surveys / D. Lang (Perimeter Institute).*
+
+## The ninth pair
+
+Two explosions in the same galaxy, about 2 billion light-years away, two years apart and at two different spots. Measured on the original photos.
+
+![Data: public ZTF photos (IRSA).](../img/twice_ninth.jpg)
+
+*Data: public ZTF photos (IRSA).*
 
 ## Links
 
