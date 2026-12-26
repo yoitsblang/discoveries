@@ -1,6 +1,6 @@
-# 1,367 flares that never made it into the register
+# 1,480 flares that never made it into the register
 
-**A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none has an entry in the official register. 746 of them I found reported nowhere.**
+**A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none has an entry in the official register. 839 of them I found reported nowhere.**
 
 *Space. Strong: one proof is still missing.*
 
@@ -10,9 +10,9 @@ When something new lights up in the sky, a survey telescope in California sends 
 
 I went through the alerts of 2018 to 2026 and kept every light that flared up once, faded like an explosion and has no entry in the register. Then I took out known flickering stars, active galaxies and everything that sits on a permanent star, and looked at each one.
 
-1,367 were left: 417 probable ones and 950 possible ones.
+1,480 were left: 485 probable ones and 995 possible ones.
 
-621 of the 1,367 are not my find as candidates. They are in public tables of 2021 to 2026, made by Garretson, van Velzen, de Soto and Anilkumar, each with others, or in ZTF's own list of bright flares. What is new for those are the checks and pictures, and the fact that nobody registered them. The other 746 I could find reported nowhere.
+641 of the 1,480 are not my find as candidates. They are in public tables of 2021 to 2026, made by Garretson, van Velzen, de Soto and Anilkumar, each with others, or in ZTF's own list of bright flares. What is new for those are the checks and pictures, and the fact that nobody registered them. The other 839 I could find reported nowhere.
 
 One of them, ZTF26acjfgyc in the constellation Auriga, lit up at the end of November 2026 and can still be seen in a big telescope. It is about 1.1 billion light-years away and fading.
 
@@ -25,9 +25,9 @@ One of them, ZTF26acjfgyc in the constellation Auriga, lit up at the end of Nove
 ## What is not proven
 
 - Nobody took a spectrum of any of them, as far as I know. They stay "probable" or "possible".
-- I tested the method with objects whose nature is known. It kept 57 of 60 supernovae and none of 70 outbursts of stars in our own galaxy. But 13 of 128 other things slipped through, so some of the 1,367 will be something else.
+- I tested the method with objects whose nature is known. It kept 57 of 60 supernovae and none of 70 outbursts of stars in our own galaxy. But 13 of 128 other things slipped through, so some of the 1,480 will be something else.
 - Many sit right at the middle of their galaxy. There a black hole tearing up a star is also possible.
-- I checked whether the same places also got brighter at other times. 575 did not, 595 are too faint to tell. 195 had other bright nights, so those stand only among the possible ones.
+- I checked whether the same places also got brighter at other times. 779 did not. 13 did: one looks like a second supernova in the same galaxy, the other 12 like bad nights. The rest are too faint or have too few measurements to tell.
 - Not checked by a professional astronomer.
 
 ## What comes next
@@ -39,11 +39,11 @@ One of them, ZTF26acjfgyc in the constellation Auriga, lit up at the end of Nove
 
 | | |
 |---|---|
-| Never registered | 1,367 |
-| Probable | 417 |
-| Possible | 950 |
-| Reported nowhere that I could find | 746 |
-| Already in public tables of 2021, 2024 or 2026 | 621 |
+| Never registered | 1,480 |
+| Probable | 485 |
+| Possible | 995 |
+| Reported nowhere that I could find | 839 |
+| Already in public tables of 2021, 2024 or 2026 | 641 |
 | Known supernovae the test kept | 57 of 60 |
 | Outbursts of stars of our own galaxy it kept | 0 of 70 |
 | Compared with the official register | full list of 26 December 2026 |

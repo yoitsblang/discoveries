@@ -4,13 +4,14 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
-| [1,367 flares that never made it into the register](finds/never-registered.md) | A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none has an entry in the official register. 746 of them I found reported nowhere. | Strong |
-| [Sleeping galaxies that lit up in X-rays](finds/soft-xrays.md) | A torn star glows in very soft X-rays. I searched the newest X-ray map of the sky for quiet galaxies that did that. In one of them, J0648, the centre also flashed blue at the same time. I found it on no list. | Strong |
-| [23 flares that may be stars torn apart by black holes](finds/torn-stars.md) | A sleeping giant black hole can catch a star and rip it to pieces. I found 23 flares that look like that and that nobody registered. The best one also gave off X-rays. | Strong |
+| [1,480 flares that never made it into the register](finds/never-registered.md) | A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none has an entry in the official register. 839 of them I found reported nowhere. | Strong |
+| [Sleeping galaxies that lit up in X-rays](finds/soft-xrays.md) | A torn star glows in very soft X-rays. I searched the newest X-ray map of the sky for quiet galaxies that did that. In one of them, J0648, the centre also flashed blue at the same time. In two others the flash came months before the X-rays, and had been missed. | Strong |
+| [29 flares that may be stars torn apart by black holes](finds/torn-stars.md) | A sleeping giant black hole can catch a star and rip it to pieces. I found 29 flares that look like that and that nobody registered. One of them flared in 2020 and is still glowing. | Strong |
+| [The flashes behind the dust glows](finds/dust-glows.md) | Hundreds of galaxies have warm glowing dust in their middle, the echo of a flash that nobody reported. For one glow in three I found the flash. | Strong |
 | [82 exploding stars filed as ordinary ones](finds/filed-as-stars.md) | A computer sorted 780,000 flickering stars. Some of them were not flickering. They blew up once, in other galaxies. I found 82 that nobody seems to have reported to the official register. | Strong |
 | [A star that erupts about every 3.6 years](finds/erupting-star.md) | The same star flared up in 2012, 2016, 2019/20 and 2023, almost like clockwork. If it keeps the beat, the next eruption starts around 22 February 2027. | Strong |
 | [A star magnified by gravity](finds/gravity-lens.md) | In autumn 2025 a faint star in the Milky Way slowly grew brighter and then just as slowly fainter again. Probably something heavy passed in front of it and bent its light like a magnifying glass. | Strong |
-| [A quiet galaxy that flared twice](finds/flared-twice.md) | The middle of a small faint galaxy lit up in spring 2019 and again in December 2020. Perhaps a giant black hole is tearing a star apart bit by bit. | Strong |
+| [Galaxies that flared twice](finds/flared-twice.md) | Three quiet galaxies lit up in the middle, went dark and lit up again. Perhaps a giant black hole is tearing a star apart bit by bit. In eight more galaxies two stars seem to have exploded within a few years. | Strong |
 | [Three lights that stayed on for most of a year](finds/slow-lights.md) | A normal exploding star has mostly faded after three months. One of these stayed bright for at least nine months, one for at least seven, and one glowed on faintly for more than a year. | Strong |
 | [231 exploding stars hidden as holes](finds/hidden-2018.md) | A sky survey made its master pictures in 2018, while these stars were probably blowing up. Ever since, it sees a hole at each spot. I found 231 that are in none of the lists I checked. | Strong |
 | [211 exploding stars nobody announced](finds/missed-supernovae.md) | A satellite saw 211 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them, and a telescope in Chile caught 46 of them by chance. | Strong |
@@ -59,6 +60,11 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **26 December 2026:** New: for one dust glow in three I found the flash that caused it. 65 of these flashes are not in the register.
+- **26 December 2026:** 1,480 flares that never made it into the register now, 839 of them reported nowhere that I could find.
+- **26 December 2026:** Two torn-star candidates of the X-ray team had a flash of light months before the X-rays. It had been missed.
+- **26 December 2026:** Two more quiet galaxies that flared twice. In the best one the dust glowed twice as well. And eight galaxies with two exploding stars each.
+- **26 December 2026:** 29 flares that may be torn stars now, five more. One of them, from 2020, is still glowing after more than five years.
 - **26 December 2026:** 1,367 lights that look like exploding stars and never reached the register are public now, 213 more than this noon.
 - **26 December 2026:** New: a sleeping galaxy lit up in X-rays, and its centre flashed blue at the same time. It was on no list. Six more flashes belong to it, two of them new.
 - **26 December 2026:** Correction: one of the 24 flares was already explained by other astronomers. 23 are left, and the other team is named.

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26 15:18",
+ "updated": "2026-12-26 17:44",
  "finds": [
   {
    "id": "never-registered",
-   "t": "1,367 flares that never made it into the register",
-   "l": "A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none has an entry in the official register. 746 of them I found reported nowhere.",
+   "t": "1,480 flares that never made it into the register",
+   "l": "A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none has an entry in the official register. 839 of them I found reported nowhere.",
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/never-registered.md",
@@ -13,7 +13,7 @@
   {
    "id": "soft-xrays",
    "t": "Sleeping galaxies that lit up in X-rays",
-   "l": "A torn star glows in very soft X-rays. I searched the newest X-ray map of the sky for quiet galaxies that did that. In one of them, J0648, the centre also flashed blue at the same time. I found it on no list.",
+   "l": "A torn star glows in very soft X-rays. I searched the newest X-ray map of the sky for quiet galaxies that did that. In one of them, J0648, the centre also flashed blue at the same time. In two others the flash came months before the X-rays, and had been missed.",
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/soft-xrays.md",
@@ -21,11 +21,20 @@
   },
   {
    "id": "torn-stars",
-   "t": "23 flares that may be stars torn apart by black holes",
-   "l": "A sleeping giant black hole can catch a star and rip it to pieces. I found 23 flares that look like that and that nobody registered. The best one also gave off X-rays.",
+   "t": "29 flares that may be stars torn apart by black holes",
+   "l": "A sleeping giant black hole can catch a star and rip it to pieces. I found 29 flares that look like that and that nobody registered. One of them flared in 2020 and is still glowing.",
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/torn-stars.md",
+   "d": "2026-12-26"
+  },
+  {
+   "id": "dust-glows",
+   "t": "The flashes behind the dust glows",
+   "l": "Hundreds of galaxies have warm glowing dust in their middle, the echo of a flash that nobody reported. For one glow in three I found the flash.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/dust-glows.md",
    "d": "2026-12-26"
   },
   {
@@ -57,12 +66,12 @@
   },
   {
    "id": "flared-twice",
-   "t": "A quiet galaxy that flared twice",
-   "l": "The middle of a small faint galaxy lit up in spring 2019 and again in December 2020. Perhaps a giant black hole is tearing a star apart bit by bit.",
+   "t": "Galaxies that flared twice",
+   "l": "Three quiet galaxies lit up in the middle, went dark and lit up again. Perhaps a giant black hole is tearing a star apart bit by bit. In eight more galaxies two stars seem to have exploded within a few years.",
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/flared-twice.md",
-   "d": "2026-12-25"
+   "d": "2026-12-26"
   },
   {
    "id": "slow-lights",
@@ -463,6 +472,31 @@
  ],
  "news": [
   {
+   "d": "2026-12-26 17:44",
+   "id": "dust-glows",
+   "t": "New: for one dust glow in three I found the flash that caused it. 65 of these flashes are not in the register."
+  },
+  {
+   "d": "2026-12-26 17:44",
+   "id": "never-registered",
+   "t": "1,480 flares that never made it into the register now, 839 of them reported nowhere that I could find."
+  },
+  {
+   "d": "2026-12-26 17:44",
+   "id": "soft-xrays",
+   "t": "Two torn-star candidates of the X-ray team had a flash of light months before the X-rays. It had been missed."
+  },
+  {
+   "d": "2026-12-26 17:44",
+   "id": "flared-twice",
+   "t": "Two more quiet galaxies that flared twice. In the best one the dust glowed twice as well. And eight galaxies with two exploding stars each."
+  },
+  {
+   "d": "2026-12-26 17:44",
+   "id": "torn-stars",
+   "t": "29 flares that may be torn stars now, five more. One of them, from 2020, is still glowing after more than five years."
+  },
+  {
    "d": "2026-12-26 15:18",
    "id": "never-registered",
    "t": "1,367 lights that look like exploding stars and never reached the register are public now, 213 more than this noon."
@@ -496,31 +530,6 @@
    "d": "2026-12-25 20:01",
    "id": "hidden-2018",
    "t": "The second round is done: 231 exploding stars hidden as holes, 136 more than before. The Gaia satellite saw 41 of them too."
-  },
-  {
-   "d": "2026-12-25 20:01",
-   "id": "flared-twice",
-   "t": "New: a quiet galaxy whose middle lit up twice, in 2019 and 2020. Perhaps a black hole tearing a star apart bit by bit."
-  },
-  {
-   "d": "2026-12-25 20:01",
-   "id": "gravity-lens",
-   "t": "New: a faint star was magnified by the gravity of something heavy in front of it, in autumn 2025."
-  },
-  {
-   "d": "2026-12-25 20:01",
-   "id": "erupting-star",
-   "t": "New: a star that erupted in 2012, 2016, 2019/20 and 2023. If it keeps the beat, the next eruption starts around 22 February 2027."
-  },
-  {
-   "d": "2026-12-25 17:45",
-   "id": "filed-as-stars",
-   "t": "Correction: 5 of the 82 exploding stars filed as ordinary ones were already in a 2021 table by Garretson and others. They get the credit now. 66 are new."
-  },
-  {
-   "d": "2026-12-25 16:38",
-   "id": "filed-as-stars",
-   "t": "82 exploding stars were filed as ordinary flickering stars. 71 of them are new here. The brightest lit up a galaxy 370 million light-years away in spring 2018, and I found no report of it."
   }
  ]
 }

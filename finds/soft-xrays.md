@@ -1,6 +1,6 @@
 # Sleeping galaxies that lit up in X-rays
 
-**A torn star glows in very soft X-rays. I searched the newest X-ray map of the sky for quiet galaxies that did that. In one of them, J0648, the centre also flashed blue at the same time. I found it on no list.**
+**A torn star glows in very soft X-rays. I searched the newest X-ray map of the sky for quiet galaxies that did that. In one of them, J0648, the centre also flashed blue at the same time. In two others the flash came months before the X-rays, and had been missed.**
 
 *Space. Strong: one proof is still missing.*
 
@@ -13,6 +13,8 @@ The clearest one is J0648, about 1.2 billion light-years away. In the first scan
 Six more flashes in galaxy centres turned out to have soft X-rays too. Two of them, J0930 and J0727, were on no list either. The other four were partly known, and the page names who saw what.
 
 One of the six, J0415, has a beautiful curve: a blue light that faded smoothly over half a year. The X-ray team had noticed its X-rays at the time. The flash of light nobody had reported, as far as I know.
+
+Then I looked at nine galaxies in which the X-ray team itself suspects a torn star. In two of them, J0820+19 and J1401+08, I found a faint flash of light a few months before the X-rays came. The team had reported none. A third galaxy, J0838+19, flashed in X-rays and light in the same months. I found that one on no list.
 
 ## Why it matters
 
@@ -30,7 +32,7 @@ One of the six, J0415, has a beautiful curve: a blue light that faded smoothly o
 
 ## What comes next
 
-- I am going through all 3,854 soft X-ray sources that the ZTF telescope can see, looking for more flashes that never set off an alarm.
+- I am still going through the 3,854 soft X-ray sources that the ZTF telescope can see, looking for more flashes that never set off an alarm.
 - The dates of the single X-ray photons come out in 2028. Then it will be clear when each one switched on.
 
 ## The numbers
@@ -39,8 +41,8 @@ One of the six, J0415, has a beautiful curve: a blue light that faded smoothly o
 |---|---|
 | X-ray sources searched | 1,975,540 |
 | Quiet galaxies with very soft X-rays, in none of the papers | 62 |
-| Galaxies with X-rays and a flash | 7 |
-| Of these on no list | 3 |
+| Galaxies with X-rays and a flash | 10 |
+| Of these on no list | 4 |
 | Ordinary galaxies tested for such a flash | 1,541 |
 | Of these with a flash | 0 |
 
@@ -51,6 +53,14 @@ Green light. The two pictures on the right show what is left when the photo of 2
 ![Photos: Dark Energy Camera, NOIRLab.](../img/xsoft_j0648.jpg)
 
 *Photos: Dark Energy Camera, NOIRLab.*
+
+## Three faint flashes
+
+Left: the light that remains when the quiet years are taken away. Violet: when the X-ray telescope looked. Right: the same, as pictures.
+
+![Data: ZTF, eROSITA-DE.](../img/xsoft_light_first.jpg)
+
+*Data: ZTF, eROSITA-DE.*
 
 ## The other six flashes
 
