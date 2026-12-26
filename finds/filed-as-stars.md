@@ -70,7 +70,7 @@ Most flares in the list were glare. Places near a very bright star flicker becau
 ## Links
 
 - [The list, all curves and pictures](https://github.com/yoitsblang/missed-explosions/blob/main/filed_as_stars/README.md)
-- [The 95 found as holes](https://github.com/yoitsblang/missed-explosions/blob/main/hidden_2018/README.md)
+- [The 231 found as holes](https://github.com/yoitsblang/missed-explosions/blob/main/hidden_2018/README.md)
 - [The star list (Chen and others 2020)](https://arxiv.org/abs/2005.08662)
 - [Jiashuo Zhang's note of July 2025](https://forums.aavso.org/t/some-misclassified-variable-star-entries-in-vsx/2963)
 
