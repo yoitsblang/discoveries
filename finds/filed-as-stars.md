@@ -14,7 +14,7 @@ Then I took photos from the week of the flare and removed everything that is als
 
 The brightest is F1. It lit up a galaxy 370 million light-years away in spring 2018, bright enough that such a thing is normally reported within days. It still shows up in three separate sets of data. I found no report of it.
 
-11 of the 82 were already in this app, because they also left a hole in the survey's master pictures. Finding them twice, in two different ways, is a good sign. 5 more were already in a 2021 table by Braden Garretson and others, who let a computer sort 12,993 light curves. I missed that at first. So 66 are new.
+11 of the 82 were already in this app, because they also left a hole in the survey's master pictures. Finding them twice, in two different ways, is a good sign. Others were already in public tables of 2021, 2024 and 2026 that I found only later. So 58 are new.
 
 That this star list contains some known supernovae was shown before me, by Jiashuo Zhang in July 2025. New are the ones that were in no list of explosions.
 
@@ -41,7 +41,7 @@ That this star list contains some known supernovae was shown before me, by Jiash
 | | |
 |---|---|
 | Found | 82 |
-| New | 66 |
+| New | 58 |
 | Flared | March 2018 to January 2019 |
 | Known supernovae that pass the picture test | 22 of 22 |
 | Empty places that pass it | 0 of 20 |

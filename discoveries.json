@@ -1,14 +1,23 @@
 {
- "updated": "2026-12-25 21:07",
+ "updated": "2026-12-26 12:11",
  "finds": [
   {
    "id": "never-registered",
-   "t": "885 flares that never made it into the register",
-   "l": "A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none has an entry in the official register. 362 of them I found reported nowhere.",
+   "t": "1,154 flares that never made it into the register",
+   "l": "A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none has an entry in the official register. 576 of them I found reported nowhere.",
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/never-registered.md",
    "d": "2026-12-25"
+  },
+  {
+   "id": "torn-stars",
+   "t": "24 flares that may be stars torn apart by black holes",
+   "l": "A sleeping giant black hole can catch a star and rip it to pieces. I found 24 flares that look like that and that nobody registered. The best one also gave off X-rays that faded away.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/torn-stars.md",
+   "d": "2026-12-26"
   },
   {
    "id": "filed-as-stars",
@@ -80,7 +89,7 @@
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/missed-nova.md",
-   "d": "2026-12-25"
+   "d": "2026-12-26"
   },
   {
    "id": "hidden-partners",
@@ -89,7 +98,7 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hidden-partners.md",
-   "d": "2026-12-25"
+   "d": "2026-12-26"
   },
   {
    "id": "white-dwarfs",
@@ -125,7 +134,7 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/not-planets.md",
-   "d": "2026-12-25"
+   "d": "2026-12-26"
   },
   {
    "id": "planet-clocks",
@@ -134,7 +143,7 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/planet-clocks.md",
-   "d": "2026-12-25"
+   "d": "2026-12-26"
   },
   {
    "id": "locked-doubles",
@@ -445,6 +454,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-26 12:11",
+   "id": "torn-stars",
+   "t": "24 flares that may be stars torn apart by black holes are public. The best one also gave off X-rays that faded away."
+  },
+  {
    "d": "2026-12-25 21:07",
    "id": "slow-lights",
    "t": "Three lights from 2018 stayed on for most of a year. They were hidden in the first pictures of a sky survey."
@@ -498,11 +512,6 @@
    "d": "2026-12-25 13:03",
    "id": "missed-supernovae",
    "t": "Now 209 exploding stars nobody announced: 45 are on photos from Chile, and four left a hole in a survey's master pictures."
-  },
-  {
-   "d": "2026-12-25 11:23",
-   "id": "release-dates",
-   "t": "New: how often do release dates of films and games hold? Half a year ahead, about as often as a coin lands heads."
   }
  ]
 }
