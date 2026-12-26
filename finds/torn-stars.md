@@ -1,6 +1,6 @@
 # 23 flares that may be stars torn apart by black holes
 
-**A sleeping giant black hole can catch a star and rip it to pieces. I found 23 flares that look like that and that nobody registered. The best one also gave off X-rays that faded away.**
+**A sleeping giant black hole can catch a star and rip it to pieces. I found 23 flares that look like that and that nobody registered. The best one also gave off X-rays.**
 
 *Space. Strong: one proof is still missing.*
 
@@ -10,11 +10,13 @@ In the middle of almost every big galaxy sits a giant black hole. Most of them s
 
 I looked through seven years of public pictures for galaxy centres that were dark, lit up once in blue light, and faded slowly. 23 passed all my checks. None of them is in the official register. Ten of them I found on no list at all. The others stand in published tables without a clear answer.
 
-The best one is called ZTF19aalxxmt. It lit up in January 2019 and faded for two years. The dust around it warmed up and glowed. And in April 2020 a German X-ray telescope saw soft X-rays from the same place, which later dropped to about a quarter. That is what a torn star should do. As far as I know, nobody had put these pieces together.
+The best one is called ZTF19aalxxmt. It lit up in January 2019 and faded for two years. The dust around it warmed up and glowed. And in April 2020 a German X-ray telescope saw soft X-rays from the same place, which probably faded later. That is what a torn star should do. As far as I know, nobody had put these pieces together.
 
 In another one, ZTF21abtykjw, the warm dust glowed four times brighter than the whole galaxy did before in that light.
 
-One of them, ZTF22aauudjn, switched on in July 2022 and may still be shining. The Sun is in front of it until spring 2027.
+A third one, ZTF20abluzvg, was watched by the Swift space telescope in 2020, and nobody published the result as far as I know. I measured the pictures: it stayed as hot as 25,000 degrees for weeks. An exploding star cools down in that time.
+
+One of them, ZTF22aauudjn, switched on in July 2022 and may still be shining. But it has hardly faded in three years, so it may be a black hole that woke up and keeps feeding. The Sun is in front of it until spring 2027.
 
 ## Why it matters
 

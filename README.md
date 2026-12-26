@@ -4,8 +4,9 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
-| [1,154 flares that never made it into the register](finds/never-registered.md) | A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none has an entry in the official register. 576 of them I found reported nowhere. | Strong |
-| [23 flares that may be stars torn apart by black holes](finds/torn-stars.md) | A sleeping giant black hole can catch a star and rip it to pieces. I found 23 flares that look like that and that nobody registered. The best one also gave off X-rays that faded away. | Strong |
+| [1,367 flares that never made it into the register](finds/never-registered.md) | A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none has an entry in the official register. 746 of them I found reported nowhere. | Strong |
+| [Sleeping galaxies that lit up in X-rays](finds/soft-xrays.md) | A torn star glows in very soft X-rays. I searched the newest X-ray map of the sky for quiet galaxies that did that. In one of them, J0648, the centre also flashed blue at the same time. I found it on no list. | Strong |
+| [23 flares that may be stars torn apart by black holes](finds/torn-stars.md) | A sleeping giant black hole can catch a star and rip it to pieces. I found 23 flares that look like that and that nobody registered. The best one also gave off X-rays. | Strong |
 | [82 exploding stars filed as ordinary ones](finds/filed-as-stars.md) | A computer sorted 780,000 flickering stars. Some of them were not flickering. They blew up once, in other galaxies. I found 82 that nobody seems to have reported to the official register. | Strong |
 | [A star that erupts about every 3.6 years](finds/erupting-star.md) | The same star flared up in 2012, 2016, 2019/20 and 2023, almost like clockwork. If it keeps the beat, the next eruption starts around 22 February 2027. | Strong |
 | [A star magnified by gravity](finds/gravity-lens.md) | In autumn 2025 a faint star in the Milky Way slowly grew brighter and then just as slowly fainter again. Probably something heavy passed in front of it and bent its light like a magnifying glass. | Strong |
@@ -58,6 +59,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **26 December 2026:** New: a sleeping galaxy lit up in X-rays, and its centre flashed blue at the same time. It was on no list. Six more flashes belong to it, two of them new.
 - **26 December 2026:** Correction: one of the 24 flares was already explained by other astronomers. 23 are left, and the other team is named.
 - **26 December 2026:** 23 flares that may be stars torn apart by black holes are public. The best one also gave off X-rays that faded away.
 - **25 December 2026:** Three lights from 2018 stayed on for most of a year. They were hidden in the first pictures of a sky survey.
