@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 12:11",
+ "updated": "2026-12-26 12:22",
  "finds": [
   {
    "id": "never-registered",
@@ -12,8 +12,8 @@
   },
   {
    "id": "torn-stars",
-   "t": "24 flares that may be stars torn apart by black holes",
-   "l": "A sleeping giant black hole can catch a star and rip it to pieces. I found 24 flares that look like that and that nobody registered. The best one also gave off X-rays that faded away.",
+   "t": "23 flares that may be stars torn apart by black holes",
+   "l": "A sleeping giant black hole can catch a star and rip it to pieces. I found 23 flares that look like that and that nobody registered. The best one also gave off X-rays that faded away.",
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/torn-stars.md",
@@ -454,9 +454,14 @@
  ],
  "news": [
   {
+   "d": "2026-12-26 12:22",
+   "id": "torn-stars",
+   "t": "Correction: one of the 24 flares was already explained by other astronomers. 23 are left, and the other team is named."
+  },
+  {
    "d": "2026-12-26 12:11",
    "id": "torn-stars",
-   "t": "24 flares that may be stars torn apart by black holes are public. The best one also gave off X-rays that faded away."
+   "t": "23 flares that may be stars torn apart by black holes are public. The best one also gave off X-rays that faded away."
   },
   {
    "d": "2026-12-25 21:07",
@@ -507,11 +512,6 @@
    "d": "2026-12-25 13:16",
    "id": "missed-supernovae",
    "t": "Two exploding stars I had thrown out are back: a survey's master picture had caught their light. Now 211."
-  },
-  {
-   "d": "2026-12-25 13:03",
-   "id": "missed-supernovae",
-   "t": "Now 209 exploding stars nobody announced: 45 are on photos from Chile, and four left a hole in a survey's master pictures."
   }
  ]
 }
