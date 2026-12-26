@@ -9,6 +9,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [A star that erupts about every 3.6 years](finds/erupting-star.md) | The same star flared up in 2012, 2016, 2019/20 and 2023, almost like clockwork. If it keeps the beat, the next eruption starts around 22 February 2027. | Strong |
 | [A star magnified by gravity](finds/gravity-lens.md) | In autumn 2025 a faint star in the Milky Way slowly grew brighter and then just as slowly fainter again. Probably something heavy passed in front of it and bent its light like a magnifying glass. | Strong |
 | [A quiet galaxy that flared twice](finds/flared-twice.md) | The middle of a small faint galaxy lit up in spring 2019 and again in December 2020. Perhaps a giant black hole is tearing a star apart bit by bit. | Strong |
+| [Three lights that stayed on for most of a year](finds/slow-lights.md) | A normal exploding star has mostly faded after three months. One of these stayed bright for at least nine months, one for at least seven, and one glowed on faintly for more than a year. | Strong |
 | [231 exploding stars hidden as holes](finds/hidden-2018.md) | A sky survey made its master pictures in 2018, while these stars were probably blowing up. Ever since, it sees a hole at each spot. I found 231 that are in none of the lists I checked. | Strong |
 | [211 exploding stars nobody announced](finds/missed-supernovae.md) | A satellite saw 211 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them, and a telescope in Chile caught 46 of them by chance. | Strong |
 | [A star flare-up in our own galaxy, missed in 2013](finds/missed-nova.md) | Between September 2013 and April 2014 a dead star in our galaxy probably blew off its skin. I found no report of it. | Strong |
@@ -56,6 +57,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **25 December 2026:** Three lights from 2018 stayed on for most of a year. They were hidden in the first pictures of a sky survey.
 - **25 December 2026:** New: 885 lights that look like exploding stars and never made it into the official register. One can still be seen.
 - **25 December 2026:** The second round is done: 231 exploding stars hidden as holes, 136 more than before. The Gaia satellite saw 41 of them too.
 - **25 December 2026:** New: a quiet galaxy whose middle lit up twice, in 2019 and 2020. Perhaps a black hole tearing a star apart bit by bit.
