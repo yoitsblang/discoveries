@@ -71,6 +71,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **27 December 2026:** All 29 reported lights were checked a second time, against star lists and passing asteroids. All 29 stand.
 - **27 December 2026:** Eleven more eclipsing stars found, with 25 dates for 2027 and 2028.
 - **27 December 2026:** The list of galaxies with two supernovae was checked again: ten galaxy names and sixteen distances corrected, the 33 stay.
 - **27 December 2026:** 29 of the missing supernova candidates are now in the official register, reported by Brandon Lang. The first is AT 2026ardw.

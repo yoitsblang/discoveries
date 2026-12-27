@@ -32,7 +32,7 @@ Later the same day I looked in two more places and got eleven more stars with a 
 
 ## What comes next
 
-- The first good dates: 30 and 31 December 2026 for Europe, 12 January 2027 for Europe and North America.
+- The first good dates: 30 and 31 December 2026 for Europe, 12 January 2027 for Europe and North America. For the 12th there is now a public page that asks people with small telescopes to watch, with the place, the times and what to look out for.
 - Hits show up in the telescope's alerts the next day. A verdict needs 20 eclipses that somebody looked at, probably in the second half of 2027.
 
 ## The numbers
@@ -70,5 +70,6 @@ Grey is the one eclipse that TESS saw. The dots are single ZTF pictures from oth
 - [Calculated eclipses](https://github.com/yoitsblang/missed-explosions/blob/main/calculated_eclipses/README.md)
 - [The second witness](https://github.com/yoitsblang/missed-explosions/blob/main/second_witness/README.md)
 - [Eclipses by Appointment, by Snowstar38](https://github.com/Snowstar38/eclipses-by-appointment)
+- [Observers wanted, 12 January 2027](https://github.com/yoitsblang/missed-explosions/blob/main/calculated_eclipses/WATCH_2027-01-12.md)
 
 [All finds](../README.md)

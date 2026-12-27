@@ -27,6 +27,7 @@ On the same day, a few hours earlier, two others registered 168 more of the 1,48
 ## What is not proven
 
 - Nobody took a spectrum of any of them, as far as I know. They stay "probable" or "possible".
+- Ten of the 29 reported ones have another light close by, mostly a star of our own galaxy that happens to stand in front. I measured each one: the flash was beside it, not on it. One odd extra flash in 2023 was an asteroid passing the same spot.
 - I tested the method with objects whose nature is known. It kept 57 of 60 supernovae and none of 70 outbursts of stars in our own galaxy. But 13 of 128 other things slipped through, so some of the 1,480 will be something else.
 - Many sit right at the middle of their galaxy. There a black hole tearing up a star is also possible.
 - I checked whether the same places also got brighter at other times. 779 did not. 13 did: one looks like a second supernova in the same galaxy, the other 12 like bad nights. The rest are too faint or have too few measurements to tell.
