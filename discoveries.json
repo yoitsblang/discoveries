@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 08:35",
+ "updated": "2026-12-27 08:36",
  "finds": [
   {
    "id": "three-stars",
@@ -571,6 +571,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-27 08:36",
+   "id": "dwarf-novae",
+   "t": "New: 53 stars that erupt again and again. 45 were on no list I found, and one had been lost since 1968."
+  },
+  {
    "d": "2026-12-27 08:35",
    "id": "star-forecast",
    "t": "New: a forecast for 1,112 stars. About 409 of them should flare up by 27 January. It was fixed before the first day."
@@ -624,11 +629,6 @@
    "d": "2026-12-26 17:44",
    "id": "never-registered",
    "t": "1,480 flares that never made it into the register now, 839 of them reported nowhere that I could find."
-  },
-  {
-   "d": "2026-12-26 17:44",
-   "id": "soft-xrays",
-   "t": "Two torn-star candidates of the X-ray team had a flash of light months before the X-rays. It had been missed."
   }
  ]
 }

@@ -71,6 +71,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **27 December 2026:** New: 53 stars that erupt again and again. 45 were on no list I found, and one had been lost since 1968.
 - **27 December 2026:** New: a forecast for 1,112 stars. About 409 of them should flare up by 27 January. It was fixed before the first day.
 - **27 December 2026:** New: two strict searches for signs of somebody out there, by radio at Barnard's star and for lamps on 37,968 asteroids. Both came out empty.
 - **26 December 2026:** New: 34 pairs of stars that blew up in the same galaxy at almost the same time. One pair was caught on one photo.
