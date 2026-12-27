@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 10:38",
+ "updated": "2026-12-27 12:07",
  "finds": [
   {
    "id": "three-stars",
@@ -138,12 +138,12 @@
   },
   {
    "id": "never-registered",
-   "t": "1,480 flares that never made it into the register",
-   "l": "A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none has an entry in the official register. 839 of them I found reported nowhere.",
+   "t": "1,480 flares that were missing from the register",
+   "l": "A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none was in the official register on 26 December 2026. Now 29 of them are in it with Brandon's name as the reporter.",
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/never-registered.md",
-   "d": "2026-12-26"
+   "d": "2026-12-27"
   },
   {
    "id": "erupting-star",
@@ -571,6 +571,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-27 12:07",
+   "id": "never-registered",
+   "t": "29 of the missing supernova candidates are now in the official register, reported by Brandon Lang. The first is AT 2026ardw."
+  },
+  {
    "d": "2026-12-27 10:38",
    "id": "three-stars",
    "t": "The fair repeat of the test is done and holds: old data alone gives the later dips within 25 minutes."
@@ -624,11 +629,6 @@
    "d": "2026-12-26 19:59",
    "id": "asteroid-visitors",
    "t": "New: 1,782 entries in the register of exploding stars are asteroids, and the dwarf planet Eris is in there seven times."
-  },
-  {
-   "d": "2026-12-26 19:59",
-   "id": "camera-pull",
-   "t": "New: a map of which corners of a big sky camera put new lights in the wrong spot."
   }
  ]
 }

@@ -19,7 +19,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [29 flares that may be stars torn apart by black holes](finds/torn-stars.md) | A sleeping giant black hole can catch a star and rip it to pieces. I found 29 flares that look like that and that nobody registered. One of them flared in 2020 and is still glowing. | Strong |
 | [The flashes behind the dust glows](finds/dust-glows.md) | Hundreds of galaxies have warm glowing dust in their middle, the echo of a flash that nobody reported. For one glow in three I found the flash. | Strong |
 | [82 exploding stars filed as ordinary ones](finds/filed-as-stars.md) | A computer sorted 780,000 flickering stars. Some of them were not flickering. They blew up once, in other galaxies. I found 82 that nobody seems to have reported to the official register. | Strong |
-| [1,480 flares that never made it into the register](finds/never-registered.md) | A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none has an entry in the official register. 839 of them I found reported nowhere. | Strong |
+| [1,480 flares that were missing from the register](finds/never-registered.md) | A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none was in the official register on 26 December 2026. Now 29 of them are in it with Brandon's name as the reporter. | Strong |
 | [A star that erupts about every 3.6 years](finds/erupting-star.md) | The same star flared up in 2012, 2016, 2019/20 and 2023, almost like clockwork. If it keeps the beat, the next eruption starts around 22 February 2027. | Strong |
 | [A star magnified by gravity](finds/gravity-lens.md) | In autumn 2025 a faint star in the Milky Way slowly grew brighter and then just as slowly fainter again. Probably something heavy passed in front of it and bent its light like a magnifying glass. | Strong |
 | [Galaxies that flared twice](finds/flared-twice.md) | Three quiet galaxies lit up in the middle, went dark and lit up again. Perhaps a giant black hole is tearing a star apart bit by bit. In nine more galaxies two stars seem to have exploded within a few years. | Strong |
@@ -71,6 +71,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **27 December 2026:** 29 of the missing supernova candidates are now in the official register, reported by Brandon Lang. The first is AT 2026ardw.
 - **27 December 2026:** The fair repeat of the test is done and holds: old data alone gives the later dips within 25 minutes.
 - **27 December 2026:** Corrected: 11 of the stars were already in a computer list of 900,000 unchecked stars. The dates stay.
 - **27 December 2026:** New: a faint star that is really three, all covering each other. The next deep dips are on 25 and 26 July 2027.

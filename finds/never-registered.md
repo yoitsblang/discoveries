@@ -1,6 +1,6 @@
-# 1,480 flares that never made it into the register
+# 1,480 flares that were missing from the register
 
-**A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none has an entry in the official register. 839 of them I found reported nowhere.**
+**A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none was in the official register on 26 December 2026. Now 29 of them are in it with Brandon's name as the reporter.**
 
 *Space. Strong: one proof is still missing.*
 
@@ -8,13 +8,15 @@
 
 When something new lights up in the sky, a survey telescope in California sends out an alert that anybody can read. Computers sort these alerts, and people pass the good ones on to the official register of new stars. Many never get there.
 
-I went through the alerts of 2018 to 2026 and kept every light that flared up once, faded like an explosion and has no entry in the register. Then I took out known flickering stars, active galaxies and everything that sits on a permanent star, and looked at each one.
+I went through the alerts of 2018 to 2026 and kept every light that flared up once, faded like an explosion and had no entry in the register on 26 December 2026. Then I took out known flickering stars, active galaxies and everything that sits on a permanent star, and looked at each one.
 
 1,480 were left: 485 probable ones and 995 possible ones.
 
 641 of the 1,480 are not my find as candidates. They are in public tables of 2021 to 2026, made by Garretson, van Velzen, de Soto and Anilkumar, each with others, or in ZTF's own list of bright flares. What is new for those are the checks and pictures, and the fact that nobody registered them. The other 839 I could find reported nowhere.
 
-One of them, ZTF26acjfgyc in the constellation Auriga, lit up at the end of November 2026 and can still be seen in a big telescope. It is about 1.1 billion light-years away and fading.
+On 27 December 2026 Brandon Lang reported 29 of the clearest ones. The register accepted all 29 and gave each a name. The first is AT 2026ardw in the constellation Auriga, about 1.1 billion light-years away, which lit up at the end of November 2026. The oldest is AT 2018mzj from July 2018, the brightest of them all.
+
+On the same day, a few hours earlier, two others registered 168 more of the 1,480: Yi Yu 160 and Erwan Tous 8. Those names are theirs. 1,283 are still open.
 
 ## Why it matters
 
@@ -32,14 +34,16 @@ One of them, ZTF26acjfgyc in the constellation Auriga, lit up at the end of Nove
 
 ## What comes next
 
+- The rest needs a small program that sends many at once. The register wants it tested on its practice site first. That is possible from 3 January 2027.
 - The next rounds go through older alerts from a second computer list.
-- Registering them needs an account at the register. Brandon has asked for one.
 
 ## The numbers
 
 | | |
 |---|---|
-| Never registered | 1,480 |
+| Missing on 26 December 2026 | 1,480 |
+| In the register, reported by Brandon Lang | 29 |
+| Registered by others on 27 December | 168 |
 | Probable | 485 |
 | Possible | 995 |
 | Reported nowhere that I could find | 839 |
