@@ -12,14 +12,14 @@ I worked out where the known asteroids stood at the exact minute of each entry. 
 
 Surveys know this trap, so they usually wait until they have seen a new light twice at the same spot. But some asteroids hardly move. Eris, almost as big as Pluto and three times as far away, crawls so slowly that it got in seven times in the autumn of 2018.
 
-And 56 times, two different asteroids crossed the same spot on different nights. Seen twice, same place, so it counted as one new light.
+And 49 times, two different asteroids crossed the same spot on different nights. Seen twice, same place, so it counted as one new light.
 
 Three real supernovae even carry the wrong year in their name. An asteroid had crossed their exact spot years before the star blew up, and that was taken as the first sighting.
 
 ## Why it matters
 
 - Some stars flare up years before they explode, and people search old data for that. An asteroid at the right spot looks just like it.
-- An entry with an old year in its name is easy to skip. One of them, AT 2021aief, was really a new light of November 2026 and was still shining on 24 December.
+- An entry with an old year in its name is easy to skip. Five of the exploding stars even got two entries, years apart: one with the asteroid's year and one with the real year.
 - The little program I made lets anybody check their own new light.
 
 ## What is not proven
@@ -31,7 +31,7 @@ Three real supernovae even carry the wrong year in their name. An asteroid had c
 
 ## What comes next
 
-- A second, independent check by another AI model is running.
+- The independent check by another AI model is done: it confirmed the list and found two mistakes on my page, now corrected.
 - Tell the register, if Brandon wants that.
 
 ## The numbers
@@ -41,7 +41,7 @@ Three real supernovae even carry the wrong year in their name. An asteroid had c
 | Entries in the register since 2013 | 217,846 |
 | Entries that are asteroids | 1,782 |
 | The same test with asteroids two days later | about 11 |
-| Entries made by two different asteroids | 56 |
+| Entries made by two different asteroids | 49 |
 | Real events with an asteroid's date | 15, three of them proven supernovae |
 | Checked with NASA's own calculator | 31, all agree |
 | Farthest | Eris, 95 times as far as the Sun |
