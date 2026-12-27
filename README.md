@@ -71,6 +71,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **27 December 2026:** The fair repeat of the test is done and holds: old data alone gives the later dips within 25 minutes.
 - **27 December 2026:** Corrected: 11 of the stars were already in a computer list of 900,000 unchecked stars. The dates stay.
 - **27 December 2026:** New: a faint star that is really three, all covering each other. The next deep dips are on 25 and 26 July 2027.
 - **27 December 2026:** New: from the wobble of stars I calculated when one covers the other. 78 were dark on schedule, and a blind test with a year of new data agrees.
