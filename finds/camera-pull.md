@@ -39,7 +39,7 @@ The page has a map of the camera and a small program that shows how far off a re
 | Worst corner of the camera | 0.53 arcseconds to the east |
 | Corners that are fine (under 0.1) | 20 of 64 |
 | Date it got bad | 23 October 2019 |
-| Second check | by another AI model, with its own code: agrees |
+| Second check | by another AI model, with its own code: agrees; it corrected two details of the slow slide |
 
 ## The map of the camera
 
