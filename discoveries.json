@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 12:07",
+ "updated": "2026-12-27 12:16",
  "finds": [
   {
    "id": "three-stars",
@@ -571,6 +571,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-27 12:16",
+   "id": "eclipse-dates",
+   "t": "Eleven more eclipsing stars found, with 25 dates for 2027 and 2028."
+  },
+  {
    "d": "2026-12-27 12:07",
    "id": "siblings",
    "t": "The list of galaxies with two supernovae was checked again: ten galaxy names and sixteen distances corrected, the 33 stay."
@@ -624,11 +629,6 @@
    "d": "2026-12-26 21:59",
    "id": "names-mixed-up",
    "t": "New: 9 names in the register of exploding stars hide two different explosions, and 50 explosions carry the wrong year."
-  },
-  {
-   "d": "2026-12-26 20:43",
-   "id": "asteroid-visitors",
-   "t": "A second AI checked the list of 1,782 asteroids and confirmed it. It also found two mistakes on the page, which are fixed now."
   }
  ]
 }

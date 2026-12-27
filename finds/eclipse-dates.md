@@ -16,6 +16,8 @@ Somebody else was faster and bigger: Snowstar38 on GitHub had 5,228 such stars a
 
 Then came the exam: a year of telescope alerts that I had never looked at. About 14 dark pictures should be there near the calculated dates of my own stars. 13 were.
 
+Later the same day I looked in two more places and got eleven more stars with a second eclipse. For eight of them I found no earlier report. One takes 2.3 years for a round and then stays dark for almost seven days.
+
 ## Why it matters
 
 - An eclipse gives the size of both stars, the wobble gives the orbit. Together with one more measurement both stars can be weighed.
@@ -42,7 +44,7 @@ Then came the exam: a year of telescope alerts that I had never looked at. About
 | Seen by the TESS satellite too | 35 of 36 passages |
 | Blind test, dark pictures | 13 seen, 13.6 calculated |
 | Second eclipse found for Snowstar38's stars | 31 of 105 (0.9 by luck) |
-| Dates written down | 302 for 87 stars and 256 for 23 stars |
+| Dates written down | 302 for 87 stars, 256 for 23 stars and 25 for 11 stars |
 | Best early ones | 12 January 2027, 04:38 UT, 41 to 46 % darker; 20 January, 04:46 UT, 34 % |
 
 ## Twelve of the stars
@@ -64,6 +66,7 @@ Grey is the one eclipse that TESS saw. The dots are single ZTF pictures from oth
 ## Links
 
 - [The blind test](https://github.com/yoitsblang/missed-explosions/blob/main/calculated_eclipses/BLIND_TEST.md)
+- [Eleven more stars](https://github.com/yoitsblang/missed-explosions/blob/main/calculated_eclipses/MORE_STARS.md)
 - [Calculated eclipses](https://github.com/yoitsblang/missed-explosions/blob/main/calculated_eclipses/README.md)
 - [The second witness](https://github.com/yoitsblang/missed-explosions/blob/main/second_witness/README.md)
 - [Eclipses by Appointment, by Snowstar38](https://github.com/Snowstar38/eclipses-by-appointment)
