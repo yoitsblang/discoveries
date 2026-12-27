@@ -98,7 +98,7 @@
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/siblings.md",
-   "d": "2026-12-26"
+   "d": "2026-12-27"
   },
   {
    "id": "soft-xrays",
@@ -572,6 +572,11 @@
  "news": [
   {
    "d": "2026-12-27 12:07",
+   "id": "siblings",
+   "t": "The list of galaxies with two supernovae was checked again: ten galaxy names and sixteen distances corrected, the 33 stay."
+  },
+  {
+   "d": "2026-12-27 12:07",
    "id": "never-registered",
    "t": "29 of the missing supernova candidates are now in the official register, reported by Brandon Lang. The first is AT 2026ardw."
   },
@@ -624,11 +629,6 @@
    "d": "2026-12-26 20:43",
    "id": "asteroid-visitors",
    "t": "A second AI checked the list of 1,782 asteroids and confirmed it. It also found two mistakes on the page, which are fixed now."
-  },
-  {
-   "d": "2026-12-26 19:59",
-   "id": "asteroid-visitors",
-   "t": "New: 1,782 entries in the register of exploding stars are asteroids, and the dwarf planet Eris is in there seven times."
   }
  ]
 }
