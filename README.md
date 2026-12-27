@@ -4,13 +4,15 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
-| [1,480 flares that never made it into the register](finds/never-registered.md) | A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none has an entry in the official register. 839 of them I found reported nowhere. | Strong |
+| [Asteroids mistaken for exploding stars](finds/asteroid-visitors.md) | 1,782 entries in the official register of exploding stars are asteroids that happened to pass by. The dwarf planet Eris is in there seven times. | Solid |
+| [The sky camera that puts things in the wrong spot](finds/camera-pull.md) | A big sky survey in California places faint new lights beside a galaxy's core when they are really in it, by up to half an arcsecond, depending on the corner of its camera. | Solid |
 | [Nearby stars mistaken for new lights](finds/moving-stars.md) | 94 entries in the official register of new lights are no new lights. They are ordinary nearby stars that moved. Wolf 359 is in there three times. | Solid |
 | [Two explosions, one galaxy](finds/siblings.md) | 33 galaxies with a known exploding star had at least one more that nobody registered. In one galaxy that makes four in eleven and a half years. | Strong |
 | [Sleeping galaxies that lit up in X-rays](finds/soft-xrays.md) | A torn star glows in very soft X-rays. I searched the newest X-ray map of the sky for quiet galaxies that did that. In one of them, J0648, the centre also flashed blue at the same time. In two others the flash came months before the X-rays, and had been missed. | Strong |
 | [29 flares that may be stars torn apart by black holes](finds/torn-stars.md) | A sleeping giant black hole can catch a star and rip it to pieces. I found 29 flares that look like that and that nobody registered. One of them flared in 2020 and is still glowing. | Strong |
 | [The flashes behind the dust glows](finds/dust-glows.md) | Hundreds of galaxies have warm glowing dust in their middle, the echo of a flash that nobody reported. For one glow in three I found the flash. | Strong |
 | [82 exploding stars filed as ordinary ones](finds/filed-as-stars.md) | A computer sorted 780,000 flickering stars. Some of them were not flickering. They blew up once, in other galaxies. I found 82 that nobody seems to have reported to the official register. | Strong |
+| [1,480 flares that never made it into the register](finds/never-registered.md) | A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none has an entry in the official register. 839 of them I found reported nowhere. | Strong |
 | [A star that erupts about every 3.6 years](finds/erupting-star.md) | The same star flared up in 2012, 2016, 2019/20 and 2023, almost like clockwork. If it keeps the beat, the next eruption starts around 22 February 2027. | Strong |
 | [A star magnified by gravity](finds/gravity-lens.md) | In autumn 2025 a faint star in the Milky Way slowly grew brighter and then just as slowly fainter again. Probably something heavy passed in front of it and bent its light like a magnifying glass. | Strong |
 | [Galaxies that flared twice](finds/flared-twice.md) | Three quiet galaxies lit up in the middle, went dark and lit up again. Perhaps a giant black hole is tearing a star apart bit by bit. In nine more galaxies two stars seem to have exploded within a few years. | Strong |
@@ -62,6 +64,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **26 December 2026:** New: a map of which corners of a big sky camera put new lights in the wrong spot.
 - **26 December 2026:** 94 entries in the register of new lights are just nearby stars that moved. Wolf 359 is in there three times.
 - **26 December 2026:** 33 galaxies with a registered explosion have a second one nobody registered. UGC 2270 had four in eleven and a half years.
 - **26 December 2026:** New: for one dust glow in three I found the flash that caused it. 65 of these flashes are not in the register.
