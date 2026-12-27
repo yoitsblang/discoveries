@@ -572,6 +572,11 @@
  "news": [
   {
    "d": "2026-12-27 08:35",
+   "id": "star-forecast",
+   "t": "New: a forecast for 1,112 stars. About 409 of them should flare up by 27 January. It was fixed before the first day."
+  },
+  {
+   "d": "2026-12-27 08:35",
    "id": "anybody-there",
    "t": "New: two strict searches for signs of somebody out there, by radio at Barnard's star and for lamps on 37,968 asteroids. Both came out empty."
   },
@@ -624,11 +629,6 @@
    "d": "2026-12-26 17:44",
    "id": "soft-xrays",
    "t": "Two torn-star candidates of the X-ray team had a flash of light months before the X-rays. It had been missed."
-  },
-  {
-   "d": "2026-12-26 17:44",
-   "id": "flared-twice",
-   "t": "Two more quiet galaxies that flared twice. In the best one the dust glowed twice as well. And eight galaxies with two exploding stars each."
   }
  ]
 }
