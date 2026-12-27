@@ -5,6 +5,8 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | Find | In one line | How sure |
 |---|---|---|
 | [Asteroids mistaken for exploding stars](finds/asteroid-visitors.md) | 1,782 entries in the official register of exploding stars are asteroids that happened to pass by. The dwarf planet Eris is in there seven times. | Solid |
+| [Two exploding stars at once in one galaxy](finds/two-at-once.md) | 34 pairs of stars that blew up in the same galaxy within 100 days. One pair was found on the very same photo. | Solid |
+| [Exploding stars with the wrong name](finds/names-mixed-up.md) | In the official register, 9 names hide two different explosions, 50 explosions carry a year that is up to eight years too early, and 91 have two names. | Solid |
 | [The sky camera that puts things in the wrong spot](finds/camera-pull.md) | A big sky survey in California places faint new lights beside a galaxy's core when they are really in it, by up to half an arcsecond, depending on the corner of its camera. | Solid |
 | [Nearby stars mistaken for new lights](finds/moving-stars.md) | 94 entries in the official register of new lights are no new lights. They are ordinary nearby stars that moved. Wolf 359 is in there three times. | Solid |
 | [Two explosions, one galaxy](finds/siblings.md) | 33 galaxies with a known exploding star had at least one more that nobody registered. In one galaxy that makes four in eleven and a half years. | Strong |
@@ -64,6 +66,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **26 December 2026:** New: 9 names in the register of exploding stars hide two different explosions, and 50 explosions carry the wrong year.
 - **26 December 2026:** A second AI checked the list of 1,782 asteroids and confirmed it. It also found two mistakes on the page, which are fixed now.
 - **26 December 2026:** New: 1,782 entries in the register of exploding stars are asteroids, and the dwarf planet Eris is in there seven times.
 - **26 December 2026:** New: a map of which corners of a big sky camera put new lights in the wrong spot.

@@ -20,12 +20,13 @@ I also made a small program that tells anybody whether their new light is only a
 
 - Somebody could waste telescope time on one of these, or count them among the unsolved cases. All 94 stand there without a type.
 - The little program can stop it from happening again.
+- The same mistake is in other lists. A nearby white dwarf is listed among stars at 190,000 light-years, and 12 red neighbours of the Sun were once listed as likely quasars.
 
 ## What is not proven
 
 - That moving stars fool this kind of search is well known, and the surveys filter for it. 94 out of 218,000 is very little.
 - I did not find a list like this one, but I may have missed it. A remark on the page of a single entry could exist, too.
-- Another 41 entries sit on slower stars. There I cannot tell whether the star moved or really flared.
+- 57 more entries sit on slower stars. In 21 of them it is the star itself, in 36 probably only a leftover of its light. Four stay undecided.
 - The register was not told yet.
 
 ## What comes next
