@@ -1,14 +1,50 @@
 {
- "updated": "2026-12-26 21:59",
+ "updated": "2026-12-27 08:35",
  "finds": [
   {
-   "id": "asteroid-visitors",
-   "t": "Asteroids mistaken for exploding stars",
-   "l": "1,782 entries in the official register of exploding stars are asteroids that happened to pass by. The dwarf planet Eris is in there seven times.",
+   "id": "three-stars",
+   "t": "Three stars that cover each other",
+   "l": "A faint star in Cepheus is really three. All three pass in front of each other as seen from here. The next deep dips: 25 and 26 July 2027.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/three-stars.md",
+   "d": "2026-12-27"
+  },
+  {
+   "id": "eclipse-dates",
+   "t": "Eclipses worked out from a wobble",
+   "l": "I calculated from the wobble of stars when one should cover the other. 78 stars really got darker on schedule. A blind test with a year of new data agrees.",
    "s": 3,
    "a": "Space",
-   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/asteroid-visitors.md",
-   "d": "2026-12-26"
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/eclipse-dates.md",
+   "d": "2026-12-27"
+  },
+  {
+   "id": "dwarf-novae",
+   "t": "53 stars that keep erupting",
+   "l": "45 of them were on no list I found. One had been lost since 1968.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/dwarf-novae.md",
+   "d": "2026-12-27"
+  },
+  {
+   "id": "star-forecast",
+   "t": "A weather forecast for stars",
+   "l": "Which white dwarfs will flare up in the next 30 days? 1,112 stars, each with a chance, written down before it happens.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/star-forecast.md",
+   "d": "2026-12-27"
+  },
+  {
+   "id": "anybody-there",
+   "t": "Is anybody there? Two strict searches",
+   "l": "No radio signal from Barnard's star, and no lamps on 37,968 asteroids. Both searches came out empty, and here is how much they would have noticed.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/anybody-there.md",
+   "d": "2026-12-27"
   },
   {
    "id": "two-at-once",
@@ -26,6 +62,15 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/names-mixed-up.md",
+   "d": "2026-12-26"
+  },
+  {
+   "id": "asteroid-visitors",
+   "t": "Asteroids mistaken for exploding stars",
+   "l": "1,782 entries in the official register of exploding stars are asteroids that happened to pass by. The dwarf planet Eris is in there seven times.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/asteroid-visitors.md",
    "d": "2026-12-26"
   },
   {
@@ -161,7 +206,7 @@
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/missed-nova.md",
-   "d": "2026-12-26"
+   "d": "2026-12-27"
   },
   {
    "id": "hidden-partners",
@@ -170,7 +215,7 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hidden-partners.md",
-   "d": "2026-12-26"
+   "d": "2026-12-27"
   },
   {
    "id": "white-dwarfs",
@@ -206,7 +251,7 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/not-planets.md",
-   "d": "2026-12-26"
+   "d": "2026-12-27"
   },
   {
    "id": "planet-clocks",
@@ -215,7 +260,7 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/planet-clocks.md",
-   "d": "2026-12-26"
+   "d": "2026-12-27"
   },
   {
    "id": "locked-doubles",
@@ -526,6 +571,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-27 08:35",
+   "id": "anybody-there",
+   "t": "New: two strict searches for signs of somebody out there, by radio at Barnard's star and for lamps on 37,968 asteroids. Both came out empty."
+  },
+  {
    "d": "2026-12-26 21:59",
    "id": "two-at-once",
    "t": "New: 34 pairs of stars that blew up in the same galaxy at almost the same time. One pair was caught on one photo."
@@ -579,11 +629,6 @@
    "d": "2026-12-26 17:44",
    "id": "flared-twice",
    "t": "Two more quiet galaxies that flared twice. In the best one the dust glowed twice as well. And eight galaxies with two exploding stars each."
-  },
-  {
-   "d": "2026-12-26 17:44",
-   "id": "torn-stars",
-   "t": "29 flares that may be torn stars now, five more. One of them, from 2020, is still glowing after more than five years."
   }
  ]
 }

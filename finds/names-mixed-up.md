@@ -24,6 +24,7 @@ And 91 explosions were entered twice, so they have two names.
 
 - Four of the 13 double explosions in my table are only probable.
 - Remarks on the pages of single entries may already mention some of it. I could not read those.
+- Danielius Stasiulis had found names with a wrong year before me and published them on 24 December 2026 (Zenodo 25592126).
 
 ## What comes next
 
