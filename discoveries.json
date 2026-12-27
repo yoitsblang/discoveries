@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 14:34",
+ "updated": "2026-12-27 16:56",
  "finds": [
   {
    "id": "three-stars",
@@ -8,6 +8,24 @@
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/three-stars.md",
+   "d": "2026-12-27"
+  },
+  {
+   "id": "eye-galaxy",
+   "t": "A galaxy that looks like an eye",
+   "l": "A golden ball of old stars, then almost nothing, then a thin blue ring of young stars. The galaxy was in automatic lists, but I found its ring on none.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/eye-galaxy.md",
+   "d": "2026-12-27"
+  },
+  {
+   "id": "rubin-lights",
+   "t": "37 fresh explosions from the new giant telescope",
+   "l": "The new Rubin telescope in Chile reports everything that changes in the sky. 37 lights in its alerts that look like exploding stars were in no register. Brandon Lang reported them, and 36 got their name that way.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/rubin-lights.md",
    "d": "2026-12-27"
   },
   {
@@ -571,6 +589,16 @@
  ],
  "news": [
   {
+   "d": "2026-12-27 16:56",
+   "id": "rubin-lights",
+   "t": "New: 37 probable star explosions from the alerts of the new Rubin telescope, reported by Brandon Lang. 36 got their official name that way."
+  },
+  {
+   "d": "2026-12-27 16:56",
+   "id": "eye-galaxy",
+   "t": "New: a galaxy that looks like an eye, a golden ball of old stars inside a thin blue ring. The ring is on no list I found."
+  },
+  {
    "d": "2026-12-27 14:34",
    "id": "eclipse-dates",
    "t": "Wanted: people with a small telescope for the night of 11 to 12 January 2027. Two eclipses should happen in one night, and the page says where to look."
@@ -619,16 +647,6 @@
    "d": "2026-12-27 08:36",
    "id": "dwarf-novae",
    "t": "New: 53 stars that erupt again and again. 45 were on no list I found, and one had been lost since 1968."
-  },
-  {
-   "d": "2026-12-27 08:35",
-   "id": "star-forecast",
-   "t": "New: a forecast for 1,112 stars. About 409 of them should flare up by 27 January. It was fixed before the first day."
-  },
-  {
-   "d": "2026-12-27 08:35",
-   "id": "anybody-there",
-   "t": "New: two strict searches for signs of somebody out there, by radio at Barnard's star and for lamps on 37,968 asteroids. Both came out empty."
   }
  ]
 }
