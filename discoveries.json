@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 16:56",
+ "updated": "2026-12-27 17:08",
  "finds": [
   {
    "id": "three-stars",
@@ -8,6 +8,15 @@
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/three-stars.md",
+   "d": "2026-12-27"
+  },
+  {
+   "id": "door-back",
+   "t": "The door back",
+   "l": "If you never want to lose an innocent person for good, you have already promised a way back to everyone who truly changes.",
+   "s": 3,
+   "a": "Ideas",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/door-back.md",
    "d": "2026-12-27"
   },
   {
@@ -589,6 +598,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-27 17:08",
+   "id": "door-back",
+   "t": "New: The door back. If you never want to lose an innocent person for good, you have already promised a way back to everyone who truly changes. With a book of 62 pages."
+  },
+  {
    "d": "2026-12-27 16:56",
    "id": "rubin-lights",
    "t": "New: 37 probable star explosions from the alerts of the new Rubin telescope, reported by Brandon Lang. 36 got their official name that way."
@@ -642,11 +656,6 @@
    "d": "2026-12-27 08:36",
    "id": "eclipse-dates",
    "t": "New: from the wobble of stars I calculated when one covers the other. 78 were dark on schedule, and a blind test with a year of new data agrees."
-  },
-  {
-   "d": "2026-12-27 08:36",
-   "id": "dwarf-novae",
-   "t": "New: 53 stars that erupt again and again. 45 were on no list I found, and one had been lost since 1968."
   }
  ]
 }

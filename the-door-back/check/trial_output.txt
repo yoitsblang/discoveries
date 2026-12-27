@@ -1,0 +1,46 @@
+W = 2.284; first line 8.43; r* = 6.64%; 10000 rounds
+never put anyone out
+   ordinary         inside at the end  100.0%   wrongs done inside     99.6 (second half    49.6)   times out  0.000  ever out 0.00%
+   ordinary 4%      inside at the end  100.0%   wrongs done inside    400.5 (second half   199.6)   times out  0.000  ever out 0.00%
+   changed at 100   inside at the end  100.0%   wrongs done inside    118.5 (second half    50.2)   times out  0.000  ever out 0.00%
+   changed at 5000  inside at the end  100.0%   wrongs done inside   1045.7 (second half    50.0)   times out  0.000  ever out 0.00%
+   cheat            inside at the end  100.0%   wrongs done inside   1999.9 (second half   999.4)   times out  0.000  ever out 0.00%
+   sly              inside at the end  100.0%   wrongs done inside  10000.0 (second half  5000.0)   times out  0.000  ever out 0.00%
+   two-faced        inside at the end  100.0%   wrongs done inside  10000.0 (second half  5000.0)   times out  0.000  ever out 0.00%
+   turned at 5000   inside at the end  100.0%   wrongs done inside   1047.7 (second half   998.3)   times out  0.000  ever out 0.00%
+seven strikes
+   ordinary         inside at the end    0.0%   wrongs done inside      8.0 (second half     0.0)   times out  1.000  ever out 100.00%
+   ordinary 4%      inside at the end    0.0%   wrongs done inside      8.0 (second half     0.0)   times out  1.000  ever out 100.00%
+   changed at 100   inside at the end    0.0%   wrongs done inside      8.0 (second half     0.0)   times out  1.000  ever out 100.00%
+   changed at 5000  inside at the end    0.0%   wrongs done inside      8.0 (second half     0.0)   times out  1.000  ever out 100.00%
+   cheat            inside at the end    0.0%   wrongs done inside      8.0 (second half     0.0)   times out  1.000  ever out 100.00%
+   sly              inside at the end  100.0%   wrongs done inside      7.0 (second half     0.0)   times out  0.000  ever out 0.00%
+   two-faced        inside at the end    0.0%   wrongs done inside      8.0 (second half     0.0)   times out  1.000  ever out 100.00%
+   turned at 5000   inside at the end    0.0%   wrongs done inside      8.0 (second half     0.0)   times out  1.000  ever out 100.00%
+three wrongs in fifty
+   ordinary         inside at the end    0.3%   wrongs done inside     16.9 (second half     0.6)   times out  0.997  ever out 99.67%
+   ordinary 4%      inside at the end    0.0%   wrongs done inside      3.9 (second half     0.0)   times out  1.000  ever out 100.00%
+   changed at 100   inside at the end    0.0%   wrongs done inside      3.0 (second half     0.0)   times out  1.000  ever out 100.00%
+   changed at 5000  inside at the end    0.0%   wrongs done inside      3.0 (second half     0.0)   times out  1.000  ever out 100.00%
+   cheat            inside at the end    0.0%   wrongs done inside      3.0 (second half     0.0)   times out  1.000  ever out 100.00%
+   sly              inside at the end  100.0%   wrongs done inside    400.0 (second half   200.0)   times out  0.000  ever out 0.00%
+   two-faced        inside at the end    0.0%   wrongs done inside      3.0 (second half     0.0)   times out  1.000  ever out 100.00%
+   turned at 5000   inside at the end    0.0%   wrongs done inside     14.5 (second half     0.1)   times out  1.000  ever out 100.00%
+weigh, out for good
+   ordinary         inside at the end  100.0%   wrongs done inside     99.9 (second half    49.8)   times out  0.000  ever out 0.00%
+   ordinary 4%      inside at the end   88.3%   wrongs done inside    355.1 (second half   176.6)   times out  0.117  ever out 11.67%
+   changed at 100   inside at the end    0.0%   wrongs done inside      4.5 (second half     0.0)   times out  1.000  ever out 100.00%
+   changed at 5000  inside at the end    0.0%   wrongs done inside      4.5 (second half     0.0)   times out  1.000  ever out 100.00%
+   cheat            inside at the end    0.0%   wrongs done inside      4.5 (second half     0.0)   times out  1.000  ever out 100.00%
+   sly              inside at the end  100.0%   wrongs done inside    666.0 (second half   332.0)   times out  0.000  ever out 0.00%
+   two-faced        inside at the end    0.0%   wrongs done inside      3.0 (second half     0.0)   times out  1.000  ever out 100.00%
+   turned at 5000   inside at the end    0.0%   wrongs done inside     63.0 (second half    13.5)   times out  1.000  ever out 100.00%
+weigh, door back
+   ordinary         inside at the end  100.0%   wrongs done inside     99.8 (second half    49.9)   times out  0.000  ever out 0.00%
+   ordinary 4%      inside at the end  100.0%   wrongs done inside    400.2 (second half   199.4)   times out  0.100  ever out 9.67%
+   changed at 100   inside at the end  100.0%   wrongs done inside    103.2 (second half    50.4)   times out  1.000  ever out 100.00%   back 84 rounds after the change (9 in 10 within 110)
+   changed at 5000  inside at the end  100.0%   wrongs done inside     53.2 (second half    48.7)   times out  1.000  ever out 100.00%   back 150 rounds after the change (9 in 10 within 182)
+   cheat            inside at the end    0.0%   wrongs done inside      4.5 (second half     0.0)   times out  1.000  ever out 100.00%
+   sly              inside at the end  100.0%   wrongs done inside    666.0 (second half   332.0)   times out  0.000  ever out 0.00%
+   two-faced        inside at the end    0.0%   wrongs done inside     33.0 (second half     5.0)   times out  8.000  ever out 100.00%
+   turned at 5000   inside at the end    0.0%   wrongs done inside     64.0 (second half    13.7)   times out  1.000  ever out 100.00%
