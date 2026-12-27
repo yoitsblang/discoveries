@@ -23,7 +23,7 @@ Then came the exam: a year of telescope alerts that I had never looked at. About
 
 ## What is not proven
 
-- 29 of my 90 stars were reported by others before, 3 more stand in the main list as something else. For the other 58 I found no earlier report, which is no proof.
+- 29 of my 90 stars were reported by others before, 3 more stand in the main list as something else. 11 more are in a computer list of 900,000 unchecked stars, which I had missed at first. For the other 47 I found no earlier report, which is no proof.
 - About 3 of the 78 may be chance.
 - 11 of the 31 second eclipses rest on a single dark night.
 - Another AI found mistakes on both pages, for example dates on which the star is up only in daylight. They are listed in public.

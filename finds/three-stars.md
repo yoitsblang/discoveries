@@ -25,11 +25,10 @@ So I also wrote down the next ones: 25 July 2027 at 00:33 world time, and 26 Jul
 - A list of 13 triples by Pate is closed until 2030, so I could not check it.
 - The weights lean on Gaia's orbit and on the stars being normal small stars. A big telescope could measure them directly.
 - A second solution, with the pair circling the other way round, fits worse but is not ruled out.
-- The test with older recordings started close to the final answer. A fair repeat from random starts is running.
+- Checked again from random starts, with older recordings only: data until July 2024 gives the next eight dips within 25 minutes, data until March 2024 the next twelve within 1 hour 45 minutes.
 
 ## What comes next
 
-- The fair repeat of the test with older recordings.
 - 25 July 2027: the first test. Europe has the best view, a telescope of 20 cm is enough.
 
 ## The numbers
