@@ -527,6 +527,11 @@
  "news": [
   {
    "d": "2026-12-26 21:59",
+   "id": "two-at-once",
+   "t": "New: 34 galaxies-with-two explosions checked, one pair caught on the very same photo."
+  },
+  {
+   "d": "2026-12-26 21:59",
    "id": "names-mixed-up",
    "t": "New: 9 names in the register of exploding stars hide two different explosions, and 50 explosions carry the wrong year."
   },
@@ -579,11 +584,6 @@
    "d": "2026-12-26 17:44",
    "id": "torn-stars",
    "t": "29 flares that may be torn stars now, five more. One of them, from 2020, is still glowing after more than five years."
-  },
-  {
-   "d": "2026-12-26 15:18",
-   "id": "never-registered",
-   "t": "1,367 lights that look like exploding stars and never reached the register are public now, 213 more than this noon."
   }
  ]
 }
