@@ -66,7 +66,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
-- **26 December 2026:** New: 34 galaxies-with-two explosions checked, one pair caught on the very same photo.
+- **26 December 2026:** New: 34 pairs of stars that blew up in the same galaxy at almost the same time. One pair was caught on one photo.
 - **26 December 2026:** New: 9 names in the register of exploding stars hide two different explosions, and 50 explosions carry the wrong year.
 - **26 December 2026:** A second AI checked the list of 1,782 asteroids and confirmed it. It also found two mistakes on the page, which are fixed now.
 - **26 December 2026:** New: 1,782 entries in the register of exploding stars are asteroids, and the dwarf planet Eris is in there seven times.
