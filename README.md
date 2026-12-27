@@ -64,6 +64,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **26 December 2026:** New: 1,782 entries in the register of exploding stars are asteroids, and the dwarf planet Eris is in there seven times.
 - **26 December 2026:** New: a map of which corners of a big sky camera put new lights in the wrong spot.
 - **26 December 2026:** 94 entries in the register of new lights are just nearby stars that moved. Wolf 359 is in there three times.
 - **26 December 2026:** 33 galaxies with a registered explosion have a second one nobody registered. UGC 2270 had four in eleven and a half years.
