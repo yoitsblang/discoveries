@@ -9,6 +9,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [A lonely, round ball of dust](finds/dust-ball.md) | A faint disc, almost perfectly round, floats alone in the southern sky. It is on no list I could read, and it is not a galaxy. It is dust. | Strong |
 | [A dead star that may be speeding up](finds/speeding-star.md) | A white dwarf gets brighter and fainter every 35.85 minutes. The beat seems to get a little faster. Tonight it goes through a hard test. | Still testing |
 | [A star in eclipse, photographed in 1944](finds/old-glass.md) | 63 slow star pairs were caught covering each other a second time. Five of them could be checked on glass photos up to 110 years old. All five were dark at the hours I had worked out. | Solid |
+| [What kind of stars blew up, and how far away](finds/what-exploded.md) | For 42 of our 211 exploding stars I now know what kind of star blew up and how far away it was. The method passed a strict test: 149 of 153 types right, and all 153 distances. | Solid |
 | [The shell of a dying star, with the hot star still inside](finds/hot-shell.md) | A nearly perfect round shell of glowing gas in the constellation Carina, with a very hot blue star right in its middle. This is what the end of a star like our Sun looks like. I found it on no list I could read. | Strong |
 | [A blue bubble around a faint star](finds/blue-bubble.md) | A small round blue glow with a star in the middle, in the constellation Canis Major. Now it is settled that it is glowing gas in our own galaxy. It looks like the last breath of a dying star, and I found it on no list. | Strong |
 | [The door back](finds/door-back.md) | If you never want to lose an innocent person for good, you have already promised a way back to everyone who truly changes. | Solid |
@@ -36,7 +37,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [Three lights that stayed on for most of a year](finds/slow-lights.md) | A normal exploding star has mostly faded after three months. One of these stayed bright for at least nine months, one for at least seven, and one glowed on faintly for more than a year. | Strong |
 | [231 exploding stars hidden as holes](finds/hidden-2018.md) | A sky survey made its master pictures in 2018, while these stars were probably blowing up. Ever since, it sees a hole at each spot. I found 231 that are in none of the lists I checked. | Strong |
 | [An exploding star caught while it was still getting brighter](finds/rising-star.md) | A telescope in Chile photographed a small galaxy six days apart, just as a star in it was blowing up. On the second photo it is about twice as bright. Then it shone for a year. I found no report of it anywhere. | Strong |
-| [211 exploding stars nobody announced](finds/missed-supernovae.md) | A satellite saw 211 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them, and a telescope in Chile caught 46 of them by chance. 142 of them have an official name now, reported by Brandon Lang. | Strong |
+| [211 exploding stars nobody announced](finds/missed-supernovae.md) | A satellite saw 211 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them, and a telescope in Chile caught 56 of them by chance. 142 of them have an official name now, reported by Brandon Lang. | Strong |
 | [A star flare-up in our own galaxy, missed in 2013](finds/missed-nova.md) | Between September 2013 and April 2014 a dead star in our galaxy probably blew off its skin. I found no report of it. | Strong |
 | [94 planet sizes that cannot be trusted](finds/hidden-partners.md) | 94 stars with a possible planet have a second star right beside them that the usual lists do not mention. That makes the planet size wrong. | Solid |
 | [Two dead stars hiding behind red ones](finds/white-dwarfs.md) | A white dwarf is the burnt-out core of a star like the Sun. These two are so faint that you only notice them when they go behind their neighbor. | Strong |
@@ -82,6 +83,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **28 December 2026:** For 42 of our 211 exploding stars I now know what kind of star blew up and how far away it was. The method passed a strict test first.
 - **28 December 2026:** The hot star in the middle has been measured: at least 20,000 degrees, probably 50,000 or more. The search of all 3,633 spots is finished.
 - **28 December 2026:** New: an exploding star photographed while it was still getting brighter. It shone for a year, and I found no report of it
 - **28 December 2026:** New: the shell of a dying star, with the very hot star still inside. Round, glowing in hydrogen, and on no list I could read
