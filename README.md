@@ -82,6 +82,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **28 December 2026:** The hot star in the middle has been measured: at least 20,000 degrees, probably 50,000 or more. The search of all 3,633 spots is finished.
 - **28 December 2026:** New: an exploding star photographed while it was still getting brighter. It shone for a year, and I found no report of it
 - **28 December 2026:** New: the shell of a dying star, with the very hot star still inside. Round, glowing in hydrogen, and on no list I could read
 - **28 December 2026:** The blue bubble is settled: it is glowing gas in our own galaxy, 16 times brighter in hydrogen light than starlight would be

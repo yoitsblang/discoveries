@@ -8,11 +8,11 @@
 
 When a star like our Sun gets old, it blows its outer layers into space. What stays behind is its tiny, extremely hot core. The core makes the gas around it glow. That is called a planetary nebula, although it has nothing to do with planets.
 
-This morning I found a second one, and it is better than the first. A program looked up 1,251 faint blue spots on old films from Australia that show only the light of glowing hydrogen. Most were halos of bright stars. This one is a clean round shell.
+A program looked up 3,633 faint blue spots on old films from Australia that show only the light of glowing hydrogen. Most were halos of bright stars or edges of big clouds. Two were clean round shells. This one is the better of the two.
 
 It is 16 times brighter in hydrogen light than starlight would be. So it is gas, in our own galaxy.
 
-And in the middle sits a very blue star. Of the 3,400 stars around it, none that bright is bluer. Only stars above roughly 40,000 degrees look like that. Our Sun has about 5,500. The chance that such a star stands there by accident is about 1 in 40,000.
+And in the middle sits a very blue star. A camera in Chile measured it in five colors. None of the 693 stars around it comes even close to being that blue. It is at least about 20,000 degrees hot, and probably 50,000 or more. Our Sun has about 5,500. The chance that such a star stands there by accident is about 1 in 40,000.
 
 ## Why it matters
 
@@ -24,11 +24,12 @@ And in the middle sits a very blue star. Of the 3,400 stars around it, none that
 - The four signs fit a planetary nebula very well, but only a spectrum can prove what kind of gas cloud it is.
 - The biggest list of such nebulae (HASH, in Hong Kong) only opens with an account. Its makers searched the same Australian films by eye, so it could already be in there.
 - How far away it is nobody can say yet. The star is too faint for that.
+- How hot the star is depends on how much dust lies in front of it, so the temperature is only a lower limit.
 
 ## What comes next
 
 - Look into HASH. Brandon has to make the free account himself.
-- The program is still going through the other 2,400 spots.
+- A spectrum. That needs a big telescope or a patient amateur team in the south.
 
 ## The numbers
 
@@ -38,6 +39,7 @@ And in the middle sits a very blue star. Of the 3,400 stars around it, none that
 | Where | constellation Carina, southern sky |
 | Size on the sky | about 21 arcseconds, 90 times smaller than the full Moon |
 | Star in the middle | magnitude 20.3, visible only in big telescopes |
+| Heat of the star | at least about 20,000 degrees, probably 50,000 or more |
 | Hydrogen glow | 16 times what starlight would give |
 | Star off the middle by | 0.8 arcseconds |
 

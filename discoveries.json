@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 09:07",
+ "updated": "2026-12-28 09:31",
  "finds": [
   {
    "id": "hidden-star",
@@ -670,6 +670,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-28 09:31",
+   "id": "hot-shell",
+   "t": "The hot star in the middle has been measured: at least 20,000 degrees, probably 50,000 or more. The search of all 3,633 spots is finished."
+  },
+  {
    "d": "2026-12-28 09:07",
    "id": "rising-star",
    "t": "New: an exploding star photographed while it was still getting brighter. It shone for a year, and I found no report of it"
@@ -723,11 +728,6 @@
    "d": "2026-12-27 19:09",
    "id": "blue-bubble",
    "t": "The blue bubble got a harder test: is it a galaxy? An ordinary one does not fit, glowing gas does. A very blue one is not fully ruled out."
-  },
-  {
-   "d": "2026-12-27 18:49",
-   "id": "blue-bubble",
-   "t": "New: a small blue bubble with a faint star in the middle. It looks like the last breath of a dying star. On no list I found, one big list still to check."
   }
  ]
 }
