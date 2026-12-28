@@ -80,6 +80,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **28 December 2026:** Two more ring galaxies: a golden egg, and a ghost whose blue ring only shows when the faint light is brought out
 - **28 December 2026:** 224 new lights in the sky now carry an official name reported by Brandon Lang. All of them are checked in the public register
 - **28 December 2026:** Lang's Eye has a measured distance now: its light traveled 1.3 billion years, and its ring is about 280,000 light-years wide, twice what I had guessed
 - **28 December 2026:** New: a lonely, round ball of dust in the Milky Way that is on no list I could read. It even seems to glow in the color of soot.

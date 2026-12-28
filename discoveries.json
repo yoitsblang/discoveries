@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 07:11",
+ "updated": "2026-12-28 07:48",
  "finds": [
   {
    "id": "hidden-star",
@@ -652,6 +652,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-28 07:48",
+   "id": "eye-galaxy",
+   "t": "Two more ring galaxies: a golden egg, and a ghost whose blue ring only shows when the faint light is brought out"
+  },
+  {
    "d": "2026-12-28 07:11",
    "id": "official-names",
    "t": "224 new lights in the sky now carry an official name reported by Brandon Lang. All of them are checked in the public register"
@@ -705,11 +710,6 @@
    "d": "2026-12-27 16:56",
    "id": "eye-galaxy",
    "t": "New: a galaxy that looks like an eye, a golden ball of old stars inside a thin blue ring. The ring is on no list I found."
-  },
-  {
-   "d": "2026-12-27 14:34",
-   "id": "eclipse-dates",
-   "t": "Wanted: people with a small telescope for the night of 11 to 12 January 2027. Two eclipses should happen in one night, and the page says where to look."
   }
  ]
 }

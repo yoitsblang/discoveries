@@ -14,7 +14,7 @@ The ring is very faint. In every direction it stands out against the dark sky ou
 
 On 28 December I measured how far away it is. NASA's SPHEREx telescope photographs the whole sky in about 100 infrared colors. Old stars all glow in the same pattern, and the farther away they are, the more the pattern is stretched to the red. The light of this galaxy has traveled about 1.3 billion years. That is twice as far as I had guessed from its colors, so the ring is also twice as big: about 280,000 light-years across.
 
-There is a second one: a golden bar inside a blue ring about 250,000 light-years across. Its distance is measured.
+There are three more. One is a golden bar inside a blue ring about 250,000 light-years across. One is a golden egg inside faint blue rings about 150,000 light-years across. And one is a ghost: a pale galaxy with a blue ring so faint that you cannot see it in a normal picture. Only when the faint light is brought out does it appear, about 73,000 light-years across.
 
 ## Why it matters
 
@@ -24,6 +24,7 @@ There is a second one: a golden bar inside a blue ring about 250,000 light-years
 
 - The galaxy itself was known to automatic surveys. Only the ring seems to be unrecorded.
 - One big database did not answer that day and the table of one new catalogue could not be found, so somebody may have noticed the ring before.
+- The ghost ring is less sure than the eye. It scored higher than anything in 103 test places of the same picture, but only a little higher.
 - The distance is good to about one part in ten. The ring could be 230,000 to 350,000 light-years across. I measured the golden middle, not the faint ring itself.
 - Galaxies do not officially get people's names. I gave it the nickname Lang's Eye on the public page. It sticks only if others use it.
 
@@ -41,6 +42,7 @@ There is a second one: a golden bar inside a blue ring about 250,000 light-years
 | Where | constellation Centaurus |
 | Distance | light traveled about 1.3 billion years (measured 28 December 2026) |
 | Ring | about 280,000 light-years across |
+| Ring galaxies found this way | 4 |
 
 ## The eye
 
@@ -65,6 +67,22 @@ Then the Eye. The two near guesses, one of them mine, are ruled out.
 PGC 756954, 1.4 billion light-years away. Galaxies with a bar and an outer ring are a known kind. This one is unusually large.
 
 ![Light: DESI Legacy Surveys (DECam). Colors: this project.](../img/big_ring.png)
+
+*Light: DESI Legacy Surveys (DECam). Colors: this project.*
+
+## The ghost ring
+
+Left: the normal picture. Right: the same picture with the faint light brought out. The ring floats loose around the galaxy, closer to the famous Hoag's Object than anything else here except the Eye. The galaxy's number is WISEA J231505.17-711619.9, its light traveled about 400 million years.
+
+![Light: DESI Legacy Surveys (DECam). Colors: this project.](../img/ghost_ring.jpg)
+
+*Light: DESI Legacy Surveys (DECam). Colors: this project.*
+
+## The golden egg
+
+WISEA J221133.94-683301.9. Its distance is measured the same way as the Eye's, with SPHEREx: about 1.1 billion light-years, good to about one part in seven.
+
+![Light: DESI Legacy Surveys (DECam). Colors: this project.](../img/egg_ring.jpg)
 
 *Light: DESI Legacy Surveys (DECam). Colors: this project.*
 
