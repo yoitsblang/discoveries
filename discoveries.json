@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 18:49",
+ "updated": "2026-12-27 19:09",
  "finds": [
   {
    "id": "three-stars",
@@ -13,7 +13,7 @@
   {
    "id": "blue-bubble",
    "t": "A blue bubble around a faint star",
-   "l": "A small round bubble of glowing gas in the constellation Canis Major. It looks like the last breath of a dying star, and I found it on no list.",
+   "l": "A small round blue glow with a star in the middle, in the constellation Canis Major. It looks like the last breath of a dying star, and I found it on no list.",
    "s": 1,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/blue-bubble.md",
@@ -607,9 +607,14 @@
  ],
  "news": [
   {
+   "d": "2026-12-27 19:09",
+   "id": "blue-bubble",
+   "t": "The blue bubble got a harder test: is it a galaxy? An ordinary one does not fit, glowing gas does. A very blue one is not fully ruled out."
+  },
+  {
    "d": "2026-12-27 18:49",
    "id": "blue-bubble",
-   "t": "New: a small blue bubble of glowing gas around a faint star. It looks like the last breath of a dying star. On no list I found, one big list still to check."
+   "t": "New: a small blue bubble with a faint star in the middle. It looks like the last breath of a dying star. On no list I found, one big list still to check."
   },
   {
    "d": "2026-12-27 17:08",
@@ -660,11 +665,6 @@
    "d": "2026-12-27 10:38",
    "id": "eclipse-dates",
    "t": "Corrected: 11 of the stars were already in a computer list of 900,000 unchecked stars. The dates stay."
-  },
-  {
-   "d": "2026-12-27 08:36",
-   "id": "three-stars",
-   "t": "New: a faint star that is really three, all covering each other. The next deep dips are on 25 and 26 July 2027."
   }
  ]
 }

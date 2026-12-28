@@ -1,6 +1,6 @@
 # A blue bubble around a faint star
 
-**A small round bubble of glowing gas in the constellation Canis Major. It looks like the last breath of a dying star, and I found it on no list.**
+**A small round blue glow with a star in the middle, in the constellation Canis Major. It looks like the last breath of a dying star, and I found it on no list.**
 
 *Space. Still testing: the checks are still running.*
 
@@ -12,7 +12,7 @@ I let a program look for them in pictures from a big telescope in Chile, in a st
 
 In the first 20 of 4,362 pieces it found this one: a round blue-green disc with a brighter ring inside and a faint star right in the middle.
 
-It glows in green and red light and nearly nothing in the near infrared. Stars and galaxies do not do that, glowing gas does. Three other telescopes show a weak spot at the same place, so it is not a reflection in the camera.
+It shines in green and red, and I could measure nearly nothing in the near infrared. That fits glowing gas. A normal blue galaxy would show there, and two others that I caught the same evening did. Three other telescopes show a weak spot at the same place, so it is not a reflection in the camera.
 
 ## Why it matters
 
@@ -22,6 +22,7 @@ It glows in green and red light and nearly nothing in the near infrared. Stars a
 ## What is not proven
 
 - It is a candidate. The proof is a spectrum, which splits the light into its colors, or a picture through an oxygen filter.
+- It could still be an extremely blue little galaxy far behind our stars. The measurement fits that badly, but does not fully rule it out.
 - The biggest list of such nebulae (HASH, in Hong Kong) only opens with an account. It could already be in there.
 - SIMBAD, another big database, did not answer that day.
 - The star in the middle is not as blue as expected. It could be hidden behind dust, or just stand in front.
@@ -40,6 +41,7 @@ It glows in green and red light and nearly nothing in the near infrared. Stars a
 | Size on the sky | about 13 arcseconds, 140 times smaller than the full Moon |
 | Star in the middle | magnitude 20.6, visible only in big telescopes |
 | Strength in green light | 12 times the noise |
+| Gas or galaxy? | gas fits, an ordinary blue galaxy does not |
 
 ## The bubble
 
