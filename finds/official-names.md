@@ -32,7 +32,7 @@ The name starts with AT. That means: something new was seen here. Nobody has pro
 |---|---|
 | Names so far | 224 (28 December 2026) |
 | The brightest | AT 2015la, magnitude 16.2 |
-| The oldest | AT 2014jl and others from 2014 |
+| The oldest | AT 2014jp, 19 August 2014 |
 | Wrong or refused | none |
 
 ## Twelve of them
