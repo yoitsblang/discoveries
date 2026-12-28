@@ -9,6 +9,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [A lonely, round ball of dust](finds/dust-ball.md) | A faint disc, almost perfectly round, floats alone in the southern sky. It is on no list I could read, and it is not a galaxy. It is dust. | Strong |
 | [A dead star that may be speeding up](finds/speeding-star.md) | A white dwarf gets brighter and fainter every 35.85 minutes. The beat seems to get a little faster. Tonight it goes through a hard test. | Still testing |
 | [A star in eclipse, photographed in 1944](finds/old-glass.md) | 63 slow star pairs were caught covering each other a second time. Five of them could be checked on glass photos up to 110 years old. All five were dark at the hours I had worked out. | Solid |
+| [The shell of a dying star, with the hot star still inside](finds/hot-shell.md) | A nearly perfect round shell of glowing gas in the constellation Carina, with a very hot blue star right in its middle. This is what the end of a star like our Sun looks like. I found it on no list I could read. | Strong |
 | [A blue bubble around a faint star](finds/blue-bubble.md) | A small round blue glow with a star in the middle, in the constellation Canis Major. Now it is settled that it is glowing gas in our own galaxy. It looks like the last breath of a dying star, and I found it on no list. | Strong |
 | [The door back](finds/door-back.md) | If you never want to lose an innocent person for good, you have already promised a way back to everyone who truly changes. | Solid |
 | [A galaxy that looks like an eye](finds/eye-galaxy.md) | A golden ball of old stars, then almost nothing, then a thin blue ring of young stars. The galaxy was in automatic lists, but I found its ring on none. | Strong |
@@ -80,6 +81,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **28 December 2026:** New: the shell of a dying star, with the very hot star still inside. Round, glowing in hydrogen, and on no list I could read
 - **28 December 2026:** The blue bubble is settled: it is glowing gas in our own galaxy, 16 times brighter in hydrogen light than starlight would be
 - **28 December 2026:** Two more ring galaxies: a golden egg, and a ghost whose blue ring only shows when the faint light is brought out
 - **28 December 2026:** 224 new lights in the sky now carry an official name reported by Brandon Lang. All of them are checked in the public register

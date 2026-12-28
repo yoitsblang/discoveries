@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 08:06",
+ "updated": "2026-12-28 08:45",
  "finds": [
   {
    "id": "hidden-star",
@@ -45,6 +45,15 @@
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/old-glass.md",
    "d": "2026-12-27"
+  },
+  {
+   "id": "hot-shell",
+   "t": "The shell of a dying star, with the hot star still inside",
+   "l": "A nearly perfect round shell of glowing gas in the constellation Carina, with a very hot blue star right in its middle. This is what the end of a star like our Sun looks like. I found it on no list I could read.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hot-shell.md",
+   "d": "2026-12-28"
   },
   {
    "id": "blue-bubble",
@@ -652,6 +661,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-28 08:45",
+   "id": "hot-shell",
+   "t": "New: the shell of a dying star, with the very hot star still inside. Round, glowing in hydrogen, and on no list I could read"
+  },
+  {
    "d": "2026-12-28 08:06",
    "id": "blue-bubble",
    "t": "The blue bubble is settled: it is glowing gas in our own galaxy, 16 times brighter in hydrogen light than starlight would be"
@@ -705,11 +719,6 @@
    "d": "2026-12-27 17:08",
    "id": "door-back",
    "t": "New: The door back. If you never want to lose an innocent person for good, you have already promised a way back to everyone who truly changes. With a book of 62 pages."
-  },
-  {
-   "d": "2026-12-27 16:56",
-   "id": "rubin-lights",
-   "t": "New: 37 probable star explosions from the alerts of the new Rubin telescope, reported by Brandon Lang. 36 got their official name that way."
   }
  ]
 }
