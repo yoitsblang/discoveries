@@ -1,8 +1,8 @@
 # A blue bubble around a faint star
 
-**A small round blue glow with a star in the middle, in the constellation Canis Major. It looks like the last breath of a dying star, and I found it on no list.**
+**A small round blue glow with a star in the middle, in the constellation Canis Major. Now it is settled that it is glowing gas in our own galaxy. It looks like the last breath of a dying star, and I found it on no list.**
 
-*Space. Still testing: the checks are still running.*
+*Space. Strong: one proof is still missing.*
 
 ## In plain words
 
@@ -12,7 +12,9 @@ I let a program look for them in pictures from a big telescope in Chile, in a st
 
 In the first 20 of 4,362 pieces it found this one: a round blue-green disc with a brighter ring inside and a faint star right in the middle.
 
-It shines in green and red, and I could measure nearly nothing in the near infrared. That fits glowing gas. A normal blue galaxy would show there, and two others that I caught the same evening did. Three other telescopes show a weak spot at the same place, so it is not a reflection in the camera.
+It could still have been a strange blue galaxy far away. On 28 December I settled that. Glowing hydrogen shines in one exact shade of red. Around the year 2000 a telescope in Australia photographed the Milky Way through a filter that lets only this shade through. There the bubble is plain to see. In an ordinary red picture it is almost gone.
+
+I measured 14 galaxies and 20 known nebulae the same way. Galaxies come out about as bright as plain starlight. Known nebulae are 5 to 80 times brighter, and the bubble is 16 times brighter. So it is gas.
 
 ## Why it matters
 
@@ -21,10 +23,9 @@ It shines in green and red, and I could measure nearly nothing in the near infra
 
 ## What is not proven
 
-- It is a candidate. The proof is a spectrum, which splits the light into its colors, or a picture through an oxygen filter.
+- It is gas, but what kind of gas cloud it is only a spectrum can prove. A dying star's bubble fits best: it is round, has a ring and a star in the middle.
 - It is not a passing comet: older photos show it in the same place.
-- It could still be an extremely blue little galaxy far behind our stars. The measurement fits that badly, but does not fully rule it out.
-- The biggest list of such nebulae (HASH, in Hong Kong) only opens with an account. It could already be in there.
+- The biggest list of such nebulae (HASH, in Hong Kong) only opens with an account. Its makers searched the same Australian films by eye, so it could already be in there.
 - SIMBAD, another big database, did not answer that day.
 - The star in the middle is not as blue as expected. It could be hidden behind dust, or just stand in front.
 
@@ -42,7 +43,8 @@ It shines in green and red, and I could measure nearly nothing in the near infra
 | Size on the sky | about 13 arcseconds, 140 times smaller than the full Moon |
 | Star in the middle | magnitude 20.6, visible only in big telescopes |
 | Strength in green light | 12 times the noise |
-| Gas or galaxy? | gas fits, an ordinary blue galaxy does not |
+| Gas or galaxy? | gas, settled on 28 December 2026 |
+| Hydrogen glow | 16 times what starlight would give |
 
 ## The bubble
 
@@ -51,6 +53,14 @@ Green, red and near-infrared light, made into one color picture.
 ![Light: DECaPS2 (Dark Energy Camera, Chile). Picture: this project.](../img/blue_bubble.png)
 
 *Light: DECaPS2 (Dark Energy Camera, Chile). Picture: this project.*
+
+## It is gas
+
+The same spot in three kinds of light. Below: how strongly each object glows in hydrogen light, compared with ordinary red light. I wrote the rule down before I measured.
+
+![Photos: Dark Energy Camera, SuperCOSMOS H-alpha Survey and Digitized Sky Survey (UK Schmidt Telescope). Chart: this project.](../img/bubble_gas.jpg)
+
+*Photos: Dark Energy Camera, SuperCOSMOS H-alpha Survey and Digitized Sky Survey (UK Schmidt Telescope). Chart: this project.*
 
 ## What was checked
 

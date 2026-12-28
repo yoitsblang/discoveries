@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 07:48",
+ "updated": "2026-12-28 08:06",
  "finds": [
   {
    "id": "hidden-star",
@@ -49,11 +49,11 @@
   {
    "id": "blue-bubble",
    "t": "A blue bubble around a faint star",
-   "l": "A small round blue glow with a star in the middle, in the constellation Canis Major. It looks like the last breath of a dying star, and I found it on no list.",
-   "s": 1,
+   "l": "A small round blue glow with a star in the middle, in the constellation Canis Major. Now it is settled that it is glowing gas in our own galaxy. It looks like the last breath of a dying star, and I found it on no list.",
+   "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/blue-bubble.md",
-   "d": "2026-12-27"
+   "d": "2026-12-28"
   },
   {
    "id": "door-back",
@@ -652,6 +652,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-28 08:06",
+   "id": "blue-bubble",
+   "t": "The blue bubble is settled: it is glowing gas in our own galaxy, 16 times brighter in hydrogen light than starlight would be"
+  },
+  {
    "d": "2026-12-28 07:48",
    "id": "eye-galaxy",
    "t": "Two more ring galaxies: a golden egg, and a ghost whose blue ring only shows when the faint light is brought out"
@@ -705,11 +710,6 @@
    "d": "2026-12-27 16:56",
    "id": "rubin-lights",
    "t": "New: 37 probable star explosions from the alerts of the new Rubin telescope, reported by Brandon Lang. 36 got their official name that way."
-  },
-  {
-   "d": "2026-12-27 16:56",
-   "id": "eye-galaxy",
-   "t": "New: a galaxy that looks like an eye, a golden ball of old stars inside a thin blue ring. The ring is on no list I found."
   }
  ]
 }
