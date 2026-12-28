@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-27 22:17",
+ "updated": "2026-12-28 00:49",
  "finds": [
+  {
+   "id": "hidden-star",
+   "t": "A hidden third star",
+   "l": "Two stars cover each other every 11 days, but in 1903 they did it eight hours too early. A third star that nobody has seen explains it.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hidden-star.md",
+   "d": "2026-12-28"
+  },
   {
    "id": "old-glass",
    "t": "A star in eclipse, photographed in 1944",
@@ -251,7 +260,7 @@
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/missed-nova.md",
-   "d": "2026-12-27"
+   "d": "2026-12-28"
   },
   {
    "id": "hidden-partners",
@@ -260,7 +269,7 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hidden-partners.md",
-   "d": "2026-12-27"
+   "d": "2026-12-28"
   },
   {
    "id": "white-dwarfs",
@@ -296,7 +305,7 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/not-planets.md",
-   "d": "2026-12-27"
+   "d": "2026-12-28"
   },
   {
    "id": "planet-clocks",
@@ -305,7 +314,7 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/planet-clocks.md",
-   "d": "2026-12-27"
+   "d": "2026-12-28"
   },
   {
    "id": "locked-doubles",
@@ -616,6 +625,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-28 00:49",
+   "id": "hidden-star",
+   "t": "New: a hidden third star. A pair of stars was eight hours early on glass plates of 1903, and satellites agree that something pulls at it. By 2028 anybody can check."
+  },
+  {
    "d": "2026-12-27 22:17",
    "id": "old-glass",
    "t": "New: a star in eclipse, photographed in 1944. 63 slow star pairs were caught a second time, and five of them were dark on Harvard glass plates at the hours I had worked out."
@@ -669,11 +683,6 @@
    "d": "2026-12-27 12:07",
    "id": "never-registered",
    "t": "29 of the missing supernova candidates are now in the official register, reported by Brandon Lang. The first is AT 2026ardw."
-  },
-  {
-   "d": "2026-12-27 10:38",
-   "id": "three-stars",
-   "t": "The fair repeat of the test is done and holds: old data alone gives the later dips within 25 minutes."
   }
  ]
 }

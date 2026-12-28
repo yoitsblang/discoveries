@@ -4,6 +4,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
+| [A hidden third star](finds/hidden-star.md) | Two stars cover each other every 11 days, but in 1903 they did it eight hours too early. A third star that nobody has seen explains it. | Strong |
 | [A star in eclipse, photographed in 1944](finds/old-glass.md) | 63 slow star pairs were caught covering each other a second time. Five of them could be checked on glass photos up to 110 years old. All five were dark at the hours I had worked out. | Solid |
 | [A blue bubble around a faint star](finds/blue-bubble.md) | A small round blue glow with a star in the middle, in the constellation Canis Major. It looks like the last breath of a dying star, and I found it on no list. | Still testing |
 | [The door back](finds/door-back.md) | If you never want to lose an innocent person for good, you have already promised a way back to everyone who truly changes. | Solid |
@@ -76,6 +77,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **28 December 2026:** New: a hidden third star. A pair of stars was eight hours early on glass plates of 1903, and satellites agree that something pulls at it. By 2028 anybody can check.
 - **27 December 2026:** New: a star in eclipse, photographed in 1944. 63 slow star pairs were caught a second time, and five of them were dark on Harvard glass plates at the hours I had worked out.
 - **27 December 2026:** The blue bubble got a harder test: is it a galaxy? An ordinary one does not fit, glowing gas does. A very blue one is not fully ruled out.
 - **27 December 2026:** New: a small blue bubble with a faint star in the middle. It looks like the last breath of a dying star. On no list I found, one big list still to check.
