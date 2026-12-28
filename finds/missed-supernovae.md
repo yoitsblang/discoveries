@@ -1,6 +1,6 @@
 # 211 exploding stars nobody announced
 
-**A satellite saw 211 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them, and a telescope in Chile caught 56 of them by chance. 142 of them have an official name now, reported by Brandon Lang.**
+**A satellite saw 211 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them, and a telescope in Chile caught 56 of them by chance. 170 of them have an official name now, reported by Brandon Lang.**
 
 *Space. Strong: one proof is still missing.*
 

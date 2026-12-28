@@ -5,7 +5,8 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | Find | In one line | How sure |
 |---|---|---|
 | [A hidden third star](finds/hidden-star.md) | Two stars cover each other every 11 days, but in 1903 they did it eight hours too early. A third star that nobody has seen explains it. | Strong |
-| [470 names in the official register, 23 of them supernovae](finds/official-names.md) | The world's astronomers keep one list of new lights in the sky. 470 entries in it carry Brandon Lang's name as the reporter. 23 of them are official supernovae now. | Solid |
+| [858 names in the official register, 23 of them supernovae](finds/official-names.md) | The world's astronomers keep one list of new lights in the sky. 858 entries in it carry Brandon Lang's name as the reporter. 23 of them are official supernovae now. | Solid |
+| [Does the universe prefer left or right? No](finds/left-or-right.md) | Somebody counted that more galaxies turn clockwise than the other way. We counted 56,198 spirals in the first pictures of the Euclid telescope: 28,128 one way, 28,070 the other. | Solid |
 | [A lonely, round ball of dust](finds/dust-ball.md) | A faint disc, almost perfectly round, floats alone in the southern sky. It is on no list I could read, and it is not a galaxy. It is dust. | Strong |
 | [A dead star that may be speeding up](finds/speeding-star.md) | A white dwarf gets brighter and fainter every 35.85 minutes. The beat seems to get a little faster. Tonight it goes through a hard test. | Still testing |
 | [A star in eclipse, photographed in 1944](finds/old-glass.md) | 63 slow star pairs were caught covering each other a second time. Five of them could be checked on glass photos up to 110 years old. All five were dark at the hours I had worked out. | Solid |
@@ -38,7 +39,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [Three lights that stayed on for most of a year](finds/slow-lights.md) | A normal exploding star has mostly faded after three months. One of these stayed bright for at least nine months, one for at least seven, and one glowed on faintly for more than a year. | Strong |
 | [231 exploding stars hidden as holes](finds/hidden-2018.md) | A sky survey made its master pictures in 2018, while these stars were probably blowing up. Ever since, it sees a hole at each spot. I found 231 that are in none of the lists I checked. | Strong |
 | [An exploding star caught while it was still getting brighter](finds/rising-star.md) | A telescope in Chile photographed a small galaxy six days apart, just as a star in it was blowing up. On the second photo it is about twice as bright. Then it shone for a year. I found no report of it anywhere. | Strong |
-| [211 exploding stars nobody announced](finds/missed-supernovae.md) | A satellite saw 211 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them, and a telescope in Chile caught 56 of them by chance. 142 of them have an official name now, reported by Brandon Lang. | Strong |
+| [211 exploding stars nobody announced](finds/missed-supernovae.md) | A satellite saw 211 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them, and a telescope in Chile caught 56 of them by chance. 170 of them have an official name now, reported by Brandon Lang. | Strong |
 | [A star flare-up in our own galaxy, missed in 2013](finds/missed-nova.md) | Between September 2013 and April 2014 a dead star in our galaxy probably blew off its skin. I found no report of it. | Strong |
 | [94 planet sizes that cannot be trusted](finds/hidden-partners.md) | 94 stars with a possible planet have a second star right beside them that the usual lists do not mention. That makes the planet size wrong. | Solid |
 | [Two dead stars hiding behind red ones](finds/white-dwarfs.md) | A white dwarf is the burnt-out core of a star like the Sun. These two are so faint that you only notice them when they go behind their neighbor. | Strong |
@@ -84,6 +85,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **28 December 2026:** We counted 56,198 spiral galaxies blind: 28,128 turn one way, 28,070 the other. The universe has no favorite direction there. And 858 of our finds have an official name.
 - **28 December 2026:** 278 explosions that others had found now have a type and a distance. 119 of 121 measured galaxies agree. And 470 of our finds have an official name.
 - **28 December 2026:** 258 of our finds have an official name now. 23 of them are official supernovae, and two faint nebulae are on no list, also not in the main one.
 - **28 December 2026:** For 42 of our 211 exploding stars I now know what kind of star blew up and how far away it was. The method passed a strict test first.

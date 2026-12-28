@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 12:06",
+ "updated": "2026-12-28 14:09",
  "finds": [
   {
    "id": "hidden-star",
@@ -12,11 +12,20 @@
   },
   {
    "id": "official-names",
-   "t": "470 names in the official register, 23 of them supernovae",
-   "l": "The world's astronomers keep one list of new lights in the sky. 470 entries in it carry Brandon Lang's name as the reporter. 23 of them are official supernovae now.",
+   "t": "858 names in the official register, 23 of them supernovae",
+   "l": "The world's astronomers keep one list of new lights in the sky. 858 entries in it carry Brandon Lang's name as the reporter. 23 of them are official supernovae now.",
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/official-names.md",
+   "d": "2026-12-28"
+  },
+  {
+   "id": "left-or-right",
+   "t": "Does the universe prefer left or right? No",
+   "l": "Somebody counted that more galaxies turn clockwise than the other way. We counted 56,198 spirals in the first pictures of the Euclid telescope: 28,128 one way, 28,070 the other.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/left-or-right.md",
    "d": "2026-12-28"
   },
   {
@@ -310,7 +319,7 @@
   {
    "id": "missed-supernovae",
    "t": "211 exploding stars nobody announced",
-   "l": "A satellite saw 211 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them, and a telescope in Chile caught 56 of them by chance. 142 of them have an official name now, reported by Brandon Lang.",
+   "l": "A satellite saw 211 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them, and a telescope in Chile caught 56 of them by chance. 170 of them have an official name now, reported by Brandon Lang.",
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/missed-supernovae.md",
@@ -688,6 +697,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-28 14:09",
+   "id": "left-or-right",
+   "t": "We counted 56,198 spiral galaxies blind: 28,128 turn one way, 28,070 the other. The universe has no favorite direction there. And 858 of our finds have an official name."
+  },
+  {
    "d": "2026-12-28 12:06",
    "id": "sorted-others",
    "t": "278 explosions that others had found now have a type and a distance. 119 of 121 measured galaxies agree. And 470 of our finds have an official name."
@@ -741,11 +755,6 @@
    "d": "2026-12-28 06:31",
    "id": "dust-ball",
    "t": "New: a lonely, round ball of dust in the Milky Way that is on no list I could read. It even seems to glow in the color of soot."
-  },
-  {
-   "d": "2026-12-28 06:31",
-   "id": "speeding-star",
-   "t": "New: a dead star that may be speeding up. Its light beats every 35.85 minutes, and the beat seems to get faster. The hard test comes tonight."
   }
  ]
 }
