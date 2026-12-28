@@ -1,6 +1,6 @@
 # 1,480 flares that were missing from the register
 
-**A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none was in the official register on 26 December 2026. Now 29 of them are in it with Brandon's name as the reporter.**
+**A sky survey sent out public alerts about these lights while they were shining. They look like exploding stars, and none was in the official register on 26 December 2026. Now 36 of them are in it with Brandon's name as the reporter.**
 
 *Space. Strong: one proof is still missing.*
 
@@ -14,9 +14,9 @@ I went through the alerts of 2018 to 2026 and kept every light that flared up on
 
 641 of the 1,480 are not my find as candidates. They are in public tables of 2021 to 2026, made by Garretson, van Velzen, de Soto and Anilkumar, each with others, or in ZTF's own list of bright flares. What is new for those are the checks and pictures, and the fact that nobody registered them. The other 839 I could find reported nowhere.
 
-On 27 December 2026 Brandon Lang reported 29 of the clearest ones. The register accepted all 29 and gave each a name. The first is AT 2026ardw in the constellation Auriga, about 1.1 billion light-years away, which lit up at the end of November 2026. The oldest is AT 2018mzj from July 2018, the brightest of them all.
+By 28 December 2026 Brandon Lang had reported 36 of the clearest ones. The register accepted all of them and gave each a name. The first is AT 2026ardw in the constellation Auriga, about 1.1 billion light-years away, which lit up at the end of November 2026. The oldest is AT 2018mzj from July 2018, the brightest of them all.
 
-On the same day, a few hours earlier, two others registered 168 more of the 1,480: Yi Yu 160 and Erwan Tous 8. Those names are theirs. 1,283 are still open.
+On the same day, a few hours earlier, two others registered 168 more of the 1,480: Yi Yu 160 and Erwan Tous 8. Those names are theirs. 1,275 were still open on 28 December.
 
 ## Why it matters
 
@@ -35,7 +35,6 @@ On the same day, a few hours earlier, two others registered 168 more of the 1,48
 
 ## What comes next
 
-- The rest needs a small program that sends many at once. The register wants it tested on its practice site first. That is possible from 3 January 2027.
 - The next rounds go through older alerts from a second computer list.
 
 ## The numbers
@@ -43,8 +42,8 @@ On the same day, a few hours earlier, two others registered 168 more of the 1,48
 | | |
 |---|---|
 | Missing on 26 December 2026 | 1,480 |
-| In the register, reported by Brandon Lang | 29 |
-| Registered by others on 27 December | 168 |
+| In the register, reported by Brandon Lang | 36 |
+| Registered by others | 169 |
 | Probable | 485 |
 | Possible | 995 |
 | Reported nowhere that I could find | 839 |

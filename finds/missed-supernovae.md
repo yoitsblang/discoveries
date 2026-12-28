@@ -1,6 +1,6 @@
 # 211 exploding stars nobody announced
 
-**A satellite saw 211 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them, and a telescope in Chile caught 46 of them by chance.**
+**A satellite saw 211 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them, and a telescope in Chile caught 46 of them by chance. 142 of them have an official name now, reported by Brandon Lang.**
 
 *Space. Strong: one proof is still missing.*
 
@@ -37,7 +37,7 @@ A few other people are doing the same right now. What they already registered is
 
 ## What comes next
 
-- Official credit needs an account at that register, made by Brandon. Others are registering theirs every day.
+- The rest follows, as far as the evidence is clean enough.
 
 ## The numbers
 
@@ -51,6 +51,7 @@ A few other people are doing the same right now. What they already registered is
 | Missed near a galaxy's middle, brighter ones | 12 of 32 |
 | Missed farther out, same brightness | 10 of 224 |
 | Compared with the official register | all 217,852 entries, 25 December 2026 |
+| In the register now | 154, of these 142 reported by Brandon Lang |
 
 ## Caught by a second telescope
 

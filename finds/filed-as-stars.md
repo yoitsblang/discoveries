@@ -1,6 +1,6 @@
 # 82 exploding stars filed as ordinary ones
 
-**A computer sorted 780,000 flickering stars. Some of them were not flickering. They blew up once, in other galaxies. I found 82 that nobody seems to have reported to the official register.**
+**A computer sorted 780,000 flickering stars. Some of them were not flickering. They blew up once, in other galaxies. I found 82 that nobody seemed to have reported. 11 of them have an official name now.**
 
 *Space. Strong: one proof is still missing.*
 
