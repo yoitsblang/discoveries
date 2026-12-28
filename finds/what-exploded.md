@@ -33,7 +33,7 @@ The best part: for 19 of them other astronomers had already measured how far awa
 
 ## What comes next
 
-- The same method now looks at 1,061 explosions that are in the official register, but were never sorted.
+- Done: the same method then sorted 278 explosions that other people had found. See "278 explosions sorted".
 
 ## The numbers
 

@@ -5,11 +5,12 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | Find | In one line | How sure |
 |---|---|---|
 | [A hidden third star](finds/hidden-star.md) | Two stars cover each other every 11 days, but in 1903 they did it eight hours too early. A third star that nobody has seen explains it. | Strong |
-| [258 names in the official register, 23 of them supernovae](finds/official-names.md) | The world's astronomers keep one list of new lights in the sky. 258 entries in it carry Brandon Lang's name as the reporter. 23 of them are official supernovae now. | Solid |
+| [470 names in the official register, 23 of them supernovae](finds/official-names.md) | The world's astronomers keep one list of new lights in the sky. 470 entries in it carry Brandon Lang's name as the reporter. 23 of them are official supernovae now. | Solid |
 | [A lonely, round ball of dust](finds/dust-ball.md) | A faint disc, almost perfectly round, floats alone in the southern sky. It is on no list I could read, and it is not a galaxy. It is dust. | Strong |
 | [A dead star that may be speeding up](finds/speeding-star.md) | A white dwarf gets brighter and fainter every 35.85 minutes. The beat seems to get a little faster. Tonight it goes through a hard test. | Still testing |
 | [A star in eclipse, photographed in 1944](finds/old-glass.md) | 63 slow star pairs were caught covering each other a second time. Five of them could be checked on glass photos up to 110 years old. All five were dark at the hours I had worked out. | Solid |
 | [What kind of stars blew up, and how far away](finds/what-exploded.md) | For 42 of our 211 exploding stars I now know what kind of star blew up and how far away it was. The method passed a strict test: 149 of 153 types right, and all 153 distances. | Solid |
+| [278 explosions sorted that had no official type](finds/sorted-others.md) | Other people found these exploding stars between 2014 and 2019, but there was never time to find out what kind they were. Now 278 of them have a kind and a distance. 119 of 121 measured galaxies agree. | Solid |
 | [The shell of a dying star, with the hot star still inside](finds/hot-shell.md) | A nearly perfect round shell of glowing gas in the constellation Carina, with a very hot blue star right in its middle. This is what the end of a star like our Sun looks like. I found it on no list, also not in the main one. | Strong |
 | [A blue bubble around a faint star](finds/blue-bubble.md) | A small round blue glow with a star in the middle, in the constellation Canis Major. Now it is settled that it is glowing gas in our own galaxy. It looks like the last breath of a dying star, and I found it on no list. | Strong |
 | [The door back](finds/door-back.md) | If you never want to lose an innocent person for good, you have already promised a way back to everyone who truly changes. | Solid |
@@ -83,6 +84,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **28 December 2026:** 278 explosions that others had found now have a type and a distance. 119 of 121 measured galaxies agree. And 470 of our finds have an official name.
 - **28 December 2026:** 258 of our finds have an official name now. 23 of them are official supernovae, and two faint nebulae are on no list, also not in the main one.
 - **28 December 2026:** For 42 of our 211 exploding stars I now know what kind of star blew up and how far away it was. The method passed a strict test first.
 - **28 December 2026:** The hot star in the middle has been measured: at least 20,000 degrees, probably 50,000 or more. The search of all 3,633 spots is finished.

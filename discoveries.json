@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 11:19",
+ "updated": "2026-12-28 12:06",
  "finds": [
   {
    "id": "hidden-star",
@@ -12,8 +12,8 @@
   },
   {
    "id": "official-names",
-   "t": "258 names in the official register, 23 of them supernovae",
-   "l": "The world's astronomers keep one list of new lights in the sky. 258 entries in it carry Brandon Lang's name as the reporter. 23 of them are official supernovae now.",
+   "t": "470 names in the official register, 23 of them supernovae",
+   "l": "The world's astronomers keep one list of new lights in the sky. 470 entries in it carry Brandon Lang's name as the reporter. 23 of them are official supernovae now.",
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/official-names.md",
@@ -53,6 +53,15 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/what-exploded.md",
+   "d": "2026-12-28"
+  },
+  {
+   "id": "sorted-others",
+   "t": "278 explosions sorted that had no official type",
+   "l": "Other people found these exploding stars between 2014 and 2019, but there was never time to find out what kind they were. Now 278 of them have a kind and a distance. 119 of 121 measured galaxies agree.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/sorted-others.md",
    "d": "2026-12-28"
   },
   {
@@ -679,6 +688,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-28 12:06",
+   "id": "sorted-others",
+   "t": "278 explosions that others had found now have a type and a distance. 119 of 121 measured galaxies agree. And 470 of our finds have an official name."
+  },
+  {
    "d": "2026-12-28 11:19",
    "id": "official-names",
    "t": "258 of our finds have an official name now. 23 of them are official supernovae, and two faint nebulae are on no list, also not in the main one."
@@ -732,11 +746,6 @@
    "d": "2026-12-28 06:31",
    "id": "speeding-star",
    "t": "New: a dead star that may be speeding up. Its light beats every 35.85 minutes, and the beat seems to get faster. The hard test comes tonight."
-  },
-  {
-   "d": "2026-12-28 00:49",
-   "id": "hidden-star",
-   "t": "New: a hidden third star. A pair of stars was eight hours early on glass plates of 1903, and satellites agree that something pulls at it. By 2028 anybody can check."
   }
  ]
 }
