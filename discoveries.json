@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-27 19:09",
+ "updated": "2026-12-27 22:17",
  "finds": [
   {
-   "id": "three-stars",
-   "t": "Three stars that cover each other",
-   "l": "A faint star in Cepheus is really three. All three pass in front of each other as seen from here. The next deep dips: 25 and 26 July 2027.",
-   "s": 2,
+   "id": "old-glass",
+   "t": "A star in eclipse, photographed in 1944",
+   "l": "63 slow star pairs were caught covering each other a second time. Five of them could be checked on glass photos up to 110 years old. All five were dark at the hours I had worked out.",
+   "s": 3,
    "a": "Space",
-   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/three-stars.md",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/old-glass.md",
    "d": "2026-12-27"
   },
   {
@@ -44,6 +44,15 @@
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/rubin-lights.md",
+   "d": "2026-12-27"
+  },
+  {
+   "id": "three-stars",
+   "t": "Three stars that cover each other",
+   "l": "A faint star in Cepheus is really three. All three pass in front of each other as seen from here. The next deep dips: 25 and 26 July 2027.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/three-stars.md",
    "d": "2026-12-27"
   },
   {
@@ -607,6 +616,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-27 22:17",
+   "id": "old-glass",
+   "t": "New: a star in eclipse, photographed in 1944. 63 slow star pairs were caught a second time, and five of them were dark on Harvard glass plates at the hours I had worked out."
+  },
+  {
    "d": "2026-12-27 19:09",
    "id": "blue-bubble",
    "t": "The blue bubble got a harder test: is it a galaxy? An ordinary one does not fit, glowing gas does. A very blue one is not fully ruled out."
@@ -660,11 +674,6 @@
    "d": "2026-12-27 10:38",
    "id": "three-stars",
    "t": "The fair repeat of the test is done and holds: old data alone gives the later dips within 25 minutes."
-  },
-  {
-   "d": "2026-12-27 10:38",
-   "id": "eclipse-dates",
-   "t": "Corrected: 11 of the stars were already in a computer list of 900,000 unchecked stars. The dates stay."
   }
  ]
 }

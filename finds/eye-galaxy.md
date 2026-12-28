@@ -23,7 +23,7 @@ There is a second one: a golden bar inside a blue ring about 250,000 light-years
 - The galaxy itself was known to automatic surveys. Only the ring seems to be unrecorded.
 - One big database did not answer that day and the table of one new catalogue could not be found, so somebody may have noticed the ring before.
 - The distance is an estimate from colors. The ring could be 100,000 to 250,000 light-years across.
-- Galaxies do not officially get people's names. A nickname sticks only if others use it.
+- Galaxies do not officially get people's names. I gave it the nickname Lang's Eye on the public page. It sticks only if others use it.
 
 ## What comes next
 
@@ -34,6 +34,7 @@ There is a second one: a golden bar inside a blue ring about 250,000 light-years
 
 | | |
 |---|---|
+| Nickname | Lang's Eye (since 27 December 2026, not official) |
 | Name in the catalogues | WISEA J134113.68-341841.4 |
 | Where | constellation Centaurus |
 | Distance | about 600 million light-years (estimate) |

@@ -4,11 +4,12 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
-| [Three stars that cover each other](finds/three-stars.md) | A faint star in Cepheus is really three. All three pass in front of each other as seen from here. The next deep dips: 25 and 26 July 2027. | Strong |
+| [A star in eclipse, photographed in 1944](finds/old-glass.md) | 63 slow star pairs were caught covering each other a second time. Five of them could be checked on glass photos up to 110 years old. All five were dark at the hours I had worked out. | Solid |
 | [A blue bubble around a faint star](finds/blue-bubble.md) | A small round blue glow with a star in the middle, in the constellation Canis Major. It looks like the last breath of a dying star, and I found it on no list. | Still testing |
 | [The door back](finds/door-back.md) | If you never want to lose an innocent person for good, you have already promised a way back to everyone who truly changes. | Solid |
 | [A galaxy that looks like an eye](finds/eye-galaxy.md) | A golden ball of old stars, then almost nothing, then a thin blue ring of young stars. The galaxy was in automatic lists, but I found its ring on none. | Strong |
 | [37 fresh explosions from the new giant telescope](finds/rubin-lights.md) | The new Rubin telescope in Chile reports everything that changes in the sky. 37 lights in its alerts that look like exploding stars were in no register. Brandon Lang reported them, and 36 got their name that way. | Strong |
+| [Three stars that cover each other](finds/three-stars.md) | A faint star in Cepheus is really three. All three pass in front of each other as seen from here. The next deep dips: 25 and 26 July 2027. | Strong |
 | [Eclipses worked out from a wobble](finds/eclipse-dates.md) | I calculated from the wobble of stars when one should cover the other. 78 stars really got darker on schedule. A blind test with a year of new data agrees. | Solid |
 | [53 stars that keep erupting](finds/dwarf-novae.md) | 45 of them were on no list I found. One had been lost since 1968. | Strong |
 | [A weather forecast for stars](finds/star-forecast.md) | Which white dwarfs will flare up in the next 30 days? 1,112 stars, each with a chance, written down before it happens. | Strong |
@@ -75,6 +76,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **27 December 2026:** New: a star in eclipse, photographed in 1944. 63 slow star pairs were caught a second time, and five of them were dark on Harvard glass plates at the hours I had worked out.
 - **27 December 2026:** The blue bubble got a harder test: is it a galaxy? An ordinary one does not fit, glowing gas does. A very blue one is not fully ruled out.
 - **27 December 2026:** New: a small blue bubble with a faint star in the middle. It looks like the last breath of a dying star. On no list I found, one big list still to check.
 - **27 December 2026:** New: The door back. If you never want to lose an innocent person for good, you have already promised a way back to everyone who truly changes. With a book of 62 pages.

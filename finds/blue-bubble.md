@@ -22,6 +22,7 @@ It shines in green and red, and I could measure nearly nothing in the near infra
 ## What is not proven
 
 - It is a candidate. The proof is a spectrum, which splits the light into its colors, or a picture through an oxygen filter.
+- It is not a passing comet: older photos show it in the same place.
 - It could still be an extremely blue little galaxy far behind our stars. The measurement fits that badly, but does not fully rule it out.
 - The biggest list of such nebulae (HASH, in Hong Kong) only opens with an account. It could already be in there.
 - SIMBAD, another big database, did not answer that day.
