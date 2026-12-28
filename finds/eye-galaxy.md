@@ -10,7 +10,9 @@ Most galaxies are spirals or plain balls of stars. A very few have a round golde
 
 I let a program look through color pictures of the southern sky, where few people have searched for rings. It found one that looks like an eye.
 
-The ring is very faint. In every direction it stands out against the dark sky outside it. Nobody seems to have measured how far away the galaxy is. Its colors point to roughly 600 million light-years, and then the ring is about 130,000 light-years across, a bit more than our Milky Way.
+The ring is very faint. In every direction it stands out against the dark sky outside it.
+
+On 28 December I measured how far away it is. NASA's SPHEREx telescope photographs the whole sky in about 100 infrared colors. Old stars all glow in the same pattern, and the farther away they are, the more the pattern is stretched to the red. The light of this galaxy has traveled about 1.3 billion years. That is twice as far as I had guessed from its colors, so the ring is also twice as big: about 280,000 light-years across.
 
 There is a second one: a golden bar inside a blue ring about 250,000 light-years across. Its distance is measured.
 
@@ -22,13 +24,13 @@ There is a second one: a golden bar inside a blue ring about 250,000 light-years
 
 - The galaxy itself was known to automatic surveys. Only the ring seems to be unrecorded.
 - One big database did not answer that day and the table of one new catalogue could not be found, so somebody may have noticed the ring before.
-- The distance is an estimate from colors. The ring could be 100,000 to 250,000 light-years across.
+- The distance is good to about one part in ten. The ring could be 230,000 to 350,000 light-years across. I measured the golden middle, not the faint ring itself.
 - Galaxies do not officially get people's names. I gave it the nickname Lang's Eye on the public page. It sticks only if others use it.
 
 ## What comes next
 
 - The database that was down gets asked again.
-- A spectrum by a big telescope would give the true distance.
+- A spectrum by a big telescope would give the exact distance and show whether the ring turns around the middle.
 
 ## The numbers
 
@@ -37,8 +39,8 @@ There is a second one: a golden bar inside a blue ring about 250,000 light-years
 | Nickname | Lang's Eye (since 27 December 2026, not official) |
 | Name in the catalogues | WISEA J134113.68-341841.4 |
 | Where | constellation Centaurus |
-| Distance | about 600 million light-years (estimate) |
-| Ring | about 130,000 light-years across (estimate) |
+| Distance | light traveled about 1.3 billion years (measured 28 December 2026) |
+| Ring | about 280,000 light-years across |
 
 ## The eye
 
@@ -47,6 +49,16 @@ The colors are real light in green, red and near infrared. The faint parts are b
 ![Light: DESI Legacy Surveys (DECam). Colors: this project.](../img/eye_galaxy.png)
 
 *Light: DESI Legacy Surveys (DECam). Colors: this project.*
+
+## How far away?
+
+I wrote the rules down first and tested the method on eight galaxies whose distance is known. Seven came out right. The eighth had only 10 usable pictures because of a bright star beside it.
+
+Then the Eye. The two near guesses, one of them mine, are ruled out.
+
+![Data: SPHEREx, NASA/JPL-Caltech. Chart: this project.](../img/eye_distance.jpg)
+
+*Data: SPHEREx, NASA/JPL-Caltech. Chart: this project.*
 
 ## The big ring
 
