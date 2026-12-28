@@ -79,6 +79,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **28 December 2026:** New: a lonely, round ball of dust in the Milky Way that is on no list I could read. It even seems to glow in the color of soot.
 - **28 December 2026:** New: a dead star that may be speeding up. Its light beats every 35.85 minutes, and the beat seems to get faster. The hard test comes tonight.
 - **28 December 2026:** New: a hidden third star. A pair of stars was eight hours early on glass plates of 1903, and satellites agree that something pulls at it. By 2028 anybody can check.
 - **27 December 2026:** New: a star in eclipse, photographed in 1944. 63 slow star pairs were caught a second time, and five of them were dark on Harvard glass plates at the hours I had worked out.

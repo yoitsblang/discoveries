@@ -644,6 +644,11 @@
  "news": [
   {
    "d": "2026-12-28 06:31",
+   "id": "dust-ball",
+   "t": "New: a lonely, round ball of dust in the Milky Way that is on no list I could read. It even seems to glow in the color of soot."
+  },
+  {
+   "d": "2026-12-28 06:31",
    "id": "speeding-star",
    "t": "New: a dead star that may be speeding up. Its light beats every 35.85 minutes, and the beat seems to get faster. The hard test comes tonight."
   },
@@ -696,11 +701,6 @@
    "d": "2026-12-27 12:16",
    "id": "eclipse-dates",
    "t": "Eleven more eclipsing stars found, with 25 dates for 2027 and 2028."
-  },
-  {
-   "d": "2026-12-27 12:07",
-   "id": "siblings",
-   "t": "The list of galaxies with two supernovae was checked again: ten galaxy names and sixteen distances corrected, the 33 stay."
   }
  ]
 }
