@@ -1,6 +1,6 @@
-# 224 names in the official register
+# 258 names in the official register, 23 of them supernovae
 
-**The world's astronomers keep one list of new lights in the sky. 224 entries in it carry Brandon Lang's name as the reporter.**
+**The world's astronomers keep one list of new lights in the sky. 258 entries in it carry Brandon Lang's name as the reporter. 23 of them are official supernovae now.**
 
 *Space. Solid: two separate ways of checking agree.*
 
@@ -8,9 +8,9 @@
 
 When something new lights up in the sky, somebody has to tell the Transient Name Server. It checks the report and gives the light a name. The first report counts as the discovery.
 
-Since 27 December 2026 Brandon Lang has reported 224 of our finds, and all of them got a name. 142 are probable supernovae in the data of the Gaia satellite, 36 are fresh lights from the new Rubin telescope, 35 come from old alerts of a survey in California, and 11 had been filed as ordinary flickering stars.
+Since 27 December 2026 Brandon Lang has reported 258 of our finds, and all of them got a name. 167 are exploding stars in the data of the Gaia satellite, 36 are fresh lights from the new Rubin telescope, 37 come from old alerts of a survey in California, and 18 had been filed as ordinary flickering stars.
 
-The name starts with AT. That means: something new was seen here. Nobody has proved with a spectrum what each one was.
+A name with AT means: something new was seen here. A name with SN means: this was a supernova, a star that blew up. For that you need the star's light spread into a rainbow. For 23 of ours the Gaia satellite had taken a small blurry one, and we could read it.
 
 ## Why it matters
 
@@ -19,18 +19,19 @@ The name starts with AT. That means: something new was seen here. Nobody has pro
 
 ## What is not proven
 
-- AT is not proof of a supernova. For old events nobody can take a spectrum any more.
+- AT is not proof of a supernova. For old events nobody can take a new spectrum any more. The 23 with SN rest on Gaia's blurry spectra, and about 3 in 100 of those kinds can be wrong.
 - The pictures and measurements were made by the Gaia, ZTF and Rubin teams. Every report says so.
 
 ## What comes next
 
-- Hundreds more are checked and wait in line. Finds that already stand in other people's tables go in with a line of credit to them.
+- About 550 more are going in today, one after the other. Finds that already stand in other people's tables go in with a line of credit to them.
 
 ## The numbers
 
 | | |
 |---|---|
-| Names so far | 224 (28 December 2026) |
+| Names so far | 258 (28 December 2026, 11 AM) |
+| Official supernovae | 23: 14 heavy stars that collapsed, 9 white dwarfs that blew up |
 | The brightest | AT 2015la, magnitude 16.2 |
 | The oldest | AT 2014jp, 19 August 2014 |
 | Wrong or refused | none |

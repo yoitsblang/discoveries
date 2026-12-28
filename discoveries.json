@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 09:42",
+ "updated": "2026-12-28 11:19",
  "finds": [
   {
    "id": "hidden-star",
@@ -12,8 +12,8 @@
   },
   {
    "id": "official-names",
-   "t": "224 names in the official register",
-   "l": "The world's astronomers keep one list of new lights in the sky. 224 entries in it carry Brandon Lang's name as the reporter.",
+   "t": "258 names in the official register, 23 of them supernovae",
+   "l": "The world's astronomers keep one list of new lights in the sky. 258 entries in it carry Brandon Lang's name as the reporter. 23 of them are official supernovae now.",
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/official-names.md",
@@ -58,7 +58,7 @@
   {
    "id": "hot-shell",
    "t": "The shell of a dying star, with the hot star still inside",
-   "l": "A nearly perfect round shell of glowing gas in the constellation Carina, with a very hot blue star right in its middle. This is what the end of a star like our Sun looks like. I found it on no list I could read.",
+   "l": "A nearly perfect round shell of glowing gas in the constellation Carina, with a very hot blue star right in its middle. This is what the end of a star like our Sun looks like. I found it on no list, also not in the main one.",
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hot-shell.md",
@@ -679,6 +679,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-28 11:19",
+   "id": "official-names",
+   "t": "258 of our finds have an official name now. 23 of them are official supernovae, and two faint nebulae are on no list, also not in the main one."
+  },
+  {
    "d": "2026-12-28 09:42",
    "id": "what-exploded",
    "t": "For 42 of our 211 exploding stars I now know what kind of star blew up and how far away it was. The method passed a strict test first."
@@ -732,11 +737,6 @@
    "d": "2026-12-28 00:49",
    "id": "hidden-star",
    "t": "New: a hidden third star. A pair of stars was eight hours early on glass plates of 1903, and satellites agree that something pulls at it. By 2028 anybody can check."
-  },
-  {
-   "d": "2026-12-27 22:17",
-   "id": "old-glass",
-   "t": "New: a star in eclipse, photographed in 1944. 63 slow star pairs were caught a second time, and five of them were dark on Harvard glass plates at the hours I had worked out."
   }
  ]
 }

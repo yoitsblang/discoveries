@@ -1,6 +1,6 @@
 # The shell of a dying star, with the hot star still inside
 
-**A nearly perfect round shell of glowing gas in the constellation Carina, with a very hot blue star right in its middle. This is what the end of a star like our Sun looks like. I found it on no list I could read.**
+**A nearly perfect round shell of glowing gas in the constellation Carina, with a very hot blue star right in its middle. This is what the end of a star like our Sun looks like. I found it on no list, also not in the main one.**
 
 *Space. Strong: one proof is still missing.*
 
@@ -22,13 +22,13 @@ And in the middle sits a very blue star. A camera in Chile measured it in five c
 ## What is not proven
 
 - The four signs fit a planetary nebula very well, but only a spectrum can prove what kind of gas cloud it is.
-- The biggest list of such nebulae (HASH, in Hong Kong) only opens with an account. Its makers searched the same Australian films by eye, so it could already be in there.
+- The main list of such nebulae (HASH, in Hong Kong) does not have it. I checked on 28 December. One more list, SIMBAD in France, is offline these days. Somebody could still have it in private notes.
 - How far away it is nobody can say yet. The star is too faint for that.
 - How hot the star is depends on how much dust lies in front of it, so the temperature is only a lower limit.
 
 ## What comes next
 
-- Look into HASH. Brandon has to make the free account himself.
+- Ask the makers of the main list to add it. That needs Brandon's yes.
 - A spectrum. That needs a big telescope or a patient amateur team in the south.
 
 ## The numbers

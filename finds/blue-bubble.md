@@ -25,13 +25,13 @@ I measured 14 galaxies and 20 known nebulae the same way. Galaxies come out abou
 
 - It is gas, but what kind of gas cloud it is only a spectrum can prove. A dying star's bubble fits best: it is round, has a ring and a star in the middle.
 - It is not a passing comet: older photos show it in the same place.
-- The biggest list of such nebulae (HASH, in Hong Kong) only opens with an account. Its makers searched the same Australian films by eye, so it could already be in there.
+- The main list of such nebulae (HASH, in Hong Kong) does not have it. I checked on 28 December. Somebody could still have it in private notes.
 - SIMBAD, another big database, did not answer that day.
 - The star in the middle is not as blue as expected. It could be hidden behind dust, or just stand in front.
 
 ## What comes next
 
-- Look into HASH. Brandon has to make the free account himself.
+- Ask the makers of the main list to add it. That needs Brandon's yes.
 - The search goes on through the other pieces of the sky.
 
 ## The numbers

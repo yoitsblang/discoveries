@@ -16,6 +16,8 @@ Then I let it look at our 211, one time. It gave an answer for 42: 19 small dead
 
 The best part: for 19 of them other astronomers had already measured how far away the galaxy is. The method did not know that. All 19 agree. In 200,000 tries with shuffled numbers, luck never did that well.
 
+23 of the clearest ones went to the official register, and it changed their names from AT to SN. They are official supernovae now.
+
 ## Why it matters
 
 - For 22 of the galaxies the big galaxy database lists no measured distance. The exploding star gives one now.
@@ -25,13 +27,13 @@ The best part: for 19 of them other astronomers had already measured how far awa
 
 - About 3 in 100 kinds will be wrong. The five heavy stars without hydrogen are the least certain group.
 - One of the 42 (S54) I do not trust: most of its light comes from the galaxy.
+- It can take a flare in the middle of a galaxy for a heavy star that blew up. In a test with 87 such flares that happened 5 times. So I trust no "heavy star" answer close to a galaxy's center. None of ours is.
 - The first version of the method failed its test. This is the second, tested on fresh stars.
 - Not checked by a professional astronomer.
 
 ## What comes next
 
-- Use the same method on explosions that are in the official register, but were never sorted.
-- Report the clear ones to the register as well.
+- The same method now looks at 1,061 explosions that are in the official register, but were never sorted.
 
 ## The numbers
 
@@ -44,6 +46,7 @@ The best part: for 19 of them other astronomers had already measured how far awa
 | Test, kinds right | 149 of 153 |
 | Test, distances right | 153 of 153 |
 | Galaxies that agree | 19 of 19 |
+| Official supernovae now | 23 |
 
 ## The distances agree
 
