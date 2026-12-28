@@ -35,6 +35,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [Galaxies that flared twice](finds/flared-twice.md) | Three quiet galaxies lit up in the middle, went dark and lit up again. Perhaps a giant black hole is tearing a star apart bit by bit. In nine more galaxies two stars seem to have exploded within a few years. | Strong |
 | [Three lights that stayed on for most of a year](finds/slow-lights.md) | A normal exploding star has mostly faded after three months. One of these stayed bright for at least nine months, one for at least seven, and one glowed on faintly for more than a year. | Strong |
 | [231 exploding stars hidden as holes](finds/hidden-2018.md) | A sky survey made its master pictures in 2018, while these stars were probably blowing up. Ever since, it sees a hole at each spot. I found 231 that are in none of the lists I checked. | Strong |
+| [An exploding star caught while it was still getting brighter](finds/rising-star.md) | A telescope in Chile photographed a small galaxy six days apart, just as a star in it was blowing up. On the second photo it is about twice as bright. Then it shone for a year. I found no report of it anywhere. | Strong |
 | [211 exploding stars nobody announced](finds/missed-supernovae.md) | A satellite saw 211 stars probably blow up in other galaxies between 2014 and 2019. I found no announcement of any of them, and a telescope in Chile caught 46 of them by chance. 142 of them have an official name now, reported by Brandon Lang. | Strong |
 | [A star flare-up in our own galaxy, missed in 2013](finds/missed-nova.md) | Between September 2013 and April 2014 a dead star in our galaxy probably blew off its skin. I found no report of it. | Strong |
 | [94 planet sizes that cannot be trusted](finds/hidden-partners.md) | 94 stars with a possible planet have a second star right beside them that the usual lists do not mention. That makes the planet size wrong. | Solid |
@@ -81,6 +82,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **28 December 2026:** New: an exploding star photographed while it was still getting brighter. It shone for a year, and I found no report of it
 - **28 December 2026:** New: the shell of a dying star, with the very hot star still inside. Round, glowing in hydrogen, and on no list I could read
 - **28 December 2026:** The blue bubble is settled: it is glowing gas in our own galaxy, 16 times brighter in hydrogen light than starlight would be
 - **28 December 2026:** Two more ring galaxies: a golden egg, and a ghost whose blue ring only shows when the faint light is brought out
