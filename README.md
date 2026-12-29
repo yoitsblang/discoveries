@@ -4,8 +4,10 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
-| [A hidden third star](finds/hidden-star.md) | Two stars cover each other every 11 days, but in 1903 they did it eight hours too early. A third star that nobody has seen explains it. | Strong |
-| [859 names in the official register, 23 of them supernovae](finds/official-names.md) | The world's astronomers keep one list of new lights in the sky. 859 entries in it carry Brandon Lang's name as the reporter. 23 of them are official supernovae now. | Solid |
+| [One of the most powerful lights in the universe stood in no list](finds/hidden-giant.md) | A small dot in Ursa Major, bright enough for a camera on an amateur telescope. It shines like roughly 200 to 400 trillion Suns, and I found it in no list of quasars. | Solid |
+| [868 names in the official register, 23 of them supernovae](finds/official-names.md) | The world's astronomers keep one list of new lights in the sky. 868 entries in it carry Brandon Lang's name as the reporter. 23 of them are official supernovae now. | Solid |
+| [265 quasars that a computer filed as galaxies or stars](finds/misfits.md) | They are bright, but too strange for the program of the biggest sky survey. We read their true distance from their light. | Solid |
+| [Gas that falls into a black hole](finds/falling-gas.md) | In almost every quasar the gas is blown outward. In this one in Aquarius it moves inward, at 2,000 kilometers per second. | Strong |
 | [240 quasars were put in the wrong place](finds/wrong-distances.md) | Some of the brightest lights in the universe are billions of light-years away from where the lists put them. NASA's SPHEREx telescope shows where they really are. | Solid |
 | [The universe is growing, in one picture](finds/growing-universe.md) | 410 real quasars, sorted from near to far. You can see their light turn redder with distance. That is the universe growing. | Solid |
 | [Gravity bends radio waves and visible light the same](finds/gravity-colours.md) | Einstein says gravity treats all light equally. We checked it at a galaxy that is more than half dark matter. The two bendings agree to 1.6 parts in 10,000. | Strong |
@@ -16,6 +18,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [One quasar, seen twice](finds/quasar-twice.md) | A galaxy bends the light of a quasar behind it, and we see the quasar two times. The galaxy's light traveled 2.7 billion years, the quasar's 9.1 billion. | Strong |
 | [Is there a crack in space? None found](finds/cosmic-strings.md) | Some theories say the Big Bang left hair-thin cracks in space. Every galaxy behind one would be seen twice. We checked 1.37 million pairs of twins. No crack. | Solid |
 | [Does the universe prefer left or right? No](finds/left-or-right.md) | Somebody counted that more galaxies turn clockwise than the other way. We counted 56,198 spirals in the first pictures of the Euclid telescope: 28,128 one way, 28,070 the other. | Solid |
+| [A hidden third star](finds/hidden-star.md) | Two stars cover each other every 11 days, but in 1903 they did it eight hours too early. A third star that nobody has seen explains it. | Strong |
 | [A lonely, round ball of dust](finds/dust-ball.md) | A faint disc, almost perfectly round, floats alone in the southern sky. It is on no list I could read, and it is not a galaxy. It is dust. | Strong |
 | [A dead star that may be speeding up](finds/speeding-star.md) | A white dwarf gets brighter and fainter every 35.85 minutes. The beat seems to get a little faster. A first hard test could not decide it. | Still testing |
 | [A star in eclipse, photographed in 1944](finds/old-glass.md) | 63 slow star pairs were caught covering each other a second time. Five of them could be checked on glass photos up to 110 years old. All five were dark at the hours I had worked out. | Solid |
@@ -94,6 +97,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **29 December 2026:** One of the most powerful lights in the universe had been filed as an ordinary galaxy.
 - **29 December 2026:** NASA's galaxy database got our list of 202 quasars with a wrong distance.
 - **29 December 2026:** We checked the whole sky for a glow of dark matter. There is none.
 - **28 December 2026:** Gravity bends radio waves and visible light by the same amount, checked at a galaxy full of dark matter.

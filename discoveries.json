@@ -1,23 +1,41 @@
 {
- "updated": "2026-12-29 04:36",
+ "updated": "2026-12-29 07:02",
  "finds": [
   {
-   "id": "hidden-star",
-   "t": "A hidden third star",
-   "l": "Two stars cover each other every 11 days, but in 1903 they did it eight hours too early. A third star that nobody has seen explains it.",
-   "s": 2,
+   "id": "hidden-giant",
+   "t": "One of the most powerful lights in the universe stood in no list",
+   "l": "A small dot in Ursa Major, bright enough for a camera on an amateur telescope. It shines like roughly 200 to 400 trillion Suns, and I found it in no list of quasars.",
+   "s": 3,
    "a": "Space",
-   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hidden-star.md",
-   "d": "2026-12-28"
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hidden-giant.md",
+   "d": "2026-12-29"
   },
   {
    "id": "official-names",
-   "t": "859 names in the official register, 23 of them supernovae",
-   "l": "The world's astronomers keep one list of new lights in the sky. 859 entries in it carry Brandon Lang's name as the reporter. 23 of them are official supernovae now.",
+   "t": "868 names in the official register, 23 of them supernovae",
+   "l": "The world's astronomers keep one list of new lights in the sky. 868 entries in it carry Brandon Lang's name as the reporter. 23 of them are official supernovae now.",
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/official-names.md",
    "d": "2026-12-28"
+  },
+  {
+   "id": "misfits",
+   "t": "265 quasars that a computer filed as galaxies or stars",
+   "l": "They are bright, but too strange for the program of the biggest sky survey. We read their true distance from their light.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/misfits.md",
+   "d": "2026-12-29"
+  },
+  {
+   "id": "falling-gas",
+   "t": "Gas that falls into a black hole",
+   "l": "In almost every quasar the gas is blown outward. In this one in Aquarius it moves inward, at 2,000 kilometers per second.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/falling-gas.md",
+   "d": "2026-12-29"
   },
   {
    "id": "wrong-distances",
@@ -107,6 +125,15 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/left-or-right.md",
+   "d": "2026-12-28"
+  },
+  {
+   "id": "hidden-star",
+   "t": "A hidden third star",
+   "l": "Two stars cover each other every 11 days, but in 1903 they did it eight hours too early. A third star that nobody has seen explains it.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hidden-star.md",
    "d": "2026-12-28"
   },
   {
@@ -778,6 +805,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-29 07:02",
+   "id": "hidden-giant",
+   "t": "One of the most powerful lights in the universe had been filed as an ordinary galaxy."
+  },
+  {
    "d": "2026-12-29 04:36",
    "id": "wrong-distances",
    "t": "NASA's galaxy database got our list of 202 quasars with a wrong distance."
@@ -831,11 +863,6 @@
    "d": "2026-12-28 11:19",
    "id": "official-names",
    "t": "258 of our finds have an official name now. 23 of them are official supernovae, and two faint nebulae are on no list, also not in the main one."
-  },
-  {
-   "d": "2026-12-28 09:42",
-   "id": "what-exploded",
-   "t": "For 42 of our 211 exploding stars I now know what kind of star blew up and how far away it was. The method passed a strict test first."
   }
  ]
 }
