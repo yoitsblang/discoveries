@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-29 14:16",
+ "updated": "2026-12-29 15:38",
  "finds": [
+  {
+   "id": "two-plants-one-genome",
+   "t": "Two flowers in one genome",
+   "l": "The official genome of the Shasta daisy is one fifth hollyhock. 22 more plants have the same kind of mix-up.",
+   "s": 3,
+   "a": "Life",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/two-plants-one-genome.md",
+   "d": "2026-12-29"
+  },
   {
    "id": "thrown-away-sky",
    "t": "An aurora hidden in a map of galaxies",
@@ -877,6 +886,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-29 15:38",
+   "id": "two-plants-one-genome",
+   "t": "The official DNA of the Shasta daisy is one fifth hollyhock"
+  },
+  {
    "d": "2026-12-29 14:16",
    "id": "thrown-away-sky",
    "t": "news"
@@ -930,11 +944,6 @@
    "d": "2026-12-28 23:25",
    "id": "gravity-colours",
    "t": "Gravity bends radio waves and visible light by the same amount, checked at a galaxy full of dark matter."
-  },
-  {
-   "d": "2026-12-28 22:33",
-   "id": "wrong-distances",
-   "t": "240 quasars were filed billions of light-years away from where they really are"
   }
  ]
 }

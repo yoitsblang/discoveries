@@ -4,6 +4,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
+| [Two flowers in one genome](finds/two-plants-one-genome.md) | The official genome of the Shasta daisy is one fifth hollyhock. 22 more plants have the same kind of mix-up. | Solid |
 | [An aurora hidden in a map of galaxies](finds/thrown-away-sky.md) | A telescope looking at galaxies also catches the glow of our own sky, and that part is thrown away. We read 25 years of it. | Solid |
 | [The wind map: 1,472 storms of giant black holes](finds/wind-map.md) | We compared two visits to 19,321 quasars, years apart. Everything that stands still canceled out. What stayed is the wind. | Solid |
 | [The eye that the Moon drew](finds/moon-eye.md) | We put 212,017 discoveries of new lights in the sky on a spiral. It came out as the iris of an eye. | Solid |
@@ -105,6 +106,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **29 December 2026:** The official DNA of the Shasta daisy is one fifth hollyhock
 - **29 December 2026:** news
 - **29 December 2026:** The wind map is here: 1,472 storms of giant black holes in one picture. 132 changes belong to winds at 10 to 20 percent of the speed of light.
 - **29 December 2026:** The eye that the Moon drew: 212,017 discoveries on a spiral look like an iris.
