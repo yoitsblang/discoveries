@@ -8,6 +8,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [859 names in the official register, 23 of them supernovae](finds/official-names.md) | The world's astronomers keep one list of new lights in the sky. 859 entries in it carry Brandon Lang's name as the reporter. 23 of them are official supernovae now. | Solid |
 | [240 quasars were put in the wrong place](finds/wrong-distances.md) | Some of the brightest lights in the universe are billions of light-years away from where the lists put them. NASA's SPHEREx telescope shows where they really are. | Solid |
 | [The universe is growing, in one picture](finds/growing-universe.md) | 410 real quasars, sorted from near to far. You can see their light turn redder with distance. That is the universe growing. | Solid |
+| [Gravity bends radio waves and visible light the same](finds/gravity-colours.md) | Einstein says gravity treats all light equally. We checked it at a galaxy that is more than half dark matter. The two bendings agree to 1.6 parts in 10,000. | Strong |
 | [A dying star, listed as a newborn](finds/misfiled-nebula.md) | Since 1994 it has been in the lists as a young star. It looks like the glowing cloud of a dying one, about 30,000 light-years away. | Strong |
 | [We weighed 25 galaxies: two thirds is dark](finds/weighed-galaxies.md) | Galaxies that bend light can be weighed. In 25 of them, whose distance nobody had, about two thirds of the weight in the middle is not stars. It is dark matter. | Solid |
 | [The missing number for five cosmic clocks](finds/lens-clocks.md) | Some galaxies bend a quasar's light so that it arrives twice, months apart. That works like a clock for the universe. For five of them nobody had the galaxy's distance. Now there is one. | Strong |
@@ -92,6 +93,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **28 December 2026:** Gravity bends radio waves and visible light by the same amount, checked at a galaxy full of dark matter.
 - **28 December 2026:** 240 quasars were filed billions of light-years away from where they really are
 - **28 December 2026:** A dying star that was listed as a newborn one for 32 years
 - **28 December 2026:** The universe is growing, and one picture of 410 real quasars shows it

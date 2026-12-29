@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 22:33",
+ "updated": "2026-12-28 23:25",
  "finds": [
   {
    "id": "hidden-star",
@@ -35,6 +35,15 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/growing-universe.md",
+   "d": "2026-12-28"
+  },
+  {
+   "id": "gravity-colours",
+   "t": "Gravity bends radio waves and visible light the same",
+   "l": "Einstein says gravity treats all light equally. We checked it at a galaxy that is more than half dark matter. The two bendings agree to 1.6 parts in 10,000.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/gravity-colours.md",
    "d": "2026-12-28"
   },
   {
@@ -760,6 +769,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-28 23:25",
+   "id": "gravity-colours",
+   "t": "Gravity bends radio waves and visible light by the same amount, checked at a galaxy full of dark matter."
+  },
+  {
    "d": "2026-12-28 22:33",
    "id": "wrong-distances",
    "t": "240 quasars were filed billions of light-years away from where they really are"
@@ -813,11 +827,6 @@
    "d": "2026-12-28 09:07",
    "id": "rising-star",
    "t": "New: an exploding star photographed while it was still getting brighter. It shone for a year, and I found no report of it"
-  },
-  {
-   "d": "2026-12-28 08:45",
-   "id": "hot-shell",
-   "t": "New: the shell of a dying star, with the very hot star still inside. Round, glowing in hydrogen, and on no list I could read"
   }
  ]
 }
