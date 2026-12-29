@@ -102,6 +102,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **29 December 2026:** The infrared check of our misfit quasars is finished: 160 distances confirmed, nine of our own readings corrected.
 - **29 December 2026:** Black holes blow, and we never caught one swallowing: helium flies out in 54 of 19,040 quasars, and in none does it fall in.
 - **29 December 2026:** The second fastest jet in the sky was an illusion: its distance was wrong. A suspect for a mystery particle is much farther away than its papers say.
 - **29 December 2026:** Nine bright dots had beaten professional astronomers. Five of them now have an answer.

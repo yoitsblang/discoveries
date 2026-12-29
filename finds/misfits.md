@@ -10,7 +10,7 @@ DESI has taken the light of about 1.6 million quasars apart into colors. A progr
 
 Some quasars wear clouds of iron and magnesium that cut deep gaps into their light. The program gets lost. 389 bright ones still stand in the public table with a wrong distance. For 265 of them we found the right one nowhere else.
 
-As a test, 60 ordinary quasars were hidden among them. All 60 were read right. Then NASA's SPHEREx looked for hydrogen at the distance we had read: 79 are confirmed so far, and the same test with 400 made-up distances never said yes.
+As a test, 60 ordinary quasars were hidden among them. All 60 were read right. Then NASA's SPHEREx looked for hydrogen at the distance we had read: 160 are confirmed, 113 are too faint to tell and 5 speak against us. The same test with 1,100 made-up distances said yes only twice.
 
 ## Why it matters
 
@@ -19,13 +19,13 @@ As a test, 60 ordinary quasars were hidden among them. All 60 were read right. T
 
 ## What is not proven
 
-- 56 of the 265 are only probable.
-- Eight of our readings were wrong. They are marked in the table.
+- 54 of the 265 are only probable.
+- 14 of our readings were wrong. The infrared light corrected nine of them, and all are marked in the table.
 - The DESI team knows about this weakness and has repaired most cases itself. Jacob West-Roberts published eight such quasars first.
 
 ## What comes next
 
-- The infrared check of the rest is running.
+- Check the list once more against SIMBAD, a big French database, when it is back online.
 
 ## The numbers
 
@@ -34,7 +34,7 @@ As a test, 60 ordinary quasars were hidden among them. All 60 were read right. T
 | Wrong in the public table | 389 |
 | Right distance found nowhere else | 265 |
 | Hidden test | 60 of 60 right |
-| Confirmed in infrared | 79 of 104 so far |
+| Confirmed in infrared | 160 yes, 5 no, 113 open |
 
 ## The same quasars in two orders
 
@@ -59,6 +59,14 @@ Iron gas swallows almost all visible light of this one. We read it wrong at firs
 ![Photo: DESI Legacy Imaging Surveys. Light: DESI and NASA SPHEREx.](../img/iron_giant.jpg)
 
 *Photo: DESI Legacy Imaging Surveys. Light: DESI and NASA SPHEREx.*
+
+## A furious wind, filed as a star
+
+The public table calls this one a star. It is a black hole 10.8 billion years away in light travel, and gas flies out of it at about 41,000 km per second, 14 percent of the speed of light. Carbon and nitrogen both show it at the same speed. The distance rests on one infrared line, so we call it probable.
+
+![Light: DESI and NASA SPHEREx. Picture: this project.](../img/wind_star.jpg)
+
+*Light: DESI and NASA SPHEREx. Picture: this project.*
 
 ## Links
 
