@@ -4,8 +4,9 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
-| [One of the most powerful lights in the universe stood in no list](finds/hidden-giant.md) | A small dot in Ursa Major, bright enough for a camera on an amateur telescope. It shines like roughly 200 to 400 trillion Suns, and I found it in no list of quasars. | Solid |
+| [Nine dots of light beat the astronomers. Five now have an answer](finds/nine-riddles.md) | A team with big telescopes looked at 241 bright dots and could not say what nine of them are. Infrared light gives five of them away. | Solid |
 | [868 names in the official register, 23 of them supernovae](finds/official-names.md) | The world's astronomers keep one list of new lights in the sky. 868 entries in it carry Brandon Lang's name as the reporter. 23 of them are official supernovae now. | Solid |
+| [One of the most powerful lights in the universe stood in no list](finds/hidden-giant.md) | A small dot in Ursa Major, bright enough for a camera on an amateur telescope. It shines like roughly 200 to 400 trillion Suns, and I found it in no list of quasars. | Solid |
 | [265 quasars that a computer filed as galaxies or stars](finds/misfits.md) | They are bright, but too strange for the program of the biggest sky survey. We read their true distance from their light. | Solid |
 | [Gas that falls into a black hole](finds/falling-gas.md) | In almost every quasar the gas is blown outward. In this one in Aquarius it moves inward, at 2,000 kilometers per second. | Strong |
 | [240 quasars were put in the wrong place](finds/wrong-distances.md) | Some of the brightest lights in the universe are billions of light-years away from where the lists put them. NASA's SPHEREx telescope shows where they really are. | Solid |
@@ -97,6 +98,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **29 December 2026:** Nine bright dots had beaten professional astronomers. Five of them now have an answer.
 - **29 December 2026:** One of the most powerful lights in the universe had been filed as an ordinary galaxy.
 - **29 December 2026:** NASA's galaxy database got our list of 202 quasars with a wrong distance.
 - **29 December 2026:** We checked the whole sky for a glow of dark matter. There is none.

@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-29 07:02",
+ "updated": "2026-12-29 08:27",
  "finds": [
   {
-   "id": "hidden-giant",
-   "t": "One of the most powerful lights in the universe stood in no list",
-   "l": "A small dot in Ursa Major, bright enough for a camera on an amateur telescope. It shines like roughly 200 to 400 trillion Suns, and I found it in no list of quasars.",
+   "id": "nine-riddles",
+   "t": "Nine dots of light beat the astronomers. Five now have an answer",
+   "l": "A team with big telescopes looked at 241 bright dots and could not say what nine of them are. Infrared light gives five of them away.",
    "s": 3,
    "a": "Space",
-   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hidden-giant.md",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/nine-riddles.md",
    "d": "2026-12-29"
   },
   {
@@ -18,6 +18,15 @@
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/official-names.md",
    "d": "2026-12-28"
+  },
+  {
+   "id": "hidden-giant",
+   "t": "One of the most powerful lights in the universe stood in no list",
+   "l": "A small dot in Ursa Major, bright enough for a camera on an amateur telescope. It shines like roughly 200 to 400 trillion Suns, and I found it in no list of quasars.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hidden-giant.md",
+   "d": "2026-12-29"
   },
   {
    "id": "misfits",
@@ -805,6 +814,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-29 08:27",
+   "id": "nine-riddles",
+   "t": "Nine bright dots had beaten professional astronomers. Five of them now have an answer."
+  },
+  {
    "d": "2026-12-29 07:02",
    "id": "hidden-giant",
    "t": "One of the most powerful lights in the universe had been filed as an ordinary galaxy."
@@ -858,11 +872,6 @@
    "d": "2026-12-28 12:06",
    "id": "sorted-others",
    "t": "278 explosions that others had found now have a type and a distance. 119 of 121 measured galaxies agree. And 470 of our finds have an official name."
-  },
-  {
-   "d": "2026-12-28 11:19",
-   "id": "official-names",
-   "t": "258 of our finds have an official name now. 23 of them are official supernovae, and two faint nebulae are on no list, also not in the main one."
   }
  ]
 }
