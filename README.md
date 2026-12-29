@@ -4,7 +4,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
-| [Black holes blow. We never caught one swallowing](finds/falling-gas.md) | We looked at 19,040 quasars for gas falling in or flying out. In 54 helium gas flies out. In none does it fall in. | Solid |
+| [Black holes blow. We never caught one swallowing](finds/helium-wind.md) | We looked at 19,040 quasars for gas falling in or flying out. In 54 helium gas flies out. In none does it fall in. | Solid |
 | [The second fastest jet in the sky was an illusion](finds/fast-jets.md) | Its black hole is much closer than the table says. Another one, a suspect for a mystery particle, is much farther away than its papers say. | Solid |
 | [Looking down the barrel of 49 black holes](finds/jets.md) | These black holes fire a jet straight at us, so bright that it hides how far away they are. We divided the glare away and found the distance, or how far away they are at least. | Solid |
 | [The spectrum of mistakes](finds/mixups.md) | We drew thousands of wrong distances the way you draw the light of a glowing gas. People, a program and a neural network share the same favorite mistake. | Solid |
@@ -12,6 +12,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [Nine dots of light beat the astronomers. Five now have an answer](finds/nine-riddles.md) | A team with big telescopes looked at 241 bright dots and could not say what nine of them are. Infrared light gives five of them away. | Solid |
 | [One of the most powerful lights in the universe stood in no list](finds/hidden-giant.md) | A small dot in Ursa Major, bright enough for a camera on an amateur telescope. It shines like roughly 200 to 400 trillion Suns, and I found it in no list of quasars. | Solid |
 | [265 quasars that a computer filed as galaxies or stars](finds/misfits.md) | They are bright, but too strange for the program of the biggest sky survey. We read their true distance from their light. | Solid |
+| [Gas that falls into a black hole](finds/falling-gas.md) | In almost every quasar the gas is blown outward. In this one in Aquarius it moves inward, at 2,000 kilometers per second. | Strong |
 | [240 quasars were put in the wrong place](finds/wrong-distances.md) | Some of the brightest lights in the universe are billions of light-years away from where the lists put them. NASA's SPHEREx telescope shows where they really are. | Solid |
 | [The universe is growing, in one picture](finds/growing-universe.md) | 410 real quasars, sorted from near to far. You can see their light turn redder with distance. That is the universe growing. | Solid |
 | [Gravity bends radio waves and visible light the same](finds/gravity-colours.md) | Einstein says gravity treats all light equally. We checked it at a galaxy that is more than half dark matter. The two bendings agree to 1.6 parts in 10,000. | Strong |
@@ -101,7 +102,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
-- **29 December 2026:** Black holes blow, and we never caught one swallowing: helium flies out in 54 of 19,040 quasars and falls in in none.
+- **29 December 2026:** Black holes blow, and we never caught one swallowing: helium flies out in 54 of 19,040 quasars, and in none does it fall in.
 - **29 December 2026:** The second fastest jet in the sky was an illusion: its distance was wrong. A suspect for a mystery particle is much farther away than its papers say.
 - **29 December 2026:** Nine bright dots had beaten professional astronomers. Five of them now have an answer.
 - **29 December 2026:** One of the most powerful lights in the universe had been filed as an ordinary galaxy.

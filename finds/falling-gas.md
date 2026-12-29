@@ -1,52 +1,49 @@
-# Black holes blow. We never caught one swallowing
+# Gas that falls into a black hole
 
-**We looked at 19,040 quasars for gas falling in or flying out. In 54 helium gas flies out. In none does it fall in.**
+**In almost every quasar the gas is blown outward. In this one in Aquarius it moves inward, at 2,000 kilometers per second.**
 
-*Space. Solid: two separate ways of checking agree.*
+*Space. Strong: one proof is still missing.*
 
 ## In plain words
 
-A quasar shines because a giant black hole eats gas, about one Sun a year or more. So gas must be falling in all the time. If it drifts in front of the light, it leaves a dark line, and the color of the line tells if the gas falls in or is blown away.
+You can read the speed of gas from its color. Gas that comes toward us looks bluer, gas that moves away looks redder.
 
-We checked 19,040 quasars for a special kind of helium that needs the strong light of a black hole nearby. In 54 the helium flies outward, on average with 1,500 kilometers per second. In 4 it stands still. In none does it fall in.
+In front of this quasar stands gas that moves away from us. Behind it is only the black hole. So it is moving in.
 
-To be fair to both directions, we planted fake gas and searched for it with the same program. It finds falling gas almost as often as flying gas. So the difference is real.
+The light we see left it 7.7 billion years ago. Its distance stood in no list either.
 
 ## Why it matters
 
-- Every theory of how black holes eat has to explain where the food hides. This gives it a clean number: we see gas blown out at least 16 times as often as falling in.
-- The likely answer is the angle. The food comes in flat along a disk, hidden behind dust.
+- Everybody knows that black holes swallow gas, but it is hardly ever seen directly. About two dozen cases have been published.
 
 ## What is not proven
 
-- Falling gas does exist. Other teams found a few cases. It is just very rare in front of the light.
-- Thin or very hot gas would not show up with our method.
-- No expert has checked it yet.
+- Gas that circles the black hole could look similar. Falling is the simplest reading.
+- Hall and others found 17 such quasars in 2013, Zhou and others eight in 2019.
 
 ## What comes next
 
-- Run the same count on the next big release of the DESI telescope, which will hold several times as many quasars.
+- The count is done. Among 19,040 other bright quasars not one shows falling helium, while 54 blow it out. That is the find "Black holes blow". So this one is a rarity.
 
 ## The numbers
 
 | | |
 |---|---|
-| Quasars checked | 19,040 |
-| Helium blown out | 54 |
-| Standing still | 4 |
-| Falling in | 0 |
-| False ones thrown out when read blind | 62 of 63 |
+| Name | J224300.09-104544.1 |
+| Where | Aquarius |
+| Speed of the gas | about 2,000 km per second, inward |
+| Gases seen | aluminum, magnesium, helium, hydrogen |
 
-## 58 quasars, one below the other
+## The falling gas
 
-Each row is one quasar. The bright streak is its helium gas. Left of the dashed line it flies toward us, right of the line it would be falling in. The right side stays empty. Two different colors of helium show the same track.
+The white dashed line is the quasar's own galaxy. The orange gaps sit around the orange line, on the red side. That is gas moving away from us, toward the black hole.
 
-![Light: DESI Data Release 1. Picture: this project.](../img/helium.jpg)
+![Light: DESI Data Release 1. Picture: this project.](../img/falling_gas.jpg)
 
 *Light: DESI Data Release 1. Picture: this project.*
 
 ## Links
 
-- [Full page with all numbers](https://github.com/yoitsblang/missed-explosions/blob/main/falling_gas/README.md)
+- [Full page with all tables](https://github.com/yoitsblang/missed-explosions/blob/main/misfits/README.md)
 
 [All finds](../README.md)
