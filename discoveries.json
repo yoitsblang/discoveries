@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 21:09",
+ "updated": "2026-12-28 22:33",
  "finds": [
   {
    "id": "hidden-star",
@@ -17,6 +17,33 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/official-names.md",
+   "d": "2026-12-28"
+  },
+  {
+   "id": "wrong-distances",
+   "t": "240 quasars were put in the wrong place",
+   "l": "Some of the brightest lights in the universe are billions of light-years away from where the lists put them. NASA's SPHEREx telescope shows where they really are.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/wrong-distances.md",
+   "d": "2026-12-28"
+  },
+  {
+   "id": "growing-universe",
+   "t": "The universe is growing, in one picture",
+   "l": "410 real quasars, sorted from near to far. You can see their light turn redder with distance. That is the universe growing.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/growing-universe.md",
+   "d": "2026-12-28"
+  },
+  {
+   "id": "misfiled-nebula",
+   "t": "A dying star, listed as a newborn",
+   "l": "Since 1994 it has been in the lists as a young star. It looks like the glowing cloud of a dying one, about 30,000 light-years away.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/misfiled-nebula.md",
    "d": "2026-12-28"
   },
   {
@@ -733,6 +760,21 @@
  ],
  "news": [
   {
+   "d": "2026-12-28 22:33",
+   "id": "wrong-distances",
+   "t": "240 quasars were filed billions of light-years away from where they really are"
+  },
+  {
+   "d": "2026-12-28 22:33",
+   "id": "misfiled-nebula",
+   "t": "A dying star that was listed as a newborn one for 32 years"
+  },
+  {
+   "d": "2026-12-28 22:33",
+   "id": "growing-universe",
+   "t": "The universe is growing, and one picture of 410 real quasars shows it"
+  },
+  {
    "d": "2026-12-28 21:09",
    "id": "weighed-galaxies",
    "t": "25 galaxies weighed for the first time: two thirds is dark matter"
@@ -776,21 +818,6 @@
    "d": "2026-12-28 08:45",
    "id": "hot-shell",
    "t": "New: the shell of a dying star, with the very hot star still inside. Round, glowing in hydrogen, and on no list I could read"
-  },
-  {
-   "d": "2026-12-28 08:06",
-   "id": "blue-bubble",
-   "t": "The blue bubble is settled: it is glowing gas in our own galaxy, 16 times brighter in hydrogen light than starlight would be"
-  },
-  {
-   "d": "2026-12-28 07:48",
-   "id": "eye-galaxy",
-   "t": "Two more ring galaxies: a golden egg, and a ghost whose blue ring only shows when the faint light is brought out"
-  },
-  {
-   "d": "2026-12-28 07:11",
-   "id": "official-names",
-   "t": "224 new lights in the sky now carry an official name reported by Brandon Lang. All of them are checked in the public register"
   }
  ]
 }
