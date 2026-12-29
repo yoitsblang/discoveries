@@ -5,10 +5,13 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | Find | In one line | How sure |
 |---|---|---|
 | [A hidden third star](finds/hidden-star.md) | Two stars cover each other every 11 days, but in 1903 they did it eight hours too early. A third star that nobody has seen explains it. | Strong |
-| [858 names in the official register, 23 of them supernovae](finds/official-names.md) | The world's astronomers keep one list of new lights in the sky. 858 entries in it carry Brandon Lang's name as the reporter. 23 of them are official supernovae now. | Solid |
+| [859 names in the official register, 23 of them supernovae](finds/official-names.md) | The world's astronomers keep one list of new lights in the sky. 859 entries in it carry Brandon Lang's name as the reporter. 23 of them are official supernovae now. | Solid |
+| [The missing number for five cosmic clocks](finds/lens-clocks.md) | Some galaxies bend a quasar's light so that it arrives twice, months apart. That works like a clock for the universe. For five of them nobody had the galaxy's distance. Now there is one. | Strong |
+| [One quasar, seen twice](finds/quasar-twice.md) | A galaxy bends the light of a quasar behind it, and we see the quasar two times. The galaxy's light traveled 2.7 billion years, the quasar's 9.1 billion. | Strong |
+| [Is there a crack in space? None found](finds/cosmic-strings.md) | Some theories say the Big Bang left hair-thin cracks in space. Every galaxy behind one would be seen twice. We checked 1.37 million pairs of twins. No crack. | Solid |
 | [Does the universe prefer left or right? No](finds/left-or-right.md) | Somebody counted that more galaxies turn clockwise than the other way. We counted 56,198 spirals in the first pictures of the Euclid telescope: 28,128 one way, 28,070 the other. | Solid |
 | [A lonely, round ball of dust](finds/dust-ball.md) | A faint disc, almost perfectly round, floats alone in the southern sky. It is on no list I could read, and it is not a galaxy. It is dust. | Strong |
-| [A dead star that may be speeding up](finds/speeding-star.md) | A white dwarf gets brighter and fainter every 35.85 minutes. The beat seems to get a little faster. Tonight it goes through a hard test. | Still testing |
+| [A dead star that may be speeding up](finds/speeding-star.md) | A white dwarf gets brighter and fainter every 35.85 minutes. The beat seems to get a little faster. A first hard test could not decide it. | Still testing |
 | [A star in eclipse, photographed in 1944](finds/old-glass.md) | 63 slow star pairs were caught covering each other a second time. Five of them could be checked on glass photos up to 110 years old. All five were dark at the hours I had worked out. | Solid |
 | [What kind of stars blew up, and how far away](finds/what-exploded.md) | For 42 of our 211 exploding stars I now know what kind of star blew up and how far away it was. The method passed a strict test: 149 of 153 types right, and all 153 distances. | Solid |
 | [278 explosions sorted that had no official type](finds/sorted-others.md) | Other people found these exploding stars between 2014 and 2019, but there was never time to find out what kind they were. Now 278 of them have a kind and a distance. 119 of 121 measured galaxies agree. | Solid |
@@ -85,6 +88,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **28 December 2026:** The missing distance for five cosmic clocks, measured with NASA's SPHEREx
 - **28 December 2026:** We counted 56,198 spiral galaxies blind: 28,128 turn one way, 28,070 the other. The universe has no favorite direction there. And 858 of our finds have an official name.
 - **28 December 2026:** 278 explosions that others had found now have a type and a distance. 119 of 121 measured galaxies agree. And 470 of our finds have an official name.
 - **28 December 2026:** 258 of our finds have an official name now. 23 of them are official supernovae, and two faint nebulae are on no list, also not in the main one.

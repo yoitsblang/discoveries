@@ -29,7 +29,7 @@ Now it can prove me wrong. In July 2028 the eclipses should come 25 minutes late
 
 ## What comes next
 
-- 28 December: the ASAS-SN telescopes have 13 years of measurements of this star. They come next.
+- Exam on 28 December: 13 years of ASAS-SN measurements said "no answer". They lean the predicted way (23 minutes early where 24 were forecast), but they are off by plus or minus 12 minutes, and I had asked for more before looking.
 - July 2027: eclipses should be 14 minutes late. July 2028: 25 minutes.
 - Around 4 July 2031 the third star stands in front of the pair. With luck, about one in fifteen, there is an extra dip.
 
@@ -62,6 +62,7 @@ The three stars stand so close together that every photograph shows them as one 
 ## Links
 
 - [Everything about it, with the forecast](https://github.com/yoitsblang/missed-explosions/blob/main/hidden_third_star/README.md)
+- [The exam of 28 December](https://github.com/yoitsblang/missed-explosions/blob/main/hidden_third_star/exam_results.md)
 - [All eclipses until 2032](https://github.com/yoitsblang/missed-explosions/blob/main/hidden_third_star/forecast.csv)
 - [Ryan 2026, a paper on the pair](https://zenodo.org/records/24357977)
 

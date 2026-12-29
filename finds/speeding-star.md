@@ -1,6 +1,6 @@
 # A dead star that may be speeding up
 
-**A white dwarf gets brighter and fainter every 35.85 minutes. The beat seems to get a little faster. Tonight it goes through a hard test.**
+**A white dwarf gets brighter and fainter every 35.85 minutes. The beat seems to get a little faster. A first hard test could not decide it.**
 
 *Space. Still testing: the checks are still running.*
 
@@ -29,7 +29,7 @@ So I wrote down the forecast before looking at a third telescope network. In 203
 
 ## What comes next
 
-- Evening of 28 December: the ASAS-SN telescopes have watched it since 2018. The test program is finished and will be run as it is.
+- The exam on 28 December gave "no answer": of the four good years it needed, the ASAS-SN telescopes had only one. All years together lean the predicted way, but weakly.
 - 2030: 9 to 15 minutes early, or I was wrong.
 
 ## The numbers
@@ -60,5 +60,6 @@ Left: one beat, shown twice. Right: how many minutes the bright moments come ear
 ## Links
 
 - [Everything about it, with the forecast](https://github.com/yoitsblang/missed-explosions/blob/main/speeding_star/README.md)
+- [The exam of 28 December](https://github.com/yoitsblang/missed-explosions/blob/main/speeding_star/exam_results.md)
 
 [All finds](../README.md)
