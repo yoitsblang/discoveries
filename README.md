@@ -94,6 +94,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **29 December 2026:** NASA's galaxy database got our list of 202 quasars with a wrong distance.
 - **29 December 2026:** We checked the whole sky for a glow of dark matter. There is none.
 - **28 December 2026:** Gravity bends radio waves and visible light by the same amount, checked at a galaxy full of dark matter.
 - **28 December 2026:** 240 quasars were filed billions of light-years away from where they really are

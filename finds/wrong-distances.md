@@ -12,7 +12,7 @@ In old lists the wrong shade was sometimes taken for hydrogen. Then the quasar l
 
 SPHEREx has photographed the whole sky in 102 infrared colors. We looked for hydrogen in quasars whose listed distance looked odd. 240 of them are proven wrong, and 21 more probably are.
 
-For 125 of the 240 we found the right distance nowhere from a real spectrum. For 118 of those NASA's own database still shows the wrong one.
+NASA's own database still shows the wrong distance for 203 of them. Its team got our list on December 29.
 
 ## Why it matters
 
@@ -24,6 +24,7 @@ For 125 of the 240 we found the right distance nowhere from a real spectrum. For
 - The big modern lists are fine. In a fair test of 170 quasars every distance was right.
 - Gaia had already hinted at the rough distance for nearly all of them. The proof with a second telescope is what is new.
 - Ruturaj Bhosale found some of the same mistakes in one survey a few days before us.
+- One of them, WEE 34, was already put right by Krogager and others in 2015.
 
 ## What comes next
 

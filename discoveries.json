@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 00:25",
+ "updated": "2026-12-29 04:36",
  "finds": [
   {
    "id": "hidden-star",
@@ -26,7 +26,7 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/wrong-distances.md",
-   "d": "2026-12-28"
+   "d": "2026-12-29"
   },
   {
    "id": "growing-universe",
@@ -778,6 +778,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-29 04:36",
+   "id": "wrong-distances",
+   "t": "NASA's galaxy database got our list of 202 quasars with a wrong distance."
+  },
+  {
    "d": "2026-12-29 00:25",
    "id": "dark-glow",
    "t": "We checked the whole sky for a glow of dark matter. There is none."
@@ -831,11 +836,6 @@
    "d": "2026-12-28 09:42",
    "id": "what-exploded",
    "t": "For 42 of our 211 exploding stars I now know what kind of star blew up and how far away it was. The method passed a strict test first."
-  },
-  {
-   "d": "2026-12-28 09:31",
-   "id": "hot-shell",
-   "t": "The hot star in the middle has been measured: at least 20,000 degrees, probably 50,000 or more. The search of all 3,633 spots is finished."
   }
  ]
 }
