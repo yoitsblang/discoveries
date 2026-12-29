@@ -4,6 +4,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
+| [The wind map: 1,472 storms of giant black holes](finds/wind-map.md) | We compared two visits to 19,321 quasars, years apart. Everything that stands still canceled out. What stayed is the wind. | Solid |
 | [The eye that the Moon drew](finds/moon-eye.md) | We put 212,017 discoveries of new lights in the sky on a spiral. It came out as the iris of an eye. | Solid |
 | [Black holes blow. We never caught one swallowing](finds/helium-wind.md) | We looked at 19,040 quasars for gas falling in or flying out. In 54 helium gas flies out. In none does it fall in. | Solid |
 | [The second fastest jet in the sky was an illusion](finds/fast-jets.md) | Its black hole is much closer than the table says. Another one, a suspect for a mystery particle, is much farther away than its papers say. | Solid |
@@ -103,6 +104,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **29 December 2026:** The wind map is here: 1,472 storms of giant black holes in one picture. 132 changes belong to winds at 10 to 20 percent of the speed of light.
 - **29 December 2026:** The eye that the Moon drew: 212,017 discoveries on a spiral look like an iris.
 - **29 December 2026:** The infrared check of our misfit quasars is finished: 160 distances confirmed, nine of our own readings corrected.
 - **29 December 2026:** Black holes blow, and we never caught one swallowing: helium flies out in 54 of 19,040 quasars, and in none does it fall in.

@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-29 10:53",
+ "updated": "2026-12-29 12:50",
  "finds": [
+  {
+   "id": "wind-map",
+   "t": "The wind map: 1,472 storms of giant black holes",
+   "l": "We compared two visits to 19,321 quasars, years apart. Everything that stands still canceled out. What stayed is the wind.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/wind-map.md",
+   "d": "2026-12-29"
+  },
   {
    "id": "moon-eye",
    "t": "The eye that the Moon drew",
@@ -859,6 +868,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-29 12:50",
+   "id": "wind-map",
+   "t": "The wind map is here: 1,472 storms of giant black holes in one picture. 132 changes belong to winds at 10 to 20 percent of the speed of light."
+  },
+  {
    "d": "2026-12-29 10:53",
    "id": "moon-eye",
    "t": "The eye that the Moon drew: 212,017 discoveries on a spiral look like an iris."
@@ -912,11 +926,6 @@
    "d": "2026-12-28 22:33",
    "id": "misfiled-nebula",
    "t": "A dying star that was listed as a newborn one for 32 years"
-  },
-  {
-   "d": "2026-12-28 22:33",
-   "id": "growing-universe",
-   "t": "The universe is growing, and one picture of 410 real quasars shows it"
   }
  ]
 }
