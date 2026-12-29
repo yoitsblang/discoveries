@@ -29,7 +29,7 @@ In all we got the galaxy distance for 36 proven lenses. For 26 of them we found 
 
 ## What comes next
 
-- Weigh the dark matter in these galaxies, now that their distances are known.
+- Done the same evening: weigh the dark matter in these galaxies. See "We weighed 25 galaxies: two thirds is dark".
 
 ## The numbers
 

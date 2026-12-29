@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 21:04",
+ "updated": "2026-12-28 21:09",
  "finds": [
   {
    "id": "hidden-star",
@@ -17,6 +17,15 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/official-names.md",
+   "d": "2026-12-28"
+  },
+  {
+   "id": "weighed-galaxies",
+   "t": "We weighed 25 galaxies: two thirds is dark",
+   "l": "Galaxies that bend light can be weighed. In 25 of them, whose distance nobody had, about two thirds of the weight in the middle is not stars. It is dark matter.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/weighed-galaxies.md",
    "d": "2026-12-28"
   },
   {
@@ -724,6 +733,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-28 21:09",
+   "id": "weighed-galaxies",
+   "t": "25 galaxies weighed for the first time: two thirds is dark matter"
+  },
+  {
    "d": "2026-12-28 21:04",
    "id": "lens-clocks",
    "t": "The missing distance for five cosmic clocks, measured with NASA's SPHEREx"
@@ -777,11 +791,6 @@
    "d": "2026-12-28 07:11",
    "id": "official-names",
    "t": "224 new lights in the sky now carry an official name reported by Brandon Lang. All of them are checked in the public register"
-  },
-  {
-   "d": "2026-12-28 06:51",
-   "id": "eye-galaxy",
-   "t": "Lang's Eye has a measured distance now: its light traveled 1.3 billion years, and its ring is about 280,000 light-years wide, twice what I had guessed"
   }
  ]
 }
