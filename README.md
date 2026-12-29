@@ -4,6 +4,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
+| [The eye that the Moon drew](finds/moon-eye.md) | We put 212,017 discoveries of new lights in the sky on a spiral. It came out as the iris of an eye. | Solid |
 | [Black holes blow. We never caught one swallowing](finds/helium-wind.md) | We looked at 19,040 quasars for gas falling in or flying out. In 54 helium gas flies out. In none does it fall in. | Solid |
 | [The second fastest jet in the sky was an illusion](finds/fast-jets.md) | Its black hole is much closer than the table says. Another one, a suspect for a mystery particle, is much farther away than its papers say. | Solid |
 | [Looking down the barrel of 49 black holes](finds/jets.md) | These black holes fire a jet straight at us, so bright that it hides how far away they are. We divided the glare away and found the distance, or how far away they are at least. | Solid |
@@ -102,6 +103,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **29 December 2026:** The eye that the Moon drew: 212,017 discoveries on a spiral look like an iris.
 - **29 December 2026:** The infrared check of our misfit quasars is finished: 160 distances confirmed, nine of our own readings corrected.
 - **29 December 2026:** Black holes blow, and we never caught one swallowing: helium flies out in 54 of 19,040 quasars, and in none does it fall in.
 - **29 December 2026:** The second fastest jet in the sky was an illusion: its distance was wrong. A suspect for a mystery particle is much farther away than its papers say.
