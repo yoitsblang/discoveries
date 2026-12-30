@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 19:39",
+ "updated": "2026-12-29 19:40",
  "finds": [
   {
    "id": "wrong-name-tags",
@@ -895,6 +895,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-29 19:40",
+   "id": "jets",
+   "t": "The author of the jet table will run our check on the whole table"
+  },
+  {
    "d": "2026-12-29 19:39",
    "id": "wrong-name-tags",
    "t": "New: seven whole genomes and 108 animal references under the wrong name"
@@ -948,11 +953,6 @@
    "d": "2026-12-29 04:36",
    "id": "wrong-distances",
    "t": "NASA's galaxy database got our list of 202 quasars with a wrong distance."
-  },
-  {
-   "d": "2026-12-29 00:25",
-   "id": "dark-glow",
-   "t": "We checked the whole sky for a glow of dark matter. There is none."
   }
  ]
 }

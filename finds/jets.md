@@ -23,11 +23,11 @@ The galaxy is still there, faint under the glare. Old stars leave two dark notch
 - For 12 of the 29, the number already stood in the table of the DESI telescope. Nobody we could find had linked it to the jet.
 - The weak ones need a longer look with a big telescope.
 - An idea of ours about strange gamma rays failed, and we say so on the page.
-- No expert has checked it yet.
+- The author of the table has confirmed two of the cases so far. No other expert has checked them.
 
 ## What comes next
 
-- The author of the table goes through the other cases and may add an automatic check.
+- The author of the table runs our check on all 573 distances and wants to build it into the second paper.
 
 ## The numbers
 
