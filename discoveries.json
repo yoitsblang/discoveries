@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-30 17:58",
+ "updated": "2026-12-30 18:16",
  "finds": [
+  {
+   "id": "moving-dot",
+   "t": "Three hidden companions, given away by a moving dot",
+   "l": "Three stars looked like single dots. When they fade, the dot shifts to the side. In V542 Cygni I could then pull the dot apart: a steady third star sits right beside an erupting pair.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/moving-dot.md",
+   "d": "2026-12-30"
+  },
   {
    "id": "nova-film",
    "t": "Three star explosions, on film",
@@ -8,15 +17,6 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/nova-film.md",
-   "d": "2026-12-30"
-  },
-  {
-   "id": "moving-dot",
-   "t": "Two hidden companions, given away by a moving dot",
-   "l": "Two stars looked like single dots. When they fade, the dot shifts to the side. Something else is shining right next to them.",
-   "s": 2,
-   "a": "Space",
-   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/moving-dot.md",
    "d": "2026-12-30"
   },
   {
@@ -967,6 +967,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-30 18:16",
+   "id": "moving-dot",
+   "t": "New: the third star of V542 Cygni. Scientists suspected it in 2010 and couldn't see it. Now the blurred dot is pulled apart into two lights."
+  },
+  {
    "d": "2026-12-30 17:58",
    "id": "moving-dot",
    "t": "New: two hidden companions, given away by a dot that moves when the star fades. One belongs to a very hot dead star in a nebula."
@@ -1020,11 +1025,6 @@
    "d": "2026-12-30 10:02",
    "id": "two-surveys",
    "t": "Two surveys measured the same 353,062 quasars; for 1,239 they give completely different distances, and nearly half of those are one emission line read as another."
-  },
-  {
-   "d": "2026-12-30 08:56",
-   "id": "bone-genome",
-   "t": "Half the genome of the bone bacterium is rebuilt: it is 97.5 percent the same as a strain already grown in a dish, so it is not a new species, and nothing in it says it eats bone."
   }
  ]
 }

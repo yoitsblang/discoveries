@@ -30,10 +30,11 @@ For Nova Centauri I found no picture anywhere. This may be the first look at its
 - The true shape. A flat ring and a hollow ball fit about equally well.
 - For Nova Sagittarii one published speed, from the Keck telescope, is faster than mine and Hubble's. I can't explain that.
 - The earliest size of Nova Delphini is a fifth too big for the straight line.
+- That Nova Centauri's cloud grows is the least certain of the three.
 
 ## What comes next
 
-- About 20 more novae are fainter and need a new version of the program.
+- Fainter novae need a better program. A first try showed clouds everywhere, even at ordinary stars, so none of those counts.
 - I asked the scientist who measured Nova Delphini in 2013 whether a later picture exists.
 
 ## The numbers
