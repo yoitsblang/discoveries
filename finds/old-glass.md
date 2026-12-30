@@ -25,6 +25,7 @@ NASA's satellite TESS agrees too: 31 more eclipses should have been in its pictu
 - One of the 70 is wrong or doubtful, six more are weak. They are left out of the dates and named on the page.
 - On the plates three stars are clear to the eye. The other two pass the test but look weaker.
 - "Nobody reported it" means I found no report. That is no proof.
+- The first eclipse of the forecast, on 28 December, could not be scored: ASAS-SN's public measurements run behind, by 2 to 82 days depending on the star, median 19. Nothing is wrong with the prediction; the data for that night is not published yet. The scoring now waits for each star's own measurements to reach past its eclipse instead of counting days on a calendar. What counts as a hit was not touched, and the change was made while nothing had been scored at all.
 
 ## What comes next
 
