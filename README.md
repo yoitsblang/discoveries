@@ -4,6 +4,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
+| [A pneumonia germ filed as anthrax](finds/counted-up-germs.md) | 4,503 DNA samples have a miscounted or mistyped species number. Germs became beech trees, monkeys, corals and ants. | Solid |
 | [A songbird filed as a bacterium](finds/wrong-name-tags.md) | Whole genomes sit in the public archives under the wrong name. So do 108 official reference records of animals. | Solid |
 | [Two flowers in one genome](finds/two-plants-one-genome.md) | The official genome of the Shasta daisy is one fifth hollyhock. 22 more plants have the same kind of mix-up. | Solid |
 | [An aurora hidden in a map of galaxies](finds/thrown-away-sky.md) | A telescope looking at galaxies also catches the glow of our own sky, and that part is thrown away. We read 25 years of it. | Solid |
@@ -107,6 +108,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **29 December 2026:** news
 - **29 December 2026:** The gene collection and the ocean project have our lists
 - **29 December 2026:** The author of the jet table will run our check on the whole table
 - **29 December 2026:** New: seven whole genomes and 108 animal references under the wrong name

@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-29 19:53",
+ "updated": "2026-12-29 22:06",
  "finds": [
+  {
+   "id": "counted-up-germs",
+   "t": "A pneumonia germ filed as anthrax",
+   "l": "4,503 DNA samples have a miscounted or mistyped species number. Germs became beech trees, monkeys, corals and ants.",
+   "s": 3,
+   "a": "Life",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/counted-up-germs.md",
+   "d": "2026-12-29"
+  },
   {
    "id": "wrong-name-tags",
    "t": "A songbird filed as a bacterium",
@@ -895,6 +904,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-29 22:06",
+   "id": "counted-up-germs",
+   "t": "news"
+  },
+  {
    "d": "2026-12-29 19:53",
    "id": "wrong-name-tags",
    "t": "The gene collection and the ocean project have our lists"
@@ -948,11 +962,6 @@
    "d": "2026-12-29 08:27",
    "id": "nine-riddles",
    "t": "Nine bright dots had beaten professional astronomers. Five of them now have an answer."
-  },
-  {
-   "d": "2026-12-29 07:02",
-   "id": "hidden-giant",
-   "t": "One of the most powerful lights in the universe had been filed as an ordinary galaxy."
   }
  ]
 }
