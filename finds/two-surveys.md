@@ -1,6 +1,6 @@
 # 353,062 quasars measured twice, and the mistake behind half the clashes
 
-**Two sky surveys measured the same 353,062 quasars. For 1,239 they give completely different answers, and for nearly half of those we can name the exact mistake.**
+**Two sky surveys measured the same 370,406 quasars. For 4,340 they give completely different answers, and a third of those survive both surveys' own quality checks.**
 
 *Space. Solid: two separate ways of checking agree.*
 
@@ -16,11 +16,14 @@ We took the 1,239 serious ones and asked a simple question: if you divide one an
 
 And the two surveys fail in opposite directions. When the pair is carbon four read as Lyman alpha, SDSS gives the bigger distance 128 times out of 135. When it is hydrogen alpha read as the oxygen line, DESI gives the bigger distance 62 times out of 63. Each survey has its own characteristic way of being wrong.
 
+Then we asked the obvious next question: do the surveys' own quality flags catch this? They catch a lot. A spectrum SDSS has flagged disagrees with DESI 46 times more often than a clean one, so nobody should ignore that flag. But 1,343 of the 4,340 serious disagreements survive with both flags clean, and the mistakes left behind are the same mistakes in the same proportion: 46 percent of the clean ones sit on a line swap, against 43 percent of the flagged ones. A flag measures how well the fit matches the data, and a line swap fits beautifully. That is the whole problem.
+
 ## Why it matters
 
 - These are not obscure objects. They are in the public catalogues people build samples from, and a wrong distance on a quasar moves it by billions of light-years.
 - The fingerprint makes them findable. You do not need to re-measure a spectrum to spot this kind of error, you only need the two numbers and a pocket calculator.
 - Knowing that each survey fails in its own direction means you can predict which way a given catalogue leans before you check anything.
+- Everyone who builds a sample from these catalogues cuts on the quality flag and assumes the rest is safe. Two thirds of the bad cases do go away. The third that stays is invisible to that cut, and now there is a number for it.
 
 ## What is not proven
 
@@ -29,9 +32,11 @@ And the two surveys fail in opposite directions. When the pair is carbon four re
 - The two catalogues were matched by sky position at one arcsecond, so a few pairs could be two different objects. The surveys' own official cross-match list would settle it; the service that holds it refused every request all morning.
 - This covers the bright quasars the two surveys share. Fainter objects and other kinds of object were not tested.
 - Nobody outside has checked this yet.
+- The DESI side is graded only by its warning flag, because DESI's own confidence number is not served by the interface we used. A stricter DESI cut might remove more.
 
 ## What comes next
 
+- Send the 1,343 clean-flag cases to both survey teams, who can fix them at the source.
 - Get the official cross-match list and repeat the whole thing on it.
 - Look at the 671 clashes with no fingerprint and find out what they are.
 - Send the list to both survey teams, who can fix the entries at the source.
@@ -48,6 +53,9 @@ And the two surveys fail in opposite directions. When the pair is carbon four re
 | SDSS gives the larger distance | 915 of 1,239 (74 percent) |
 | Carbon four read as Lyman alpha | 135 cases, SDSS higher in 128 |
 | Hydrogen alpha read as the oxygen line | 63 cases, DESI higher in 62 |
+| Flagged spectra disagree more often by | 46 times (17.4 percent against 0.38) |
+| Serious disagreements left after a flag cut | 1,343 of 4,340 (30.9 percent) |
+| Line swaps among them, clean against flagged | 46.2 percent against 43.2 percent |
 
 ## The question we started with, and got wrong
 
@@ -62,6 +70,14 @@ The check that settled it was a plot, not a number. The disagreement rate climbs
 Redshift is measured as a ratio: the wavelength you see divided by the wavelength the line has at rest. So if two surveys pick different lines for the same single feature in the same spectrum, the two redshifts they report are locked to each other by the ratio of those two rest wavelengths. Carbon four sits at 1,549 angstrom and Lyman alpha at 1,216, so one answer will be 1.274 times the other in (1+z), to within the measuring noise.
 
 We tested all 54 pairs from nine common lines, with a tolerance of 0.4 percent. The set-level control matters more than any single match: a made-up list of 54 ratios spread over the same range picks up 25 real clashes by accident. The true list picks up 600. The excess is the result.
+
+## Why a quality flag cannot see this
+
+A quality flag answers one question: how well does the fitted model match the spectrum? If the fit is poor, the flag goes up. That catches noise, bad sky subtraction, a broken camera, a spectrum of nothing at all.
+
+A line swap is the opposite case. The program has put the wrong name on a real, strong, well-shaped emission peak. The fit is excellent. The flag has nothing to complain about. So the flag is blind to this failure by construction, and the measurement shows it: among the spectra the flag passes, the share of disagreements that are line swaps is the same as among the ones it rejects.
+
+We also wrote down the first version of this question, noticed it answered itself because the earlier sample had already thrown the flagged spectra away, and said so in the open before pulling the data again. Both the wrong question and the right one are in the rules file.
 
 ## Links
 

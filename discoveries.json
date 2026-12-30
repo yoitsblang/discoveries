@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 10:02",
+ "updated": "2026-12-30 10:12",
  "finds": [
   {
    "id": "goose-is-a-coot",
@@ -940,7 +940,7 @@
   {
    "id": "two-surveys",
    "t": "353,062 quasars measured twice, and the mistake behind half the clashes",
-   "l": "Two sky surveys measured the same 353,062 quasars. For 1,239 they give completely different answers, and for nearly half of those we can name the exact mistake.",
+   "l": "Two sky surveys measured the same 370,406 quasars. For 4,340 they give completely different answers, and a third of those survive both surveys' own quality checks.",
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/two-surveys.md",
@@ -948,6 +948,11 @@
   }
  ],
  "news": [
+  {
+   "d": "2026-12-30 10:12",
+   "id": "two-surveys",
+   "t": "The surveys' quality flags catch most of these errors but are blind to the commonest one: 1,343 serious disagreements survive with both flags clean."
+  },
   {
    "d": "2026-12-30 10:02",
    "id": "two-surveys",
@@ -1002,11 +1007,6 @@
    "d": "2026-12-29 10:53",
    "id": "moon-eye",
    "t": "The eye that the Moon drew: 212,017 discoveries on a spiral look like an iris."
-  },
-  {
-   "d": "2026-12-29 10:41",
-   "id": "misfits",
-   "t": "The infrared check of our misfit quasars is finished: 160 distances confirmed, nine of our own readings corrected."
   }
  ]
 }
