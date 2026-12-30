@@ -1,6 +1,6 @@
 # The goose that is a coot
 
-**89 animal genomes in the public library carry the DNA of another animal. Nobody had put a warning on them.**
+**89 animal genomes in the public library carry the DNA of another animal. The library shows no warning on them.**
 
 *Life. Solid: two separate ways of checking agree.*
 

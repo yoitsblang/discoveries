@@ -8,7 +8,7 @@
 
 Finsch's duck lived in New Zealand and is gone. Its DNA was read from an old bone. The last fifth of that record is not duck but a bacterium.
 
-We asked 5.2 million public DNA samples where else it has been seen. It turned up in skeletons from 31 digs in 14 countries, 300 to 9,200 years old.
+We asked 5.2 million public DNA samples where else it has been seen. It turned up at 31 digs in 14 countries, nearly always in teeth or bones, 300 to 9,200 years old.
 
 It is also in the ear bone of a Steller's sea cow, a giant that died out in the 1700s.
 
