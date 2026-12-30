@@ -4,6 +4,9 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
+| [The goose that is a coot](finds/goose-is-a-coot.md) | 89 animal genomes in the public library carry the DNA of another animal. Nobody had put a warning on them. | Solid |
+| [The bacterium in the extinct duck](finds/duck-bacterium.md) | The last fifth of an extinct duck's DNA record is a bacterium. The same one lives in old skeletons around the world. | Solid |
+| [Last meals](finds/last-meals.md) | The genome file of a vampire snail still holds its victims: a conger eel, a wrasse and a goby. | Solid |
 | [A pneumonia germ filed as anthrax](finds/counted-up-germs.md) | 4,503 DNA samples have a miscounted or mistyped species number. Germs became beech trees, monkeys, corals and ants. | Solid |
 | [A songbird filed as a bacterium](finds/wrong-name-tags.md) | Whole genomes sit in the public archives under the wrong name. So do 108 official reference records of animals. | Solid |
 | [Two flowers in one genome](finds/two-plants-one-genome.md) | The official genome of the Shasta daisy is one fifth hollyhock. 22 more plants have the same kind of mix-up. | Solid |
@@ -108,6 +111,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **30 December 2026:** Three new finds: 89 animal genomes that belong to another animal, a bacterium in the bones of an extinct duck, and the last meals hidden in genome files.
 - **29 December 2026:** news
 - **29 December 2026:** The gene collection and the ocean project have our lists
 - **29 December 2026:** The author of the jet table will run our check on the whole table
