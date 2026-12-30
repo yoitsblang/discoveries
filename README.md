@@ -108,10 +108,12 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [Animals with no dictionary of their own](finds/missing-tables.md) | Glass sponges, 910 insects and their relatives, and a family of comb jellies: the official list has no code table that fits them. | Solid |
 | [A fungus that swaps one word of DNA](finds/chytrids.md) | In one order of tiny water fungi, a word that means one thing everywhere else seems to mean another. | Strong |
 | [Half the genome of the bone bacterium, and what it turned out to be](finds/bone-genome.md) | We rebuilt 6.14 million letters of the bacterium that lives in old bones. It is not a new species, and nothing in it says it eats bone. | Solid |
+| [353,062 quasars measured twice, and the mistake behind half the clashes](finds/two-surveys.md) | Two sky surveys measured the same 353,062 quasars. For 1,239 they give completely different answers, and for nearly half of those we can name the exact mistake. | Solid |
 
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **30 December 2026:** Two surveys measured the same 353,062 quasars; for 1,239 they give completely different distances, and nearly half of those are one emission line read as another.
 - **30 December 2026:** Half the genome of the bone bacterium is rebuilt: it is 97.5 percent the same as a strain already grown in a dish, so it is not a new species, and nothing in it says it eats bone.
 - **30 December 2026:** Three new finds: 89 animal genomes that belong to another animal, a bacterium in the bones of an extinct duck, and the last meals hidden in genome files.
 - **29 December 2026:** news

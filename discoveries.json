@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 08:56",
+ "updated": "2026-12-30 10:02",
  "finds": [
   {
    "id": "goose-is-a-coot",
@@ -936,9 +936,23 @@
    "a": "Life",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/bone-genome.md",
    "d": "2026-12-30"
+  },
+  {
+   "id": "two-surveys",
+   "t": "353,062 quasars measured twice, and the mistake behind half the clashes",
+   "l": "Two sky surveys measured the same 353,062 quasars. For 1,239 they give completely different answers, and for nearly half of those we can name the exact mistake.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/two-surveys.md",
+   "d": "2026-12-30"
   }
  ],
  "news": [
+  {
+   "d": "2026-12-30 10:02",
+   "id": "two-surveys",
+   "t": "Two surveys measured the same 353,062 quasars; for 1,239 they give completely different distances, and nearly half of those are one emission line read as another."
+  },
   {
    "d": "2026-12-30 08:56",
    "id": "bone-genome",
@@ -993,11 +1007,6 @@
    "d": "2026-12-29 10:41",
    "id": "misfits",
    "t": "The infrared check of our misfit quasars is finished: 160 distances confirmed, nine of our own readings corrected."
-  },
-  {
-   "d": "2026-12-29 10:31",
-   "id": "helium-wind",
-   "t": "Black holes blow, and we never caught one swallowing: helium flies out in 54 of 19,040 quasars, and in none does it fall in."
   }
  ]
 }

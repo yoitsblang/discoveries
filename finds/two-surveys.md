@@ -1,0 +1,72 @@
+# 353,062 quasars measured twice, and the mistake behind half the clashes
+
+**Two sky surveys measured the same 353,062 quasars. For 1,239 they give completely different answers, and for nearly half of those we can name the exact mistake.**
+
+*Space. Solid: two separate ways of checking agree.*
+
+## In plain words
+
+A quasar's distance is read off its spectrum: you find a bright line of glowing gas, you see how far it has slid towards red, and that tells you how far away it is. The whole thing rests on knowing WHICH line you are looking at.
+
+Two surveys, DESI and SDSS, have both done this for the same 353,062 quasars. Almost always they agree. But 2,675 times they differ by more than one percent, and 1,239 of those are not small differences at all, they are completely different answers, as in one survey says three billion light-years and the other says eleven.
+
+We took the 1,239 serious ones and asked a simple question: if you divide one answer by the other, does the number you get match the ratio between two real emission lines? Because if survey A called a line Lyman alpha and survey B called the same line carbon four, the two distances come out in exactly that ratio, every time. It is a fingerprint.
+
+568 of the 1,239 carry such a fingerprint, which is 45.8 percent. The chance control, 500 made-up line lists run through the same code, catches 25 on average and at most 145. So this is not luck.
+
+And the two surveys fail in opposite directions. When the pair is carbon four read as Lyman alpha, SDSS gives the bigger distance 128 times out of 135. When it is hydrogen alpha read as the oxygen line, DESI gives the bigger distance 62 times out of 63. Each survey has its own characteristic way of being wrong.
+
+## Why it matters
+
+- These are not obscure objects. They are in the public catalogues people build samples from, and a wrong distance on a quasar moves it by billions of light-years.
+- The fingerprint makes them findable. You do not need to re-measure a spectrum to spot this kind of error, you only need the two numbers and a pocket calculator.
+- Knowing that each survey fails in its own direction means you can predict which way a given catalogue leans before you check anything.
+
+## What is not proven
+
+- For one single object the ratio says a line pair fits, not which survey got it wrong. The direction counts are a statement about the pile, not about any one quasar.
+- 671 of the 1,239 serious clashes have no named fingerprint. We do not know what went wrong there.
+- The two catalogues were matched by sky position at one arcsecond, so a few pairs could be two different objects. The surveys' own official cross-match list would settle it; the service that holds it refused every request all morning.
+- This covers the bright quasars the two surveys share. Fainter objects and other kinds of object were not tested.
+- Nobody outside has checked this yet.
+
+## What comes next
+
+- Get the official cross-match list and repeat the whole thing on it.
+- Look at the 671 clashes with no fingerprint and find out what they are.
+- Send the list to both survey teams, who can fix the entries at the source.
+
+## The numbers
+
+| | |
+|---|---|
+| Quasars measured by both surveys | 353,062 |
+| Disagree by more than 1 percent | 2,675 |
+| Completely different answers (over 10 percent) | 1,239 |
+| Of those, with a named line swap | 568 (45.8 percent) |
+| Same count from 500 made-up line lists | 25 on average, 145 at most |
+| SDSS gives the larger distance | 915 of 1,239 (74 percent) |
+| Carbon four read as Lyman alpha | 135 cases, SDSS higher in 128 |
+| Hydrogen alpha read as the oxygen line | 63 cases, DESI higher in 62 |
+
+## The question we started with, and got wrong
+
+This began with an argument about one single quasar, where the feature that decides its distance sits exactly where a telescope's blue and red cameras are joined together. So we asked the obvious next question: do the camera joins cause these errors generally?
+
+The first answer said yes, at better than six standard deviations. It was wrong. The control we had built was not an exact mirror of the test, so it was measuring something slightly easier. When we rebuilt the control to run through the identical code, the signal vanished: the real camera joins are beaten by 40 of 200 made-up joins.
+
+The check that settled it was a plot, not a number. The disagreement rate climbs smoothly from 0.3 percent to about 4 percent straight across both camera joins and keeps climbing past the far edge. Nothing happens at the joins. The rate tracks redshift, not hardware. We left that failure on the public page, with both mistakes, because the search that produced the real answer is the same search.
+
+## Why a ratio is proof
+
+Redshift is measured as a ratio: the wavelength you see divided by the wavelength the line has at rest. So if two surveys pick different lines for the same single feature in the same spectrum, the two redshifts they report are locked to each other by the ratio of those two rest wavelengths. Carbon four sits at 1,549 angstrom and Lyman alpha at 1,216, so one answer will be 1.274 times the other in (1+z), to within the measuring noise.
+
+We tested all 54 pairs from nine common lines, with a tolerance of 0.4 percent. The set-level control matters more than any single match: a made-up list of 54 ratios spread over the same range picks up 25 real clashes by accident. The true list picks up 600. The excess is the result.
+
+## Links
+
+- [The full page, list and code](https://github.com/yoitsblang/missed-explosions/blob/main/two_surveys/README.md)
+- [The 2,675 disagreements, as a table](https://github.com/yoitsblang/missed-explosions/blob/main/two_surveys/data/disagree_list.csv)
+- [The quasar distances work this grew out of](https://github.com/yoitsblang/missed-explosions/blob/main/quasar_distances/README.md)
+
+[All finds](../README.md)
