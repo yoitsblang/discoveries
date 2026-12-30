@@ -1,0 +1,72 @@
+# Three star explosions, on film
+
+**A satellite that never sent home real pictures of these stars still saw their debris grow. One cloud has been flying for five years and hasn't slowed down.**
+
+*Space. Solid: two separate ways of checking agree.*
+
+## In plain words
+
+A nova is an explosion on the surface of a small dead star. The debris flies off for years. From here it looks so tiny that you normally need Hubble or a giant telescope to see it.
+
+The Gaia satellite passed over these stars dozens of times. It only sent home thin strips of light, like looking through a cracked door. Each time the door was turned a little differently. Put enough strips together and you get the cloud.
+
+I did that for three novae. All three clouds grow, year by year.
+
+Nova Delphini went off in August 2013. A group of telescopes in California measured its speed in the first six weeks. Five years later my cloud still fits that speed. So nothing has braked it.
+
+Nova Sagittarii is the check. Hubble took its picture in 2017, and I get Hubble's size.
+
+For Nova Centauri I found no picture anywhere. This may be the first look at its debris.
+
+## Why it matters
+
+- The strips are public. They exist for a huge number of stars, so the same thing can be tried on many more.
+- How fast debris flies and whether it brakes tells how strong the blast was and what lies around the star.
+- With the true speed of the gas you could work out how far away the star is.
+
+## What is not proven
+
+- The bright knots and corners in the film aren't real. They come from the few directions the satellite looked from. Size, growth and the empty middle are what to trust.
+- The true shape. A flat ring and a hollow ball fit about equally well.
+- For Nova Sagittarii one published speed, from the Keck telescope, is faster than mine and Hubble's. I can't explain that.
+- The earliest size of Nova Delphini is a fifth too big for the straight line.
+
+## What comes next
+
+- About 20 more novae are fainter and need a new version of the program.
+- I asked the scientist who measured Nova Delphini in 2013 whether a later picture exists.
+
+## The numbers
+
+| | |
+|---|---|
+| Nova Delphini 2013, growth per year | 29.4 thousandths of an arcsecond |
+| The same, measured in 2013 | 28.5 |
+| Nova Sagittarii 2015 | 65 to 67 (Hubble: 67) |
+| Nova Centauri 2013 | About 90 to 130 |
+| Date of the Delphini blast, worked out backwards | 2013.59 (true: 2013.62) |
+| Ordinary stars tested | 128, biggest false cloud 4.6 percent of the light |
+
+## The three clouds
+
+The size and the empty middle are real. The knots are not.
+
+![Rebuilt from strips of the Gaia satellite. Data: ESA/Gaia/DPAC.](../img/nova_clouds.png)
+
+*Rebuilt from strips of the Gaia satellite. Data: ESA/Gaia/DPAC.*
+
+## Growing in a straight line
+
+Each dot is one season of strips.
+
+![Radius of the debris against time.](../img/nova_growth.png)
+
+*Radius of the debris against time.*
+
+## Links
+
+- [Numbers, tests and the film](https://github.com/yoitsblang/missed-explosions/blob/main/nova_debris/README.md)
+- [The 2013 measurement](https://arxiv.org/abs/1505.04852)
+- [The Hubble picture of Nova Sagittarii](https://arxiv.org/abs/2201.04179)
+
+[All finds](../README.md)

@@ -35,6 +35,8 @@ The fifth star has a rhythm. It gets brighter about every 230 days, and its heat
 
 ## What comes next
 
+- New clue from 30 December: one of the five, J1108-4952, turns bluer when it fades, just like the nebula Tol 26, which hides a very hot dead star. Dust can do that too, so a spectrum has to decide.
+- New clue from 30 December: one of the five, J1108-4952, turns bluer when it fades, just like the nebula Tol 26, which hides a very hot dead star. Dust can do that too, so a spectrum has to decide.
 - 1,039 more stars of this kind are still being downloaded and searched.
 - The star with the rhythm should be bright around late September 2027, give or take three weeks.
 - Then ask one team with a spectrograph to look at them.

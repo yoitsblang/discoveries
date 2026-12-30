@@ -1,6 +1,24 @@
 {
- "updated": "2026-12-30 14:34",
+ "updated": "2026-12-30 17:58",
  "finds": [
+  {
+   "id": "nova-film",
+   "t": "Three star explosions, on film",
+   "l": "A satellite that never sent home real pictures of these stars still saw their debris grow. One cloud has been flying for five years and hasn't slowed down.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/nova-film.md",
+   "d": "2026-12-30"
+  },
+  {
+   "id": "moving-dot",
+   "t": "Two hidden companions, given away by a moving dot",
+   "l": "Two stars looked like single dots. When they fade, the dot shifts to the side. Something else is shining right next to them.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/moving-dot.md",
+   "d": "2026-12-30"
+  },
   {
    "id": "goose-is-a-coot",
    "t": "The goose that is a coot",
@@ -949,6 +967,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-30 17:58",
+   "id": "nova-film",
+   "t": "New: the debris of three exploded stars, growing on film. One cloud still flies as fast as in its first weeks, five years later."
+  },
+  {
    "d": "2026-12-30 14:34",
    "id": "two-surveys",
    "t": "Taken back: the 41 objects with two \"good\" distances were our own mistake. We had mixed two editions of the DESI data, and the people who run the service spotted it. The main result was checked again and stands."
@@ -1002,11 +1025,6 @@
    "d": "2026-12-30 02:01",
    "id": "goose-is-a-coot",
    "t": "Three new finds: 89 animal genomes that belong to another animal, a bacterium in the bones of an extinct duck, and the last meals hidden in genome files."
-  },
-  {
-   "d": "2026-12-29 22:06",
-   "id": "counted-up-germs",
-   "t": "news"
   }
  ]
 }
