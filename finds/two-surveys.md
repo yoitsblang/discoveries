@@ -20,12 +20,15 @@ Then we asked the obvious next question: do the surveys' own quality flags catch
 
 Last step: can we say who is wrong? For ten of them, yes, and the proof is a picture. A quasar at that distance is a dot, because its galaxy is too far to see. A galaxy nearby is a visible smudge. We wrote that rule down before looking, with a control on objects the two surveys agree about: a bright smudge turns out to be a real far quasar 19 times in 25,747, which is 0.07 percent. Eight of the ten sit in Sloan's catalogue as quasars at the edge of the visible universe, redshift 4 to 6.6, and every one of them is a plain nearby galaxy. Two go the other way and Sloan is the one that is right.
 
+One more thing, found by counting afterwards rather than by a test, and we say so on the page. A quasar far enough away is used for a different job: the hydrogen clouds between us and it eat notches out of its light, and mapping those notches is one of the ways the expansion of the universe is measured. Whether a quasar is used that way is decided by its catalogue distance. DESI gives the span of that sample as redshift 1.77 to 4.16. So we asked how many of the disagreements straddle 1.77, and the answer is 1,242 of the 353,152 clean pairs. Then the surprise: all ten objects the picture test had decided are straddlers, which we did not choose. Two of them sit inside DESI's own range at 2.12 and 1.99 while the picture says they are ordinary galaxies at 0.33 and 0.27, both from hydrogen alpha being read as magnesium.
+
 ## Why it matters
 
 - These are not obscure objects. They are in the public catalogues people build samples from, and a wrong distance on a quasar moves it by billions of light-years.
 - The fingerprint makes them findable. You do not need to re-measure a spectrum to spot this kind of error, you only need the two numbers and a pocket calculator.
 - Knowing that each survey fails in its own direction means you can predict which way a given catalogue leans before you check anything.
 - Everyone who builds a sample from these catalogues cuts on the quality flag and assumes the rest is safe. Two thirds of the bad cases do go away. The third that stays is invisible to that cut, and now there is a number for it.
+- A wrong distance here is not just a wrong entry. It decides whether an object is used to measure the expansion of the universe at all.
 
 ## What is not proven
 
@@ -36,9 +39,11 @@ Last step: can we say who is wrong? For ten of them, yes, and the proof is a pic
 - Nobody outside has checked this yet.
 - The DESI side is graded only by its warning flag, because DESI's own confidence number is not served by the interface we used. A stricter DESI cut might remove more.
 - Ten objects out of 1,343. The picture test is sharp but narrow: it only speaks when the object is bright and clearly a smudge.
+- The straddle count was made after the data was in hand, so it is a count and not a test, and the page labels it that way. A straddle means the two surveys disagree, not that either is wrong. The real forest sample also applies cuts we cannot check from public files, so passing the distance condition is not the same as being in it.
 
 ## What comes next
 
+- Ask the DESI team whether the two objects inside the forest range are in the catalogue they actually used.
 - Find a way to decide the other 1,333.
 - Send the 1,343 clean-flag cases to both survey teams, who can fix them at the source.
 - Get the official cross-match list and repeat the whole thing on it.
@@ -62,6 +67,10 @@ Last step: can we say who is wrong? For ten of them, yes, and the proof is a pic
 | Line swaps among them, clean against flagged | 46.2 percent against 43.2 percent |
 | Cases the picture decides | 10, with 0.3 expected by chance |
 | Of those, Sloan entries at redshift 4 to 6.6 | 8, all nearby galaxies |
+| Pairs straddling the forest-sample edge at redshift 1.77 | 1,242 of 353,152 (0.35 percent) |
+| Of those, on a named line swap | 341 (27.5 percent) |
+| Decided objects that are straddlers | all 10 |
+| Decided against DESI inside its own forest range | 2 (at 2.12 and 1.99, really 0.33 and 0.27) |
 
 ## The question we started with, and got wrong
 
@@ -92,6 +101,16 @@ The rule had two halves. A bright smudge means the far answer is wrong. A dot me
 So the second half was thrown out along with the 141 verdicts it had produced, and only the ten from the working half are kept. That split was written down before the answers were read, which is the only reason it can be reported this way instead of being quietly dropped.
 
 For redshifts above 5 this kind of mistake is already known: Jha, Harikumar and Wadadekar went through Sloan's list of the most distant quasars in 2026 and found 125 nearby ones hiding in it, by eye. They published a count and one example, not a list, so we cannot say which of our six are theirs and we assume most are. What is new is a rule with a measured error rate instead of an eye, two objects below redshift 5 that their search leaves out, and two mistakes on the DESI side that nobody has looked for this way.
+
+## Where the ten decided objects land
+
+This part was not predicted in advance. We had the pairs already, and we asked a question the pairs could answer: how many of the disagreements cross the line that decides whether a quasar is used for the hydrogen-forest measurement. DESI's 2024 cosmology paper gives that span as redshift 1.77 to 4.16.
+
+1,242 of the 353,152 clean pairs cross 1.77. In 533 of them DESI's number puts the object in and Sloan's does not, in 709 it is the other way round, and 341 sit on a named line swap. Magnesium read as Lyman alpha is the commonest, 104 times.
+
+Then the part we did not arrange: every one of the ten objects the picture test had already decided is a crossing. Eight are Sloan entries above redshift 4 that are nearby galaxies. The other two are inside DESI's own range, both bright, both clearly extended, both with the same fingerprint of hydrogen alpha named as magnesium: J210200.43+000501.9, which DESI puts at 2.12 and the picture at 0.33, and J134748.07+404632.6, which DESI puts at 1.99 and the picture at 0.27.
+
+What this does not say: the published forest catalogue is not everything above 1.77. It applies further cuts, part of it is inspected by eye, and we cannot check those from public files. Only the two objects above are decided, and they are decided by the picture, not by the count.
 
 ## Links
 

@@ -113,6 +113,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **30 December 2026:** All ten quasars the picture test decided turn out to sit on the edge that decides whether an object is used to measure the expansion of the universe, and two of them are nearby galaxies inside DESI's range.
 - **30 December 2026:** Eight quasars listed by Sloan at the edge of the visible universe are nearby galaxies: the picture decides ten of the disagreements outright.
 - **30 December 2026:** The surveys' quality flags catch most of these errors but are blind to the commonest one: 1,343 serious disagreements survive with both flags clean.
 - **30 December 2026:** Two surveys measured the same 353,062 quasars; for 1,239 they give completely different distances, and nearly half of those are one emission line read as another.
