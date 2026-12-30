@@ -113,6 +113,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **30 December 2026:** DESI looked at 60,316 of these quasars twice. On 99 of them it contradicts itself by more than ten percent and marks both answers clean, and 60 of those are the same line-naming mistake. No second survey is needed to show it.
 - **30 December 2026:** The first eclipse of the star-pair forecast could not be scored yet: the public measurements from ASAS-SN run about three weeks behind, so the night of 28 December is not published. The scoring now waits for each star's own data instead of counting days.
 - **30 December 2026:** All ten quasars the picture test decided turn out to sit on the edge that decides whether an object is used to measure the expansion of the universe, and two of them are nearby galaxies inside DESI's range.
 - **30 December 2026:** Eight quasars listed by Sloan at the edge of the visible universe are nearby galaxies: the picture decides ten of the disagreements outright.

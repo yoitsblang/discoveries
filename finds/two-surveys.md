@@ -22,6 +22,10 @@ Last step: can we say who is wrong? For ten of them, yes, and the proof is a pic
 
 One more thing, found by counting afterwards rather than by a test, and we say so on the page. A quasar far enough away is used for a different job: the hydrogen clouds between us and it eat notches out of its light, and mapping those notches is one of the ways the expansion of the universe is measured. Whether a quasar is used that way is decided by its catalogue distance. DESI gives the span of that sample as redshift 1.77 to 4.16. So we asked how many of the disagreements straddle 1.77, and the answer is 1,242 of the 353,152 clean pairs. Then the surprise: all ten objects the picture test had decided are straddlers, which we did not choose. Two of them sit inside DESI's own range at 2.12 and 1.99 while the picture says they are ordinary galaxies at 0.33 and 0.27, both from hydrogen alpha being read as magnesium.
 
+And then the strongest piece, which needs only one survey. DESI looked at many of these quasars twice, on separate nights, with different exposure lengths. In the file we were already using there are 60,316 such repeat pairs. For 198 of them the same telescope, running the same program on the same object, came back with two answers that differ by more than one percent, for 99 by more than ten percent, and it marked both answers clean. Sixty of those 99 sit on a named line swap; 500 made-up line lists catch one. There is no position matching to argue with here and no second survey to blame.
+
+DESI only publishes one of the two, so these are not 99 wrong entries. We checked whether it keeps the better one. Of the 198, 33 also have a clean Sloan spectrum. Sloan is closer to the published value 20 times and closer to the one DESI threw away 13 times. For a coin toss that is p = 0.30. On the objects where DESI disagrees with itself, its choice of which answer to print is no better than a coin, and the longer exposure is not the winner either.
+
 ## Why it matters
 
 - These are not obscure objects. They are in the public catalogues people build samples from, and a wrong distance on a quasar moves it by billions of light-years.
@@ -29,6 +33,7 @@ One more thing, found by counting afterwards rather than by a test, and we say s
 - Knowing that each survey fails in its own direction means you can predict which way a given catalogue leans before you check anything.
 - Everyone who builds a sample from these catalogues cuts on the quality flag and assumes the rest is safe. Two thirds of the bad cases do go away. The third that stays is invisible to that cut, and now there is a number for it.
 - A wrong distance here is not just a wrong entry. It decides whether an object is used to measure the expansion of the universe at all.
+- A survey disagreeing with itself is the cleanest possible proof that the quality flag is not measuring what people use it for. Nothing can be blamed on matching two catalogues, because there is only one catalogue.
 
 ## What is not proven
 
@@ -40,6 +45,7 @@ One more thing, found by counting afterwards rather than by a test, and we say s
 - The DESI side is graded only by its warning flag, because DESI's own confidence number is not served by the interface we used. A stricter DESI cut might remove more.
 - Ten objects out of 1,343. The picture test is sharp but narrow: it only speaks when the object is bright and clearly a smudge.
 - The straddle count was made after the data was in hand, so it is a count and not a test, and the page labels it that way. A straddle means the two surveys disagree, not that either is wrong. The real forest sample also applies cuts we cannot check from public files, so passing the distance condition is not the same as being in it.
+- Objects that get observed twice are not a random sample of the survey, so none of these rates can be read as a rate for DESI as a whole. Sloan is a second opinion, not the truth, and in 6 of the 39 it agrees with neither DESI value. The 20-to-13 split rests on 33 objects and would move with a few more.
 
 ## What comes next
 
@@ -71,6 +77,11 @@ One more thing, found by counting afterwards rather than by a test, and we say s
 | Of those, on a named line swap | 341 (27.5 percent) |
 | Decided objects that are straddlers | all 10 |
 | Decided against DESI inside its own forest range | 2 (at 2.12 and 1.99, really 0.33 and 0.27) |
+| DESI quasars it measured twice, both clean | 60,316 pairs |
+| Pairs where DESI contradicts itself by over 10 percent | 99 |
+| Of those, on a named line swap | 60 (60.6 percent) |
+| Same count from 500 made-up line lists | 1 on average, 10 at most |
+| Sloan nearer DESI's published value | 20 of 33 (p = 0.30, no better than chance) |
 
 ## The question we started with, and got wrong
 
@@ -111,6 +122,18 @@ This part was not predicted in advance. We had the pairs already, and we asked a
 Then the part we did not arrange: every one of the ten objects the picture test had already decided is a crossing. Eight are Sloan entries above redshift 4 that are nearby galaxies. The other two are inside DESI's own range, both bright, both clearly extended, both with the same fingerprint of hydrogen alpha named as magnesium: J210200.43+000501.9, which DESI puts at 2.12 and the picture at 0.33, and J134748.07+404632.6, which DESI puts at 1.99 and the picture at 0.27.
 
 What this does not say: the published forest catalogue is not everything above 1.77. It applies further cuts, part of it is inspected by eye, and we cannot check those from public files. Only the two objects above are decided, and they are decided by the picture, not by the count.
+
+## One survey against itself
+
+Every comparison before this one needed two catalogues matched by sky position, and a reader can always answer: maybe they are not the same object, or maybe one survey is simply the worse one. Repeat observations remove both objections.
+
+DESI observed many quasars twice. In the clean-redshift file this work is built on, 60,316 rows share a position with another row to the last decimal place, on 56,833 distinct positions. DESI's own records show these are separate observations with different exposure times, usually one long and one short, not a stacked spectrum and its parts. Only 130 of the pairs give exactly the same number, so they really are two measurements.
+
+198 of them differ by more than one percent, 99 by more than ten, 64 by more than thirty. 66 of the 198 and 60 of the 99 sit on a ratio that a swapped line name would produce. The control, 500 made-up ratio lists of the same size, catches one on average and ten at worst. The commonest are carbon four read as Lyman alpha, hydrogen alpha read as magnesium, and oxygen two read as helium two.
+
+DESI prints only one of the two. Is it the better one? Of the 198, 39 also have a clean Sloan spectrum and 33 have both DESI rows on record. Sloan is nearer the published value 20 times and nearer the discarded one 13 times. That is p = 0.30, which is a coin toss, and the longer exposure is not winning either: the published rows averaged 1,748 seconds against 1,150. The sharpest single case is a quasar DESI prints at redshift 1.0041 that its own other observation and Sloan both put near 2.63.
+
+What this cannot say: objects picked for a second look are not a random sample, so no rate here is a rate for the survey. Sloan is a second opinion, not truth, and agrees with neither value in 6 of the 39. The three headline counts were worked out before the rule was written down, and the rules file says so.
 
 ## Links
 

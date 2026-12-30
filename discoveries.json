@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 11:46",
+ "updated": "2026-12-30 11:58",
  "finds": [
   {
    "id": "goose-is-a-coot",
@@ -949,6 +949,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-30 11:58",
+   "id": "two-surveys",
+   "t": "DESI looked at 60,316 of these quasars twice. On 99 of them it contradicts itself by more than ten percent and marks both answers clean, and 60 of those are the same line-naming mistake. No second survey is needed to show it."
+  },
+  {
    "d": "2026-12-30 11:46",
    "id": "old-glass",
    "t": "The first eclipse of the star-pair forecast could not be scored yet: the public measurements from ASAS-SN run about three weeks behind, so the night of 28 December is not published. The scoring now waits for each star's own data instead of counting days."
@@ -1002,11 +1007,6 @@
    "d": "2026-12-29 19:39",
    "id": "wrong-name-tags",
    "t": "New: seven whole genomes and 108 animal references under the wrong name"
-  },
-  {
-   "d": "2026-12-29 15:38",
-   "id": "two-plants-one-genome",
-   "t": "The official DNA of the Shasta daisy is one fifth hollyhock"
   }
  ]
 }
