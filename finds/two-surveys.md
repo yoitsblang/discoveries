@@ -170,15 +170,15 @@ Sloan can split its pairs by instrument, and DESI's cannot. Same spectrograph tw
 
 The mistake, kept in the open. The first Sloan run reported 7.4 percent. It was wrong: the code read Sloan's nineteen-digit object number through a decimal type that holds about sixteen digits, so different quasars were rounded onto one number and glued into repeats that are not repeats. A second script that read the number as a whole number returned 519 and 529 over the same files, which add to 1,048, and that is how it was caught. Nothing was published or posted from the wrong figure. The rule for anyone repeating this: never let a catalogue identifier of more than fifteen digits pass through a decimal number.
 
-## A correction we had to make the same afternoon
+## Withdrawn: 41 objects with two good answers
 
-This page said: DESI publishes one of the two, the row it marks primary, so the 99 are not 99 wrong published redshifts. It was checked on the 33 objects that also had a Sloan spectrum, and it held for all 33.
+For about an hour and a half on 30 December 2026 this page said that for 41 objects the SPARCL service, which hands out DESI's spectra, marks two contradictory redshifts as the primary one inside one survey phase and one program. That was our mistake.
 
-It does not hold in general. Asking the service for the primary flag, the survey phase, the program, the exposure time and the spectrum id of every row at all 198 positions: 97 of the 191 that answered have two or more rows marked primary whose redshifts differ by more than one per cent. 56 of those have the two primaries in different survey phases, which a per-phase flag would explain. 41 do not: same phase, same program, and in 48 of the 51 such pairs the same spectrum id and the same exposure time to the last decimal, with a clean flag on both.
+The query did not name a data release. The service holds DESI-EDR and DESI-DR1, and DR1 reduced the survey validation data again. So the same spectra came back twice, and each release had marked its own primary. The team that runs the service pointed it out when we asked. With DESI-DR1 alone, 40 of the 41 vanish. The last one, 149.156917 +1.876969, has two spectra with different exposure times.
 
-What we are not saying: this is the primary flag as the SPARCL service serves it, and not DESI's own column in its catalogue files, which we have not read. A per-phase definition there would explain the 56 and still not the 41. So it went out as a question to the people who run the service, not as a claim about the survey, and the list of 41 is public.
+What stands: the 60,316 repeats and the 198 disagreements were built from DESI-DR1 alone from the start. The 198 pairs sit at 191 positions. All 191 were asked again with the release fixed. In 191 of 191 the two clashing rows have different exposure times, so they are two observations. In 167 one of the two is primary, in 24 both are, always from different phases or programs. So the 99 serious clashes are not 99 wrong published redshifts.
 
-Why it is worth the trouble of correcting in public: keeping only the rows marked primary is the ordinary way to get one spectrum per object out of that service. Anyone who does that on these 41 targets gets two answers.
+The lesson: always name the data release when asking this service.
 
 ## Links
 
