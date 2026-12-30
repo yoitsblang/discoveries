@@ -108,11 +108,14 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [Animals with no dictionary of their own](finds/missing-tables.md) | Glass sponges, 910 insects and their relatives, and a family of comb jellies: the official list has no code table that fits them. | Solid |
 | [A fungus that swaps one word of DNA](finds/chytrids.md) | In one order of tiny water fungi, a word that means one thing everywhere else seems to mean another. | Strong |
 | [Half the genome of the bone bacterium, and what it turned out to be](finds/bone-genome.md) | We rebuilt 6.14 million letters of the bacterium that lives in old bones. It is not a new species, and nothing in it says it eats bone. | Solid |
-| [353,062 quasars measured twice, and the mistake behind half the clashes](finds/two-surveys.md) | Two sky surveys measured the same 370,406 quasars. For 4,340 they give completely different answers, and a third of those survive both surveys' own quality checks. | Solid |
+| [353,062 quasars measured twice, and the mistake behind half the clashes](finds/two-surveys.md) | Two sky surveys measured the same 370,406 quasars. For 4,340 they give completely different answers, a third of those survive both surveys' own quality checks, and each survey disagrees with itself at the same rate when handed the same quasar twice. | Solid |
 
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **30 December 2026:** Taken back: the 41 objects with two "good" distances were our own mistake. We had mixed two editions of the DESI data, and the people who run the service spotted it. The main result was checked again and stands.
+- **30 December 2026:** Withdrawn, see above: A correction, same afternoon: for 41 targets the service that serves DESI spectra returns two rows both marked as the good one, with distances that cannot both be right. We asked them whether we are reading the flag wrongly.
+- **30 December 2026:** Sloan disagrees with itself as often as DESI does, so the problem is the method, not one survey. And the first Sloan number we got was wrong: it is in the open on the page, with why.
 - **30 December 2026:** DESI looked at 60,316 of these quasars twice. On 99 of them it contradicts itself by more than ten percent and marks both answers clean, and 60 of those are the same line-naming mistake. No second survey is needed to show it.
 - **30 December 2026:** The first eclipse of the star-pair forecast could not be scored yet: the public measurements from ASAS-SN run about three weeks behind, so the night of 28 December is not published. The scoring now waits for each star's own data instead of counting days.
 - **30 December 2026:** All ten quasars the picture test decided turn out to sit on the edge that decides whether an object is used to measure the expansion of the universe, and two of them are nearby galaxies inside DESI's range.

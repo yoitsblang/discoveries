@@ -1,6 +1,6 @@
 # 353,062 quasars measured twice, and the mistake behind half the clashes
 
-**Two sky surveys measured the same 370,406 quasars. For 4,340 they give completely different answers, and a third of those survive both surveys' own quality checks.**
+**Two sky surveys measured the same 370,406 quasars. For 4,340 they give completely different answers, a third of those survive both surveys' own quality checks, and each survey disagrees with itself at the same rate when handed the same quasar twice.**
 
 *Space. Solid: two separate ways of checking agree.*
 
@@ -22,9 +22,19 @@ Last step: can we say who is wrong? For ten of them, yes, and the proof is a pic
 
 One more thing, found by counting afterwards rather than by a test, and we say so on the page. A quasar far enough away is used for a different job: the hydrogen clouds between us and it eat notches out of its light, and mapping those notches is one of the ways the expansion of the universe is measured. Whether a quasar is used that way is decided by its catalogue distance. DESI gives the span of that sample as redshift 1.77 to 4.16. So we asked how many of the disagreements straddle 1.77, and the answer is 1,242 of the 353,152 clean pairs. Then the surprise: all ten objects the picture test had decided are straddlers, which we did not choose. Two of them sit inside DESI's own range at 2.12 and 1.99 while the picture says they are ordinary galaxies at 0.33 and 0.27, both from hydrogen alpha being read as magnesium.
 
-And then the strongest piece, which needs only one survey. DESI looked at many of these quasars twice, on separate nights, with different exposure lengths. In the file we were already using there are 60,316 such repeat pairs. For 198 of them the same telescope, running the same program on the same object, came back with two answers that differ by more than one percent, for 99 by more than ten percent, and it marked both answers clean. Sixty of those 99 sit on a named line swap; 500 made-up line lists catch one. There is no position matching to argue with here and no second survey to blame.
+And then the strongest piece, which needs only one survey. DESI looked at many of these quasars twice, on separate nights, with different exposure lengths. In the file we were already using there are 60,316 such repeat pairs. For 198 of them the same telescope, with the same software on the same object, came back with two answers that differ by more than one percent, for 99 by more than ten percent, and it marked both answers clean. Sixty of those 99 sit on a named line swap; 500 made-up line lists catch one. There is no position matching to argue with here and no second survey to blame.
 
 DESI only publishes one of the two, so these are not 99 wrong entries. We checked whether it keeps the better one. Of the 198, 33 also have a clean Sloan spectrum. Sloan is closer to the published value 20 times and closer to the one DESI threw away 13 times. For a coin toss that is p = 0.30. On the objects where DESI disagrees with itself, its choice of which answer to print is no better than a coin, and the longer exposure is not the winner either.
+
+That would have been unfair if we had stopped there, because it measures one survey and leaves the other alone. So we ran exactly the same test on Sloan: its own repeat spectra, same pairing, same thresholds, same fingerprint, same control. Sloan disagrees with itself on 1,048 of 212,243 repeat pairs, which is 0.494 percent, against DESI's 198 of 60,316, which is 0.328 percent. The same size. So this is not DESI being the bad survey. Reading a redshift off a spectrum fails for roughly three to five objects in a thousand in both of the two biggest surveys there are, and the clean flag catches it in neither.
+
+Sloan can show one thing DESI's data cannot. It took its spectra with two different spectrographs and its files say which. A quasar observed twice on the same instrument disagrees with itself 0.291 percent of the time. Observed once on each instrument, 1.566 percent, five times as often, with a median of 684 days between the two looks. Same survey, same program, so no difference between teams explains it. Comparing two different instruments is exactly what comparing two surveys does on every object.
+
+One thing we got wrong and fixed before anything went out. The first Sloan run said 7.4 percent, twenty-two times DESI, and that would have been the headline. Sloan names each object with a nineteen-digit number, our code read the file with a routine that turns every column into a decimal number, and that kind of number only holds about sixteen digits. Neighbouring objects were rounded onto the same number, so two different quasars were counted as one object disagreeing with itself. We caught it because a second script that read the number as a whole number returned 519 and 529 over the same files, which add to 1,048 and not to 16,961. Two numbers that cannot both be right.
+
+And one thing we got wrong in public, for about an hour and a half this afternoon. We had written that for 41 objects the service that hands out DESI's spectra marks two contradictory distances as the good one. That was our mistake. DESI has published two editions of its data, and our question did not say which edition it wanted, so we got both. Each edition marks its own best spectrum, which is how it should be. We had asked the people who run the service, and they pointed it out. Asked again for one edition only, 40 of the 41 vanish, and the last one is nothing special. We then asked again about every one of the 191 places on our list, with the edition fixed: in all 191 the two clashing answers really are two separate observations, so the main result stands. In 167 of them one of the two is marked as the good one, in 24 both are, from different parts of the survey.
+
+One more result: the picture rule, the one with the measured error rate of 0.074 percent, turned on these self-clashes. We wrote the rule, the thresholds and the pass mark down before fetching a single image, and the pass mark was five. Of the 1,246 self-clashes only 58 fall in the range where the rule was tested. Of those, three have no object in the imaging, forty are not resolved, ten are resolved but too faint. Five are decided, which is exactly the pass mark, so we report it as weak and claim no rate from it. All five are the same mistake: hydrogen alpha, the strongest line in a nearby galaxy, read as an ultraviolet line. The clearest is a big bright elliptical galaxy, magnitude 16.2, that Sloan measured twice and recorded at 0.0581 and at 4.7232, both marked clean. Sloan prints the right one.
 
 ## Why it matters
 
@@ -46,6 +56,9 @@ DESI only publishes one of the two, so these are not 99 wrong entries. We checke
 - Ten objects out of 1,343. The picture test is sharp but narrow: it only speaks when the object is bright and clearly a smudge.
 - The straddle count was made after the data was in hand, so it is a count and not a test, and the page labels it that way. A straddle means the two surveys disagree, not that either is wrong. The real forest sample also applies cuts we cannot check from public files, so passing the distance condition is not the same as being in it.
 - Objects that get observed twice are not a random sample of the survey, so none of these rates can be read as a rate for DESI as a whole. Sloan is a second opinion, not the truth, and in 6 of the 39 it agrees with neither DESI value. The 20-to-13 split rests on 33 objects and would move with a few more.
+- Sloan's repeats are found by object identifier and DESI's by identical coordinates, which is the one way the two halves of the self-test are not identical. It was written down before the test ran.
+- The duplicate good-row flag is the one served by SPARCL. We did not read DESI's own catalogue files, so we cannot say the survey's own column behaves the same way. That is exactly what we asked the service.
+- Five decided objects is the bar and not a comfortable margin. Two of the five are only just over the resolved threshold and one sits on a bright star's bleed trail. All three facts are on the page and visible in the picture.
 
 ## What comes next
 
@@ -55,6 +68,8 @@ DESI only publishes one of the two, so these are not 99 wrong entries. We checke
 - Get the official cross-match list and repeat the whole thing on it.
 - Look at the 671 clashes with no fingerprint and find out what they are.
 - Send the list to both survey teams, who can fix the entries at the source.
+- Ask both teams whether the repeat disagreements are known to them, and whether either publishes a list.
+- Read DESI's own zall catalogue files and see whether its own primary column has the same duplicates.
 
 ## The numbers
 
@@ -82,6 +97,16 @@ DESI only publishes one of the two, so these are not 99 wrong entries. We checke
 | Of those, on a named line swap | 60 (60.6 percent) |
 | Same count from 500 made-up line lists | 1 on average, 10 at most |
 | Sloan nearer DESI's published value | 20 of 33 (p = 0.30, no better than chance) |
+| Sloan quasars it measured twice, both clean | 212,243 pairs |
+| Sloan contradicts itself by over 1 percent | 1,048 (0.494 percent) |
+| DESI contradicts itself by over 1 percent | 198 (0.328 percent) |
+| Sloan: two looks on the same spectrograph | 0.291 percent disagree |
+| Sloan: one look on each of its two spectrographs | 1.566 percent disagree |
+| Clashing DESI answers that really are two observations | 191 of 191 places |
+| Of those, same survey phase, same spectrum number, same exposure | 41 |
+| Their middle disagreement in (1+z) | 0.66, worst 3.33 |
+| Self-clashes the picture rule can reach | 58 of 1,246 |
+| Of those, decided | 5 (the pass mark set in advance was 5) |
 
 ## The question we started with, and got wrong
 
@@ -123,7 +148,7 @@ Then the part we did not arrange: every one of the ten objects the picture test 
 
 What this does not say: the published forest catalogue is not everything above 1.77. It applies further cuts, part of it is inspected by eye, and we cannot check those from public files. Only the two objects above are decided, and they are decided by the picture, not by the count.
 
-## One survey against itself
+## Each survey against itself
 
 Every comparison before this one needed two catalogues matched by sky position, and a reader can always answer: maybe they are not the same object, or maybe one survey is simply the worse one. Repeat observations remove both objections.
 
@@ -134,6 +159,26 @@ DESI observed many quasars twice. In the clean-redshift file this work is built 
 DESI prints only one of the two. Is it the better one? Of the 198, 39 also have a clean Sloan spectrum and 33 have both DESI rows on record. Sloan is nearer the published value 20 times and nearer the discarded one 13 times. That is p = 0.30, which is a coin toss, and the longer exposure is not winning either: the published rows averaged 1,748 seconds against 1,150. The sharpest single case is a quasar DESI prints at redshift 1.0041 that its own other observation and Sloan both put near 2.63.
 
 What this cannot say: objects picked for a second look are not a random sample, so no rate here is a rate for the survey. Sloan is a second opinion, not truth, and agrees with neither value in 6 of the 39. The three headline counts were worked out before the rule was written down, and the rules file says so.
+
+Then the fair half. The same test was run on Sloan, written down in the rules file before any Sloan number existed, together with the one difference that cannot be avoided: Sloan's repeats come from its own object identifier and DESI's from identical coordinates. The rules also promised that no outcome would get a softer word than another.
+
+Sloan: 212,243 repeat pairs on 121,086 objects, 1,048 differ by more than one percent (0.494 percent), 542 by more than ten (0.255), 335 by more than thirty (0.158); 224 of the 1,048 and 206 of the 542 on a named swap, control median 24, beaten 0 of 500. DESI: 0.328, 0.164 and 0.106 percent. One and a half times, not twenty-two times. The shape matches too: 40.9 percent of DESI's disagreements and 40.7 percent of Sloan's are small ones just over the threshold, and both pile up at the same two ratios, 1.27 and 2.30.
+
+So the finding is not that DESI is worse. It is that naming the lines in a spectrum fails at the same small rate in both of the largest surveys there are, and that the quality flag sees none of it. The page section was renamed to say that.
+
+Sloan can split its pairs by instrument, and DESI's cannot. Same spectrograph twice: 178,465 pairs, 0.291 percent disagree. One look on each of its two spectrographs: 33,778 pairs, 1.566 percent, five times as often, median 684 days apart. One survey and one pipeline on both sides of that split, so it is the instruments, not the teams. That is a reason to expect the two-survey rate earlier on this page to sit nearer the higher figure.
+
+The mistake, kept in the open. The first Sloan run reported 7.4 percent. It was wrong: the code read Sloan's nineteen-digit object number through a decimal type that holds about sixteen digits, so different quasars were rounded onto one number and glued into repeats that are not repeats. A second script that read the number as a whole number returned 519 and 529 over the same files, which add to 1,048, and that is how it was caught. Nothing was published or posted from the wrong figure. The rule for anyone repeating this: never let a catalogue identifier of more than fifteen digits pass through a decimal number.
+
+## A correction we had to make the same afternoon
+
+This page said: DESI publishes one of the two, the row it marks primary, so the 99 are not 99 wrong published redshifts. It was checked on the 33 objects that also had a Sloan spectrum, and it held for all 33.
+
+It does not hold in general. Asking the service for the primary flag, the survey phase, the program, the exposure time and the spectrum id of every row at all 198 positions: 97 of the 191 that answered have two or more rows marked primary whose redshifts differ by more than one per cent. 56 of those have the two primaries in different survey phases, which a per-phase flag would explain. 41 do not: same phase, same program, and in 48 of the 51 such pairs the same spectrum id and the same exposure time to the last decimal, with a clean flag on both.
+
+What we are not saying: this is the primary flag as the SPARCL service serves it, and not DESI's own column in its catalogue files, which we have not read. A per-phase definition there would explain the 56 and still not the 41. So it went out as a question to the people who run the service, not as a claim about the survey, and the list of 41 is public.
+
+Why it is worth the trouble of correcting in public: keeping only the rows marked primary is the ordinary way to get one spectrum per object out of that service. Anyone who does that on these 41 targets gets two answers.
 
 ## Links
 
