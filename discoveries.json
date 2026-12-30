@@ -1,6 +1,15 @@
 {
- "updated": "2026-12-29 15:38",
+ "updated": "2026-12-29 19:39",
  "finds": [
+  {
+   "id": "wrong-name-tags",
+   "t": "A songbird filed as a bacterium",
+   "l": "Whole genomes sit in the public archives under the wrong name. So do 108 official reference records of animals.",
+   "s": 3,
+   "a": "Life",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/wrong-name-tags.md",
+   "d": "2026-12-29"
+  },
   {
    "id": "two-plants-one-genome",
    "t": "Two flowers in one genome",
@@ -57,7 +66,7 @@
   },
   {
    "id": "jets",
-   "t": "Looking down the barrel of 49 black holes",
+   "t": "Looking down the barrel of 48 black holes",
    "l": "These black holes fire a jet straight at us, so bright that it hides how far away they are. We divided the glare away and found the distance, or how far away they are at least.",
    "s": 3,
    "a": "Space",
@@ -886,6 +895,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-29 19:39",
+   "id": "wrong-name-tags",
+   "t": "New: seven whole genomes and 108 animal references under the wrong name"
+  },
+  {
    "d": "2026-12-29 15:38",
    "id": "two-plants-one-genome",
    "t": "The official DNA of the Shasta daisy is one fifth hollyhock"
@@ -939,11 +953,6 @@
    "d": "2026-12-29 00:25",
    "id": "dark-glow",
    "t": "We checked the whole sky for a glow of dark matter. There is none."
-  },
-  {
-   "d": "2026-12-28 23:25",
-   "id": "gravity-colours",
-   "t": "Gravity bends radio waves and visible light by the same amount, checked at a galaxy full of dark matter."
   }
  ]
 }

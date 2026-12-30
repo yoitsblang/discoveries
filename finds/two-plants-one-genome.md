@@ -26,8 +26,8 @@ Another 51 are the wrong plant altogether. The record for ashwagandha is the Jer
 
 ## What comes next
 
-- Tell the people who run the collection.
-- Run the same check on the big projects that read whole genomes.
+- Wait for the answer of the people who run the collection. They were told on 29 December.
+- See how many of the records get corrected.
 
 ## The numbers
 
