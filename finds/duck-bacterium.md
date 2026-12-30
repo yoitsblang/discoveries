@@ -20,14 +20,12 @@ It is also in the ear bone of a Steller's sea cow, a giant that died out in the 
 
 ## What is not proven
 
-- We have only about 3,700 letters of this bacterium, not its whole genome.
-- We cannot see from the DNA whether it eats bone or only lives there.
+- Answered 30 Dec: we now have 6.14 million letters, and no sign that it eats bone. See "Half the genome of the bone bacterium".
 - Most digs with public DNA are in Europe, so the map leans that way.
 - No outside expert has checked this yet.
 
 ## What comes next
 
-- Look for more of its genome in the public bone samples.
 - Ask people who study old bones.
 
 ## The numbers
