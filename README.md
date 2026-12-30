@@ -115,6 +115,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **30 December 2026:** New: two hidden companions, given away by a dot that moves when the star fades. One belongs to a very hot dead star in a nebula.
 - **30 December 2026:** New: the debris of three exploded stars, growing on film. One cloud still flies as fast as in its first weeks, five years later.
 - **30 December 2026:** Taken back: the 41 objects with two "good" distances were our own mistake. We had mixed two editions of the DESI data, and the people who run the service spotted it. The main result was checked again and stands.
 - **30 December 2026:** Withdrawn, see above: A correction, same afternoon: for 41 targets the service that serves DESI spectra returns two rows both marked as the good one, with distances that cannot both be right. We asked them whether we are reading the flag wrongly.
