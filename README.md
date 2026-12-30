@@ -107,6 +107,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **29 December 2026:** The gene collection and the ocean project have our lists
 - **29 December 2026:** The author of the jet table will run our check on the whole table
 - **29 December 2026:** New: seven whole genomes and 108 animal references under the wrong name
 - **29 December 2026:** The official DNA of the Shasta daisy is one fifth hollyhock

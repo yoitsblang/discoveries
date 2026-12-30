@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 19:40",
+ "updated": "2026-12-29 19:53",
  "finds": [
   {
    "id": "wrong-name-tags",
@@ -895,6 +895,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-29 19:53",
+   "id": "wrong-name-tags",
+   "t": "The gene collection and the ocean project have our lists"
+  },
+  {
    "d": "2026-12-29 19:40",
    "id": "jets",
    "t": "The author of the jet table will run our check on the whole table"
@@ -948,11 +953,6 @@
    "d": "2026-12-29 07:02",
    "id": "hidden-giant",
    "t": "One of the most powerful lights in the universe had been filed as an ordinary galaxy."
-  },
-  {
-   "d": "2026-12-29 04:36",
-   "id": "wrong-distances",
-   "t": "NASA's galaxy database got our list of 202 quasars with a wrong distance."
   }
  ]
 }

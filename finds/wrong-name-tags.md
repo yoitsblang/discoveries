@@ -27,8 +27,9 @@ We also checked all 16,018 official reference mitochondria of animals. In 108 of
 
 ## What comes next
 
-- Tell the collection and the teams who own the records.
+- The collection and the ocean project have our lists since the evening of 29 December.
 - See how many of the names get corrected.
+- Tell the archive about the other whole genomes.
 
 ## The numbers
 
@@ -42,7 +43,7 @@ We also checked all 16,018 official reference mitochondria of animals. In 108 of
 
 ## Whole genomes
 
-Left is what the label says, right is what the DNA says. In three of the seven, the last digit of the species number was lost. The damselfish is number 50790. Without the zero it is 5079, and that is a mold.
+Left is what the label says, right is what the DNA says. Some lost the last digit of their species number. The damselfish is number 50790. Without the zero it is 5079, and that is a mold. In one large upload of ocean animals this happened to 7 of 253 samples.
 
 ![Photos: iNaturalist users, CC0, CC BY and CC BY-SA. All names are on the project page. Analysis: this project.](../img/nt_giants.jpg)
 
