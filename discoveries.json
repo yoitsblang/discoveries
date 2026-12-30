@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 10:12",
+ "updated": "2026-12-30 10:36",
  "finds": [
   {
    "id": "goose-is-a-coot",
@@ -949,6 +949,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-30 10:36",
+   "id": "two-surveys",
+   "t": "Eight quasars listed by Sloan at the edge of the visible universe are nearby galaxies: the picture decides ten of the disagreements outright."
+  },
+  {
    "d": "2026-12-30 10:12",
    "id": "two-surveys",
    "t": "The surveys' quality flags catch most of these errors but are blind to the commonest one: 1,343 serious disagreements survive with both flags clean."
@@ -1002,11 +1007,6 @@
    "d": "2026-12-29 12:50",
    "id": "wind-map",
    "t": "The wind map is here: 1,472 storms of giant black holes in one picture. 132 changes belong to winds at 10 to 20 percent of the speed of light."
-  },
-  {
-   "d": "2026-12-29 10:53",
-   "id": "moon-eye",
-   "t": "The eye that the Moon drew: 212,017 discoveries on a spiral look like an iris."
   }
  ]
 }

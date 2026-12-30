@@ -18,6 +18,8 @@ And the two surveys fail in opposite directions. When the pair is carbon four re
 
 Then we asked the obvious next question: do the surveys' own quality flags catch this? They catch a lot. A spectrum SDSS has flagged disagrees with DESI 46 times more often than a clean one, so nobody should ignore that flag. But 1,343 of the 4,340 serious disagreements survive with both flags clean, and the mistakes left behind are the same mistakes in the same proportion: 46 percent of the clean ones sit on a line swap, against 43 percent of the flagged ones. A flag measures how well the fit matches the data, and a line swap fits beautifully. That is the whole problem.
 
+Last step: can we say who is wrong? For ten of them, yes, and the proof is a picture. A quasar at that distance is a dot, because its galaxy is too far to see. A galaxy nearby is a visible smudge. We wrote that rule down before looking, with a control on objects the two surveys agree about: a bright smudge turns out to be a real far quasar 19 times in 25,747, which is 0.07 percent. Eight of the ten sit in Sloan's catalogue as quasars at the edge of the visible universe, redshift 4 to 6.6, and every one of them is a plain nearby galaxy. Two go the other way and Sloan is the one that is right.
+
 ## Why it matters
 
 - These are not obscure objects. They are in the public catalogues people build samples from, and a wrong distance on a quasar moves it by billions of light-years.
@@ -33,9 +35,11 @@ Then we asked the obvious next question: do the surveys' own quality flags catch
 - This covers the bright quasars the two surveys share. Fainter objects and other kinds of object were not tested.
 - Nobody outside has checked this yet.
 - The DESI side is graded only by its warning flag, because DESI's own confidence number is not served by the interface we used. A stricter DESI cut might remove more.
+- Ten objects out of 1,343. The picture test is sharp but narrow: it only speaks when the object is bright and clearly a smudge.
 
 ## What comes next
 
+- Find a way to decide the other 1,333.
 - Send the 1,343 clean-flag cases to both survey teams, who can fix them at the source.
 - Get the official cross-match list and repeat the whole thing on it.
 - Look at the 671 clashes with no fingerprint and find out what they are.
@@ -56,6 +60,8 @@ Then we asked the obvious next question: do the surveys' own quality flags catch
 | Flagged spectra disagree more often by | 46 times (17.4 percent against 0.38) |
 | Serious disagreements left after a flag cut | 1,343 of 4,340 (30.9 percent) |
 | Line swaps among them, clean against flagged | 46.2 percent against 43.2 percent |
+| Cases the picture decides | 10, with 0.3 expected by chance |
+| Of those, Sloan entries at redshift 4 to 6.6 | 8, all nearby galaxies |
 
 ## The question we started with, and got wrong
 
@@ -78,6 +84,14 @@ A quality flag answers one question: how well does the fitted model match the sp
 A line swap is the opposite case. The program has put the wrong name on a real, strong, well-shaped emission peak. The fit is excellent. The flag has nothing to complain about. So the flag is blind to this failure by construction, and the measurement shows it: among the spectra the flag passes, the share of disagreements that are line swaps is the same as among the ones it rejects.
 
 We also wrote down the first version of this question, noticed it answered itself because the earlier sample had already thrown the flagged spectra away, and said so in the open before pulling the data again. Both the wrong question and the right one are in the rules file.
+
+## Half the picture test worked and half of it did not
+
+The rule had two halves. A bright smudge means the far answer is wrong. A dot means the near answer is wrong. The control said the first half is almost never wrong, 0.07 percent, and that the second half is wrong more than half the time, because plenty of ordinary nearby quasars look like dots at that faintness.
+
+So the second half was thrown out along with the 141 verdicts it had produced, and only the ten from the working half are kept. That split was written down before the answers were read, which is the only reason it can be reported this way instead of being quietly dropped.
+
+For redshifts above 5 this kind of mistake is already known: Jha, Harikumar and Wadadekar went through Sloan's list of the most distant quasars in 2026 and found 125 nearby ones hiding in it, by eye. They published a count and one example, not a list, so we cannot say which of our six are theirs and we assume most are. What is new is a rule with a measured error rate instead of an eye, two objects below redshift 5 that their search leaves out, and two mistakes on the DESI side that nobody has looked for this way.
 
 ## Links
 
