@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 02:49",
+ "updated": "2026-12-31 07:34",
  "finds": [
   {
    "id": "hot-company",
@@ -13,11 +13,11 @@
   {
    "id": "jet-slide",
    "t": "When a black hole fades, its dot slides along its jet",
-   "l": "Big black holes shoot out thin jets. I checked 331 of them visit by visit: when one gets fainter, its dot of light moves a tiny bit along the jet, on average.",
-   "s": 2,
+   "l": "Big black holes shoot out thin jets. I checked 1,507 of them visit by visit, in two separate tests: when one gets fainter, its dot of light moves a tiny bit along the jet, on average.",
+   "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/jet-slide.md",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   {
    "id": "nova-film",
@@ -985,6 +985,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-31 07:34",
+   "id": "jet-slide",
+   "t": "The slide along the jet held up: 1,176 fresh black holes gave the same answer as the first 331"
+  },
+  {
    "d": "2026-12-31 02:49",
    "id": "hot-company",
    "t": "One of the four hot stars and its hidden partner are now shown to travel together, so the partner is no stranger in the background."
@@ -1038,11 +1043,6 @@
    "d": "2026-12-30 13:01",
    "id": "two-surveys",
    "t": "Withdrawn, see above: A correction, same afternoon: for 41 targets the service that serves DESI spectra returns two rows both marked as the good one, with distances that cannot both be right. We asked them whether we are reading the flag wrongly."
-  },
-  {
-   "d": "2026-12-30 12:35",
-   "id": "two-surveys",
-   "t": "Sloan disagrees with itself as often as DESI does, so the problem is the method, not one survey. And the first Sloan number we got was wrong: it is in the open on the page, with why."
   }
  ]
 }
