@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 07:55",
+ "updated": "2026-12-31 08:00",
  "finds": [
   {
    "id": "hot-company",
@@ -985,6 +985,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-31 08:00",
+   "id": "jet-slide",
+   "t": "A black hole whose flares seem to happen out in its jet (strong candidate)"
+  },
+  {
    "d": "2026-12-31 07:55",
    "id": "jet-slide",
    "t": "The flicker of a black hole tells where its dot should sit, checked with radio telescopes"
@@ -1038,11 +1043,6 @@
    "d": "2026-12-30 17:58",
    "id": "nova-film",
    "t": "New: the debris of three exploded stars, growing on film. One cloud still flies as fast as in its first weeks, five years later."
-  },
-  {
-   "d": "2026-12-30 14:34",
-   "id": "two-surveys",
-   "t": "Taken back: the 41 objects with two \"good\" distances were our own mistake. We had mixed two editions of the DESI data, and the people who run the service spotted it. The main result was checked again and stands."
   }
  ]
 }
