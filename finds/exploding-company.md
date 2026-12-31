@@ -12,7 +12,7 @@ There's an old question about how two stars get that close. One idea is that a t
 
 So I looked for close ones, in the new data of the Gaia satellite. Many dots that look like one star are really two. The trick was to compare the bright days with the dim days. If a steady star sits inside the dot, it has to come out the same every time, no matter what the flaring one does.
 
-It worked best for V345 Pavonis. In 1992 a team saw hints of a third star in its light. Now I can see it by itself. When the flaring pair gets covered for a few minutes, the quiet star is suddenly the brighter one, and it hasn't changed at all.
+It worked best for V345 Pavonis. In 1992 a team saw hints of a third star in its light. Now I can see it by itself. When part of the flaring pair gets covered in an eclipse, the quiet star is suddenly the brighter one, and it hasn't changed at all.
 
 Two others, VZ Sextantis and RX J0127, have a third star that I found no report of. In EM Cygni and CG Draconis an odd color in the light had puzzled people for years. It comes from a separate star next to them.
 
@@ -28,7 +28,7 @@ One surprise: the star people take for the "nova of 1855" is two stars, side by 
 
 - No telescope has taken a picture of the merged ones yet.
 - For one of the eleven (TCP J2056) I can't tell if the neighbor belongs to it, and one more (MGAB-V980) is likely but not certain.
-- I first made the case for MGAB-V980 sound stronger than it is. I noticed it myself and corrected the page half an hour later.
+- I first made the case for MGAB-V980 sound stronger than it is. I noticed it myself and corrected the page soon after.
 - The distances of the merged ones are rough, because the hidden star disturbs that measurement too.
 
 ## What comes next
@@ -57,7 +57,7 @@ Each dot is a group of days with about the same total light. Orange is the flari
 
 ## The two found first
 
-The same test for MGAB-V980 and TCP J2056. In the right picture the flaring star gets twenty times fainter than its neighbor when it's quiet.
+The same test for MGAB-V980 and TCP J2056. In the right picture the flaring star gets about ten times fainter than its neighbor when it's quiet.
 
 ![Data: ESA/Gaia/DPAC.](../img/exploding_company_1.png)
 
