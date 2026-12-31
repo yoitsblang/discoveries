@@ -4,6 +4,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
+| [Three stripped stars with a partner too far away to blame](finds/hot-company.md) | Some hot stars are the bare core of a giant that lost its skin. In three of them I found a second star hiding in the same dot of light, but it sits too far out to have pulled the skin off. | Strong |
 | [When a black hole fades, its dot slides along its jet](finds/jet-slide.md) | Big black holes shoot out thin jets. I checked 331 of them visit by visit: when one gets fainter, its dot of light moves a tiny bit along the jet, on average. | Strong |
 | [Six star explosions, measured from space](finds/nova-film.md) | A satellite that never sent home real pictures of these stars still saw their debris grow. One cloud has been flying for five years and hasn't slowed down. | Solid |
 | [Three hidden companions, given away by a moving dot](finds/moving-dot.md) | Three stars looked like single dots. When they fade, the dot shifts to the side. In V542 Cygni I could then pull the dot apart: a steady third star sits right beside an erupting pair. | Strong |
@@ -116,6 +117,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **30 December 2026:** Three hot stars with a hidden partner too far out to have stripped them. An astronomer in Sweden has been asked to check.
 - **30 December 2026:** New: when a black hole gets fainter, its dot of light slides along its jet. 331 tested, 24 of the 56 clear ones follow the jet, luck would give about 9.
 - **30 December 2026:** Three more star explosions with debris that can be measured: V5579 Sagittarii, V5592 Sagittarii and V2659 Cygni. I found no earlier picture of any of them.
 - **30 December 2026:** New: the third star of V542 Cygni. Scientists suspected it in 2010 and couldn't see it. Now the blurred dot is pulled apart into two lights.

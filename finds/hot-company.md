@@ -1,0 +1,57 @@
+# Three stripped stars with a partner too far away to blame
+
+**Some hot stars are the bare core of a giant that lost its skin. In three of them I found a second star hiding in the same dot of light, but it sits too far out to have pulled the skin off.**
+
+*Space. Strong: one proof is still missing.*
+
+## In plain words
+
+When a big old star loses its outer layers, a small, very hot core is left. The usual explanation is a partner star circling so close that it pulls the layers off.
+
+I searched hot stars for hidden partners, with a program I built here. Three of them are really two lights. They are so close together that Gaia's own list counts each pair as one star.
+
+In the best case the gap is still about 170 times the distance from the Earth to the Sun. From that far out, a partner can't strip a star by itself.
+
+So something else happened. Maybe there is a third star, very close in, that nobody has seen. Maybe two stars melted into one.
+
+## Why it matters
+
+- How these stars lose their skin is an open question. Pairs like these are the hard cases that an explanation has to handle.
+- The gap is less than a ten-thousandth of a degree. Hubble split only a few such stars, and not this close.
+
+## What is not proven
+
+- No telescope has taken a picture of these pairs yet, and nobody outside has checked them. I asked an astronomer in Sweden who works with the same data to run a separate test.
+- That the hot stars are stripped cores is read from their colours. There is no spectrum of them that I know of.
+- Two of the three are strong. In the third one the direction of the partner is not settled.
+
+## What comes next
+
+- Wait for the answer from Sweden.
+- Go on through the list of about 14,000 hot stars and count how often this happens.
+
+## The numbers
+
+| | |
+|---|---|
+| Pairs | 3 (two strong, one weaker) |
+| Gap in the sky | 0.11 to 0.14 arcseconds |
+| Real gap, best case | about 170 times Earth to Sun |
+| Scrambled data as good | 0 of 1,500 tries, for each star |
+| Gaia's own hint | points the same way within 1 to 4 degrees |
+| Test on a known pair | same gap and direction as Gaia's list |
+
+## Two stars in one dot
+
+The dots are the measured light, from ultraviolet on the left to infrared on the right. One star alone (grey) misses them. A hot star (blue) plus a cool one (orange) fits.
+
+![My figure with public data from Gaia, 2MASS and WISE.](../img/hot_company.png)
+
+*My figure with public data from Gaia, 2MASS and WISE.*
+
+## Links
+
+- [The full page, with the weak spots](https://github.com/yoitsblang/planet-finds/blob/main/hot-stars-with-company/README.md)
+- [The Swedish study of brighter pairs](https://arxiv.org/abs/2612.32202)
+
+[All finds](../README.md)

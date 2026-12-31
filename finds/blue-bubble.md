@@ -50,7 +50,7 @@ I measured 14 galaxies and 20 known nebulae the same way. Galaxies come out abou
 
 Green, red and near-infrared light, made into one color picture.
 
-![Light: DECaPS2 (Dark Energy Camera, Chile). Picture: this project.](../img/blue_bubble.png)
+![Light: DECaPS2 (Dark Energy Camera, Chile). Picture: this project.](../img/blue_bubble.jpg)
 
 *Light: DECaPS2 (Dark Energy Camera, Chile). Picture: this project.*
 
