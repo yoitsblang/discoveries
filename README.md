@@ -4,10 +4,10 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
-| [Four stripped stars with a partner too far away to blame](finds/hot-company.md) | Some hot stars are the bare core of a giant that lost its skin. In four of them I found a second star hiding in the same dot of light, but it sits too far out to have pulled the skin off. | Strong |
+| [Eleven stripped stars with a partner too far away to blame](finds/hot-company.md) | Some hot stars are the bare core of a giant that lost its skin. In eleven of them I found a second star hiding in the same dot of light, too far out to have pulled the skin off. A second, separate program sees all eleven. | Strong |
 | [When a black hole fades, its dot slides along its jet](finds/jet-slide.md) | Big black holes shoot out thin jets. I checked 1,507 of them visit by visit, in two separate tests: when one gets fainter, its dot of light moves a tiny bit along the jet, on average. | Solid |
 | [Six star explosions, measured from space](finds/nova-film.md) | A satellite that never sent home real pictures of these stars still saw their debris grow. One cloud has been flying for five years and hasn't slowed down. | Solid |
-| [Three hidden companions, given away by a moving dot](finds/moving-dot.md) | Three stars looked like single dots. When they fade, the dot shifts to the side. In V542 Cygni I could then pull the dot apart: a steady third star sits right beside an erupting pair. | Strong |
+| [Four hidden companions, given away by a moving dot](finds/moving-dot.md) | Four stars looked like single dots. When they fade, the dot shifts to the side. In V542 Cygni I could then pull the dot apart: a steady third star sits right beside an erupting pair. A second program now sees it too. | Strong |
 | [The goose that is a coot](finds/goose-is-a-coot.md) | 89 animal genomes in the public library carry the DNA of another animal. The library shows no warning on them. | Solid |
 | [The bacterium in the extinct duck](finds/duck-bacterium.md) | The last fifth of an extinct duck's DNA record is a bacterium. The same one lives in old skeletons around the world. | Solid |
 | [Last meals](finds/last-meals.md) | The genome file of a vampire snail still holds its victims: a conger eel, a wrasse and a goby. | Solid |
@@ -117,6 +117,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **31 December 2026:** Someone else's program confirms all my hot star pairs. There are eleven now, and in six of them the two stars travel together
 - **31 December 2026:** A black hole whose flares seem to happen out in its jet (strong candidate)
 - **31 December 2026:** The flicker of a black hole tells where its dot should sit, checked with radio telescopes
 - **31 December 2026:** The slide along the jet held up: 1,176 fresh black holes gave the same answer as the first 331

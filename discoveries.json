@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31 08:00",
+ "updated": "2026-12-31 08:31",
  "finds": [
   {
    "id": "hot-company",
-   "t": "Four stripped stars with a partner too far away to blame",
-   "l": "Some hot stars are the bare core of a giant that lost its skin. In four of them I found a second star hiding in the same dot of light, but it sits too far out to have pulled the skin off.",
+   "t": "Eleven stripped stars with a partner too far away to blame",
+   "l": "Some hot stars are the bare core of a giant that lost its skin. In eleven of them I found a second star hiding in the same dot of light, too far out to have pulled the skin off. A second, separate program sees all eleven.",
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hot-company.md",
@@ -30,8 +30,8 @@
   },
   {
    "id": "moving-dot",
-   "t": "Three hidden companions, given away by a moving dot",
-   "l": "Three stars looked like single dots. When they fade, the dot shifts to the side. In V542 Cygni I could then pull the dot apart: a steady third star sits right beside an erupting pair.",
+   "t": "Four hidden companions, given away by a moving dot",
+   "l": "Four stars looked like single dots. When they fade, the dot shifts to the side. In V542 Cygni I could then pull the dot apart: a steady third star sits right beside an erupting pair. A second program now sees it too.",
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/moving-dot.md",
@@ -985,6 +985,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-31 08:31",
+   "id": "hot-company",
+   "t": "Someone else's program confirms all my hot star pairs. There are eleven now, and in six of them the two stars travel together"
+  },
+  {
    "d": "2026-12-31 08:00",
    "id": "jet-slide",
    "t": "A black hole whose flares seem to happen out in its jet (strong candidate)"
@@ -1038,11 +1043,6 @@
    "d": "2026-12-30 17:58",
    "id": "moving-dot",
    "t": "New: two hidden companions, given away by a dot that moves when the star fades. One belongs to a very hot dead star in a nebula."
-  },
-  {
-   "d": "2026-12-30 17:58",
-   "id": "nova-film",
-   "t": "New: the debris of three exploded stars, growing on film. One cloud still flies as fast as in its first weeks, five years later."
   }
  ]
 }

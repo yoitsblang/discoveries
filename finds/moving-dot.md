@@ -1,6 +1,6 @@
-# Three hidden companions, given away by a moving dot
+# Four hidden companions, given away by a moving dot
 
-**Three stars looked like single dots. When they fade, the dot shifts to the side. In V542 Cygni I could then pull the dot apart: a steady third star sits right beside an erupting pair.**
+**Four stars looked like single dots. When they fade, the dot shifts to the side. In V542 Cygni I could then pull the dot apart: a steady third star sits right beside an erupting pair. A second program now sees it too.**
 
 *Space. Strong: one proof is still missing.*
 
@@ -16,6 +16,8 @@ The second find is Tol 26, a small glowing nebula with a very hot dead star in i
 
 The third is V2690 Cygni, a pair of stars that erupts again and again. A third star seems to stand next to the pair. I found no earlier report of it.
 
+The fourth is new: a star without a name that flickers with no clock, J0721-2657. A faint, steady light sits right next to it. Three separate ways of measuring put it in the same spot.
+
 ## Why it matters
 
 - The best known nebula of this kind, EGB 6, has a partner that Hubble could see apart from its star. A second case would show whether they share the same story.
@@ -24,7 +26,8 @@ The third is V2690 Cygni, a pair of stars that erupts again and again. A third s
 
 ## What is not proven
 
-- No second telescope has checked it yet. Hubble's pictures of Tol 26 can't show a gap this small.
+- V542 Cygni and the new fourth one were checked with an astronomer's own program, and it agrees. But it uses the same satellite data. No second telescope has looked yet. Hubble's pictures of Tol 26 can't show a gap this small.
+- The faint light next to the fourth star could be a stranger far behind it. That happens in about 1 of 8,000 cases, and I searched 944.
 - The gaps are at least this big. They could be bigger.
 - What kind of star the third one beside V2690 Cygni is.
 - I couldn't search one of the big star catalogues with a program, so somebody may know one of them.
@@ -42,6 +45,8 @@ The third is V2690 Cygni, a pair of stars that erupts again and again. A third s
 | Stars searched | 944 |
 | Hits, and hits with shuffled data | 16 and 1 (a weak one) |
 | V542 Cygni, gap | 0.12 arcseconds, like a coin seen from 25 miles away |
+| V542 Cygni, second program | same gap (0.122), same line (115 degrees) |
+| J0721-2657, gap | 0.09 arcseconds, the neighbour is about ten times fainter |
 | V542 Cygni, third star | Magnitude 17.4, steady within 3 percent |
 | Tol 26, gap | 4.1 thousandths of an arcsecond, about 5.6 times the Earth-Sun distance |
 | V2690 Cygni, gap | 3.6 thousandths, about 2 times the Earth-Sun distance |
@@ -68,5 +73,6 @@ Left end: star bright. Right end: star faint. Each dot is one visit of the satel
 - [Numbers and tests](https://github.com/yoitsblang/planet-finds/blob/main/hidden-companions/README.md)
 - [The team that suspected it in 2010](https://arxiv.org/abs/1009.1265)
 - [The study of 2018](https://arxiv.org/abs/1807.11707)
+- [The program I used for the check](https://github.com/ivh/gaia-binaries)
 
 [All finds](../README.md)
