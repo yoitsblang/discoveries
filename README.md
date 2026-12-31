@@ -117,6 +117,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **31 December 2026:** The flicker of a black hole tells where its dot should sit, checked with radio telescopes
 - **31 December 2026:** The slide along the jet held up: 1,176 fresh black holes gave the same answer as the first 331
 - **31 December 2026:** One of the four hot stars and its hidden partner are now shown to travel together, so the partner is no stranger in the background.
 - **30 December 2026:** A fourth pair, and this one is a known stripped star: PG 1536+097B. Its partner looks like our Sun.
