@@ -54,5 +54,6 @@ Left: the light goes up and down every 21.9 hours, stronger in red. Right: the d
 
 - [The full page](https://github.com/yoitsblang/planet-finds/blob/main/hot-stars-with-company/README.md)
 - [The DESI list of white dwarfs](https://arxiv.org/abs/2609.04314)
+- [The second trio, J1424-0726](https://github.com/yoitsblang/planet-finds/blob/main/exploding-white-dwarfs-with-company/README.md)
 
 [All finds](../README.md)
