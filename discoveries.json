@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 13:58",
+ "updated": "2026-12-31 14:25",
  "finds": [
   {
    "id": "hot-company",
@@ -994,6 +994,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-31 14:25",
+   "id": "black-hole-company",
+   "t": "The seven brightest black hole systems are now tested with made-up stars too: 21 of 21 found, and still no third star"
+  },
+  {
    "d": "2026-12-31 13:58",
    "id": "black-hole-company",
    "t": "I checked 113 of Gaia's quiet black hole systems and candidates for a third star close by. Only BH42 has one, and that was known"
@@ -1047,11 +1052,6 @@
    "d": "2026-12-30 22:49",
    "id": "hot-company",
    "t": "Three hot stars with a hidden partner too far out to have stripped them. An astronomer in Sweden has been asked to check."
-  },
-  {
-   "d": "2026-12-30 21:29",
-   "id": "jet-slide",
-   "t": "New: when a black hole gets fainter, its dot of light slides along its jet. 331 tested, 24 of the 56 clear ones follow the jet, luck would give about 9."
   }
  ]
 }

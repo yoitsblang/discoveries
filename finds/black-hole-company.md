@@ -16,20 +16,20 @@ To see what a "none" is worth, I put made-up stars into the real images. At a me
 
 ## Why it matters
 
-- If third stars were common there, that would say something about where these pairs are born. Now there is a number: of the solid cases fainter than magnitude 13, at most about 14 in 100 can have one at a medium distance.
+- If third stars were common there, that would say something about where these pairs are born. Now there is a number: of the solid cases, at most about 11 in 100 can have one at a medium distance.
 - Whoever builds a computer model of such pairs can test it against this.
 
 ## What is not proven
 
 - Very faint third stars, very close ones and much wider ones would be missed. The computer models put most of them much further out than I can see.
-- The seven brightest systems went through another version of the program, and I did not test that one with made-up stars.
+- At first I had searched the seven brightest systems only half as far out as I thought, and without made-up stars. I made up for both on the same day. The result stayed the same.
 - Of the 113, only 26 are on the solid list. Many of the others are probably not black holes at all.
 - No published search of this kind turned up when I looked. That doesn't prove nobody did one.
 
 ## What comes next
 
 - Wait for an answer from Kareem El-Badry at Caltech, who found many of these black holes. The result went there on 31 December.
-- Test the seven brightest ones with made-up stars too.
+- Look at the 43 bright candidates that Gaia itself does not call solid.
 
 ## The numbers
 
@@ -40,7 +40,8 @@ To see what a "none" is worth, I put made-up stars into the real images. At a me
 | Gap at BH42 | 353.5 thousandths of an arcsecond, the astronomers have 354 |
 | Its share of the light | 4.5 percent, the astronomers have 4.4 |
 | Made-up stars found (3 percent of the light, 0.15 arcseconds) | 96 of 106 |
-| The same for the solid cases | 20 of 21 |
+| The same test on the seven bright systems | 21 of 21 found |
+| Solid cases where such a star would show | 25 of 26 |
 | Reach | about 100 to 400 times the distance from Earth to the Sun, at a typical distance |
 
 ## One orange dot
