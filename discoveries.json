@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 18:16",
+ "updated": "2026-12-30 19:40",
  "finds": [
   {
    "id": "moving-dot",
@@ -12,7 +12,7 @@
   },
   {
    "id": "nova-film",
-   "t": "Three star explosions, on film",
+   "t": "Six star explosions, measured from space",
    "l": "A satellite that never sent home real pictures of these stars still saw their debris grow. One cloud has been flying for five years and hasn't slowed down.",
    "s": 3,
    "a": "Space",
@@ -967,6 +967,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-30 19:40",
+   "id": "nova-film",
+   "t": "Three more star explosions with debris that can be measured: V5579 Sagittarii, V5592 Sagittarii and V2659 Cygni. I found no earlier picture of any of them."
+  },
+  {
    "d": "2026-12-30 18:16",
    "id": "moving-dot",
    "t": "New: the third star of V542 Cygni. Scientists suspected it in 2010 and couldn't see it. Now the blurred dot is pulled apart into two lights."
@@ -1020,11 +1025,6 @@
    "d": "2026-12-30 10:12",
    "id": "two-surveys",
    "t": "The surveys' quality flags catch most of these errors but are blind to the commonest one: 1,343 serious disagreements survive with both flags clean."
-  },
-  {
-   "d": "2026-12-30 10:02",
-   "id": "two-surveys",
-   "t": "Two surveys measured the same 353,062 quasars; for 1,239 they give completely different distances, and nearly half of those are one emission line read as another."
   }
  ]
 }

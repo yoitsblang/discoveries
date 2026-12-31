@@ -8,7 +8,7 @@
 
 Picture two lamps far away, so close together that you see one light. One of them flickers. Each time it goes dim, the light seems to jump a little toward the other lamp. That jump tells you there are two.
 
-The Gaia satellite measures places so well that it can see jumps like that. I looked for them in 444 changing stars.
+The Gaia satellite measures places so well that it can see jumps like that. I looked for them in 944 changing stars.
 
 The clearest find is V542 Cygni, a pair of stars that erupts again and again. In 2010 a team saw a third star in its rainbow of light, but in their pictures it was all one dot. My search didn't know that, and it pointed to a second light right there. Then I pulled the blurred dot apart. One light stays the same within 3 percent, the other one flickers. That is just what a normal star next to an erupting pair should do.
 
@@ -39,8 +39,8 @@ The third is V2690 Cygni, a pair of stars that erupts again and again. A third s
 
 | | |
 |---|---|
-| Stars searched | 444 |
-| Hits, and hits with shuffled data | 11 and 0 |
+| Stars searched | 944 |
+| Hits, and hits with shuffled data | 16 and 1 (a weak one) |
 | V542 Cygni, gap | 0.12 arcseconds, like a coin seen from 25 miles away |
 | V542 Cygni, third star | Magnitude 17.4, steady within 3 percent |
 | Tol 26, gap | 4.1 thousandths of an arcsecond, about 5.6 times the Earth-Sun distance |

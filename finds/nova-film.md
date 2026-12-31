@@ -1,4 +1,4 @@
-# Three star explosions, on film
+# Six star explosions, measured from space
 
 **A satellite that never sent home real pictures of these stars still saw their debris grow. One cloud has been flying for five years and hasn't slowed down.**
 
@@ -18,6 +18,8 @@ Nova Sagittarii is the check. Hubble took its picture in 2017, and I get Hubble'
 
 For Nova Centauri I found no picture anywhere. This may be the first look at its debris.
 
+Then I went for fainter ones. My first try showed clouds everywhere, even around ordinary stars. That was leftover light of the sky. With that light taken out, 26 ordinary stars look like plain dots again, and three more novae don't: V5579 Sagittarii, V5592 Sagittarii and V2659 Cygni. I found no earlier picture of any of them.
+
 ## Why it matters
 
 - The strips are public. They exist for a huge number of stars, so the same thing can be tried on many more.
@@ -31,10 +33,11 @@ For Nova Centauri I found no picture anywhere. This may be the first look at its
 - For Nova Sagittarii one published speed, from the Keck telescope, is faster than mine and Hubble's. I can't explain that.
 - The earliest size of Nova Delphini is a fifth too big for the straight line.
 - That Nova Centauri's cloud grows is the least certain of the three.
+- The three faint clouds are real, but their exact speed isn't settled. For V2659 Cygni it isn't even proven yet that it grows.
 
 ## What comes next
 
-- Fainter novae need a better program. A first try showed clouds everywhere, even at ordinary stars, so none of those counts.
+- A picture from Hubble or a big telescope could check the three faint ones.
 - I asked the scientist who measured Nova Delphini in 2013 whether a later picture exists.
 
 ## The numbers
@@ -46,7 +49,8 @@ For Nova Centauri I found no picture anywhere. This may be the first look at its
 | Nova Sagittarii 2015 | 65 to 67 (Hubble: 67) |
 | Nova Centauri 2013 | About 90 to 130 |
 | Date of the Delphini blast, worked out backwards | 2013.59 (true: 2013.62) |
-| Ordinary stars tested | 128, biggest false cloud 4.6 percent of the light |
+| Ordinary stars tested | 128 bright ones, 26 faint ones |
+| Fainter three, growth per year | About 15, 19 and 14 thousandths of an arcsecond |
 
 ## The three clouds
 
@@ -63,6 +67,14 @@ Each dot is one season of strips.
 ![Radius of the debris against time.](../img/nova_growth.png)
 
 *Radius of the debris against time.*
+
+## The three fainter ones
+
+The line shows even growth since the day of the explosion.
+
+![Radius of the debris against time. Data: ESA/Gaia/DPAC.](../img/nova_growth_faint.png)
+
+*Radius of the debris against time. Data: ESA/Gaia/DPAC.*
 
 ## Links
 
