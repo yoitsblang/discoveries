@@ -32,6 +32,7 @@ One of the cool partners also spins very fast: once in 2.8 days, when an old sta
 - 26 of the 49 new ones have a very faint partner, close to the limit of what the program can see.
 - Most of the 65 are called hot from their light and colours. Only for ten a spectrum shows that they really are stripped stars.
 - A fast star can also just be young, or have a close partner of its own. Only a spectrum can tell.
+- One of my first eleven is not a stripped star but a white dwarf, and there are three stars in it, not two. It has its own entry here now.
 
 ## What comes next
 

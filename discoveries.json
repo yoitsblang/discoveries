@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 15:30",
+ "updated": "2026-12-31 15:39",
  "finds": [
   {
    "id": "hot-company",
@@ -8,6 +8,15 @@
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hot-company.md",
+   "d": "2026-12-31"
+  },
+  {
+   "id": "third-star",
+   "t": "A hidden third star next to a white dwarf",
+   "l": "Other astronomers had just found that this dot of light is a white dwarf heating a red dwarf beside it. I found that a third star sits in the same dot.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/third-star.md",
    "d": "2026-12-31"
   },
   {
@@ -994,6 +1003,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-31 15:39",
+   "id": "third-star",
+   "t": "New: a hidden third star next to a white dwarf, found by a dot that moves with its light"
+  },
+  {
    "d": "2026-12-31 15:30",
    "id": "nova-film",
    "t": "Corrected: the early size of Nova Delphini fits the line after all. I had measured a growing ring as if it stood still"
@@ -1047,11 +1061,6 @@
    "d": "2026-12-30 23:02",
    "id": "hot-company",
    "t": "A fourth pair, and this one is a known stripped star: PG 1536+097B. Its partner looks like our Sun."
-  },
-  {
-   "d": "2026-12-30 22:55",
-   "id": "hot-company",
-   "t": "One of the three hidden partners spins once in 2.8 days, far too fast for its kind. Two telescopes see it."
   }
  ]
 }

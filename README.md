@@ -5,6 +5,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | Find | In one line | How sure |
 |---|---|---|
 | [65 stripped stars with a hidden partner too far away to blame](finds/hot-company.md) | Some hot stars are the bare core of a giant that lost its skin. In 65 of them a second star hides in the same dot of light, too far out to have pulled the skin off. Gaia lists each of them as one star. | Strong |
+| [A hidden third star next to a white dwarf](finds/third-star.md) | Other astronomers had just found that this dot of light is a white dwarf heating a red dwarf beside it. I found that a third star sits in the same dot. | Strong |
 | [Only one of Gaia's quiet black holes has a third star close by](finds/black-hole-company.md) | I checked 113 black hole systems and candidates for a hidden third star. BH42 has one, which was already known. The others show none. | Strong |
 | [When a black hole fades, its dot slides along its jet](finds/jet-slide.md) | Big black holes shoot out thin jets. I checked 1,507 of them visit by visit, in two separate tests: when one gets fainter, its dot of light moves a tiny bit along the jet, on average. | Solid |
 | [Six star explosions, measured from space](finds/nova-film.md) | A satellite that never sent home real pictures of these stars still saw their debris grow. One cloud has been flying for five years and hasn't slowed down. | Solid |
@@ -118,6 +119,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **31 December 2026:** New: a hidden third star next to a white dwarf, found by a dot that moves with its light
 - **31 December 2026:** Corrected: the early size of Nova Delphini fits the line after all. I had measured a growing ring as if it stood still
 - **31 December 2026:** The seven brightest black hole systems are now tested with made-up stars too: 21 of 21 found, and still no third star
 - **31 December 2026:** I checked 113 of Gaia's quiet black hole systems and candidates for a third star close by. Only BH42 has one, and that was known
