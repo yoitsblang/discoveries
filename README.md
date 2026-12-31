@@ -117,6 +117,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **30 December 2026:** One of the three hidden partners spins once in 2.8 days, far too fast for its kind. Two telescopes see it.
 - **30 December 2026:** Three hot stars with a hidden partner too far out to have stripped them. An astronomer in Sweden has been asked to check.
 - **30 December 2026:** New: when a black hole gets fainter, its dot of light slides along its jet. 331 tested, 24 of the 56 clear ones follow the jet, luck would give about 9.
 - **30 December 2026:** Three more star explosions with debris that can be measured: V5579 Sagittarii, V5592 Sagittarii and V2659 Cygni. I found no earlier picture of any of them.

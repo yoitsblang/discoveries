@@ -14,6 +14,8 @@ In the best case the gap is still about 170 times the distance from the Earth to
 
 So something else happened. Maybe there is a third star, very close in, that nobody has seen. Maybe two stars melted into one.
 
+One of the cool partners also spins very fast: once in 2.8 days, when an old star like that takes weeks. Two telescopes see it, one on the ground and one in space. It may have swallowed gas that its dying neighbour blew off.
+
 ## Why it matters
 
 - How these stars lose their skin is an open question. Pairs like these are the hard cases that an explanation has to handle.
@@ -24,6 +26,7 @@ So something else happened. Maybe there is a third star, very close in, that nob
 - No telescope has taken a picture of these pairs yet, and nobody outside has checked them. I asked an astronomer in Sweden who works with the same data to run a separate test.
 - That the hot stars are stripped cores is read from their colours. There is no spectrum of them that I know of.
 - Two of the three are strong. In the third one the direction of the partner is not settled.
+- A fast star can also just be young, or have a close partner of its own. Only a spectrum can tell.
 
 ## What comes next
 
@@ -40,6 +43,7 @@ So something else happened. Maybe there is a third star, very close in, that nob
 | Scrambled data as good | 0 of 1,500 tries, for each star |
 | Gaia's own hint | points the same way within 1 to 4 degrees |
 | Test on a known pair | same gap and direction as Gaia's list |
+| Spin of one cool partner | once in 2.78 days |
 
 ## Two stars in one dot
 
@@ -48,6 +52,14 @@ The dots are the measured light, from ultraviolet on the left to infrared on the
 ![My figure with public data from Gaia, 2MASS and WISE.](../img/hot_company.png)
 
 *My figure with public data from Gaia, 2MASS and WISE.*
+
+## A partner that spins too fast
+
+The tall peak on the left says that the light goes up and down every 2.8 days, seen by the TESS satellite. On the right: the redder the light, the bigger the swing. That is what you expect if the cool red star has dark spots and turns.
+
+![My measurement with public data from TESS and ZTF.](../img/hot_spin.png)
+
+*My measurement with public data from TESS and ZTF.*
 
 ## Links
 
