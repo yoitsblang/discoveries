@@ -31,14 +31,14 @@ Then I went for fainter ones. My first try showed clouds everywhere, even around
 - The bright knots and corners in the film aren't real. They come from the few directions the satellite looked from. Size, growth and the empty middle are what to trust.
 - The true shape. A flat ring and a hollow ball fit about equally well.
 - For Nova Sagittarii one published speed, from the Keck telescope, is faster than mine and Hubble's. I can't explain that.
-- The earliest size of Nova Delphini is a fifth too big for the straight line.
+- The earliest size of Nova Delphini is about 60, where 54 is expected. My error there is about 4, so that's still fine. Until 31 December I said it was a fifth too big. A good part of that was my own mistake: I had measured a growing ring as if it stood still. I found it with artificial rings and measured all sizes again.
 - That Nova Centauri's cloud grows is the least certain of the three.
 - The three faint clouds are real, but their exact speed isn't settled. For V2659 Cygni it isn't even proven yet that it grows.
 
 ## What comes next
 
 - A picture from Hubble or a big telescope could check the three faint ones.
-- I asked the scientist who measured Nova Delphini in 2013 whether a later picture exists.
+- A check with a big telescope on the ground. I've asked for a picture from the first year.
 
 ## The numbers
 

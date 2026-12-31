@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 14:25",
+ "updated": "2026-12-31 15:30",
  "finds": [
   {
    "id": "hot-company",
@@ -35,7 +35,7 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/nova-film.md",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   },
   {
    "id": "moving-dot",
@@ -994,6 +994,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-31 15:30",
+   "id": "nova-film",
+   "t": "Corrected: the early size of Nova Delphini fits the line after all. I had measured a growing ring as if it stood still"
+  },
+  {
    "d": "2026-12-31 14:25",
    "id": "black-hole-company",
    "t": "The seven brightest black hole systems are now tested with made-up stars too: 21 of 21 found, and still no third star"
@@ -1047,11 +1052,6 @@
    "d": "2026-12-30 22:55",
    "id": "hot-company",
    "t": "One of the three hidden partners spins once in 2.8 days, far too fast for its kind. Two telescopes see it."
-  },
-  {
-   "d": "2026-12-30 22:49",
-   "id": "hot-company",
-   "t": "Three hot stars with a hidden partner too far out to have stripped them. An astronomer in Sweden has been asked to check."
   }
  ]
 }
