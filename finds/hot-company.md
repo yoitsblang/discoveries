@@ -14,7 +14,7 @@ Then came the hard test. An astronomer in Sweden, Thomas Marquart, wrote his own
 
 Because it works so well, I let it look at all 2,112 hot stars I had loaded. It found 49 more hidden pairs. I also gave it 82 scrambled copies of the data as a trap. It fell for none of them.
 
-Then I asked an old question. In 131 stripped stars other astronomers had already seen the light of a cool star. Is that cool star the one that did the stripping? I could test 112. In 99 of them it must be close by, so it may well be the one. In ten a second star stands far out, roughly 90 times the distance from Earth to the Sun or more. Such a far star can hardly have done it.
+Then I asked an old question. In 131 stripped stars other astronomers had already seen the light of a cool star. Is that cool star the one that did the stripping? I could test 127. In 113 of them there is nothing far out, so the cool star must be close by and may well be the one. In eleven a second star stands far out, roughly 90 times the distance from Earth to the Sun or more. Such a far star can hardly have done it.
 
 So in those cases something else happened. Maybe there is a third star, very close in, that nobody has seen. Maybe two stars melted into one.
 
@@ -23,7 +23,7 @@ One of the cool partners also spins very fast: once in 2.8 days, when an old sta
 ## Why it matters
 
 - How these stars lose their skin is an open question. Pairs like these are the hard cases that an explanation has to handle.
-- In 2002 Hubble took pictures of 19 stripped stars with a cool star next to them. I could ask the same question for 112, and see pairs more than twice as close.
+- In 2002 Hubble took pictures of 19 stripped stars with a cool star next to them. I could ask the same question for 127, and see pairs more than twice as close.
 
 ## What is not proven
 
@@ -35,8 +35,8 @@ One of the cool partners also spins very fast: once in 2.8 days, when an old sta
 
 ## What comes next
 
-- Test the last 13 of the known stripped stars, which are too bright for this part of the program.
-- Say how often this happens. I give no number before nearly all of the 7,298 hot stars are tested.
+- Look for a very close third star in these pairs. It would make the light swing within hours or days.
+- Say how often this happens. I give no number before nearly all of the 7,298 hot stars are tested. The next 200 showed no pair at all, because my program takes the odd-looking stars first.
 
 ## The numbers
 
@@ -48,8 +48,8 @@ One of the cool partners also spins very fast: once in 2.8 days, when an old sta
 | Gaia's own hint | points the same way for 45 of the 49, luck would give 8 |
 | Gap in the sky | 0.04 to 0.25 arcseconds |
 | Strangers in the background to expect | about 2 among 2,112 stars |
-| Plain colours ask for a cool partner too | 18 of 23 pairs, but only 5 of 19 random hot stars |
-| Cool star far out | 10 of 112. Normal double stars would give about 22 |
+| Plain colours ask for a cool partner too | 33 of 47 pairs, but only 6 of 36 random hot stars |
+| Cool star far out | 11 of 127. Normal double stars would give about 26 |
 | Spin of one cool partner | once in 2.78 days |
 
 ## What Gaia's list misses

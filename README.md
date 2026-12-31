@@ -117,6 +117,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **31 December 2026:** Ordinary colours back the hidden partners too: 33 of 47 pairs ask for a cool star, but only 6 of 36 random hot stars. And 15 more known stripped stars are tested
 - **31 December 2026:** 54 more stripped stars with a hidden partner, 65 in all. And for 112 of them I could check whether the cool star next to it did the stripping: in ten it stands too far away
 - **31 December 2026:** Someone else's program confirms all my hot star pairs. There are eleven now, and in at least four of them the two stars travel together
 - **31 December 2026:** A black hole whose flares seem to happen out in its jet (strong candidate)

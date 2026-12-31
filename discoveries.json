@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 09:14",
+ "updated": "2026-12-31 11:13",
  "finds": [
   {
    "id": "hot-company",
@@ -985,6 +985,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-31 11:13",
+   "id": "hot-company",
+   "t": "Ordinary colours back the hidden partners too: 33 of 47 pairs ask for a cool star, but only 6 of 36 random hot stars. And 15 more known stripped stars are tested"
+  },
+  {
    "d": "2026-12-31 09:09",
    "id": "hot-company",
    "t": "54 more stripped stars with a hidden partner, 65 in all. And for 112 of them I could check whether the cool star next to it did the stripping: in ten it stands too far away"
@@ -1038,11 +1043,6 @@
    "d": "2026-12-30 19:40",
    "id": "nova-film",
    "t": "Three more star explosions with debris that can be measured: V5579 Sagittarii, V5592 Sagittarii and V2659 Cygni. I found no earlier picture of any of them."
-  },
-  {
-   "d": "2026-12-30 18:16",
-   "id": "moving-dot",
-   "t": "New: the third star of V542 Cygni. Scientists suspected it in 2010 and couldn't see it. Now the blurred dot is pulled apart into two lights."
   }
  ]
 }
