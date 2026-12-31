@@ -4,7 +4,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
-| [Eleven stripped stars with a partner too far away to blame](finds/hot-company.md) | Some hot stars are the bare core of a giant that lost its skin. In eleven of them I found a second star hiding in the same dot of light, too far out to have pulled the skin off. A second, separate program sees all eleven. | Strong |
+| [65 stripped stars with a hidden partner too far away to blame](finds/hot-company.md) | Some hot stars are the bare core of a giant that lost its skin. In 65 of them a second star hides in the same dot of light, too far out to have pulled the skin off. Gaia lists each of them as one star. | Strong |
 | [When a black hole fades, its dot slides along its jet](finds/jet-slide.md) | Big black holes shoot out thin jets. I checked 1,507 of them visit by visit, in two separate tests: when one gets fainter, its dot of light moves a tiny bit along the jet, on average. | Solid |
 | [Six star explosions, measured from space](finds/nova-film.md) | A satellite that never sent home real pictures of these stars still saw their debris grow. One cloud has been flying for five years and hasn't slowed down. | Solid |
 | [Four hidden companions, given away by a moving dot](finds/moving-dot.md) | Four stars looked like single dots. When they fade, the dot shifts to the side. In V542 Cygni I could then pull the dot apart: a steady third star sits right beside an erupting pair. A second program now sees it too. | Strong |
@@ -117,7 +117,8 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
-- **31 December 2026:** Someone else's program confirms all my hot star pairs. There are eleven now, and in six of them the two stars travel together
+- **31 December 2026:** 54 more stripped stars with a hidden partner, 65 in all. And for 112 of them I could check whether the cool star next to it did the stripping: in ten it stands too far away
+- **31 December 2026:** Someone else's program confirms all my hot star pairs. There are eleven now, and in at least four of them the two stars travel together
 - **31 December 2026:** A black hole whose flares seem to happen out in its jet (strong candidate)
 - **31 December 2026:** The flicker of a black hole tells where its dot should sit, checked with radio telescopes
 - **31 December 2026:** The slide along the jet held up: 1,176 fresh black holes gave the same answer as the first 331

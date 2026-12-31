@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-31 08:31",
+ "updated": "2026-12-31 09:09",
  "finds": [
   {
    "id": "hot-company",
-   "t": "Eleven stripped stars with a partner too far away to blame",
-   "l": "Some hot stars are the bare core of a giant that lost its skin. In eleven of them I found a second star hiding in the same dot of light, too far out to have pulled the skin off. A second, separate program sees all eleven.",
+   "t": "65 stripped stars with a hidden partner too far away to blame",
+   "l": "Some hot stars are the bare core of a giant that lost its skin. In 65 of them a second star hides in the same dot of light, too far out to have pulled the skin off. Gaia lists each of them as one star.",
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hot-company.md",
@@ -985,9 +985,14 @@
  ],
  "news": [
   {
+   "d": "2026-12-31 09:09",
+   "id": "hot-company",
+   "t": "54 more stripped stars with a hidden partner, 65 in all. And for 112 of them I could check whether the cool star next to it did the stripping: in ten it stands too far away"
+  },
+  {
    "d": "2026-12-31 08:31",
    "id": "hot-company",
-   "t": "Someone else's program confirms all my hot star pairs. There are eleven now, and in six of them the two stars travel together"
+   "t": "Someone else's program confirms all my hot star pairs. There are eleven now, and in at least four of them the two stars travel together"
   },
   {
    "d": "2026-12-31 08:00",
@@ -1038,11 +1043,6 @@
    "d": "2026-12-30 18:16",
    "id": "moving-dot",
    "t": "New: the third star of V542 Cygni. Scientists suspected it in 2010 and couldn't see it. Now the blurred dot is pulled apart into two lights."
-  },
-  {
-   "d": "2026-12-30 17:58",
-   "id": "moving-dot",
-   "t": "New: two hidden companions, given away by a dot that moves when the star fades. One belongs to a very hot dead star in a nebula."
   }
  ]
 }

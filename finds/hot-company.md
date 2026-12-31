@@ -1,6 +1,6 @@
-# Eleven stripped stars with a partner too far away to blame
+# 65 stripped stars with a hidden partner too far away to blame
 
-**Some hot stars are the bare core of a giant that lost its skin. In eleven of them I found a second star hiding in the same dot of light, too far out to have pulled the skin off. A second, separate program sees all eleven.**
+**Some hot stars are the bare core of a giant that lost its skin. In 65 of them a second star hides in the same dot of light, too far out to have pulled the skin off. Gaia lists each of them as one star.**
 
 *Space. Strong: one proof is still missing.*
 
@@ -8,50 +8,64 @@
 
 When a big old star loses its outer layers, a small, very hot core is left. The usual explanation is a partner star circling so close that it pulls the layers off.
 
-I searched hot stars for hidden partners, with a program I built here. Eleven of them are really two lights. They are so close together that they look like one star. One of the eleven, PG 1536+097B, has been known as a stripped star for years, but the entry I found lists no partner.
+I searched hot stars for hidden partners, first with a program I built here. That gave eleven. They are so close together that they look like one star.
 
-For the four I worked out first, the real gaps are about 90 to 230 times the distance from the Earth to the Sun. From that far out, a partner can't strip a star by itself.
+Then came the hard test. An astronomer in Sweden, Thomas Marquart, wrote his own program for such pairs, and it is free to use. It saw all eleven, at the same distance and in the same direction.
 
-Then came the hard test. An astronomer in Sweden wrote his own program for such pairs, and it is free to use. I ran it on my pairs and on 20 stars where I had found nothing. It saw all of my pairs, at the same distance and in the same direction.
+Because it works so well, I let it look at all 2,112 hot stars I had loaded. It found 49 more hidden pairs. I also gave it 82 scrambled copies of the data as a trap. It fell for none of them.
 
-In six of the eleven the two stars belong together. The hot star moves across the sky, and the second one moves along with it. A star that just happens to stand behind it would have been left behind.
+Then I asked an old question. In 131 stripped stars other astronomers had already seen the light of a cool star. Is that cool star the one that did the stripping? I could test 112. In 99 of them it must be close by, so it may well be the one. In ten a second star stands far out, roughly 90 times the distance from Earth to the Sun or more. Such a far star can hardly have done it.
 
-So something else happened. Maybe there is a third star, very close in, that nobody has seen. Maybe two stars melted into one.
+So in those cases something else happened. Maybe there is a third star, very close in, that nobody has seen. Maybe two stars melted into one.
 
 One of the cool partners also spins very fast: once in 2.8 days, when an old star like that takes weeks. Two telescopes see it, one on the ground and one in space. It may have swallowed gas that its dying neighbour blew off.
 
 ## Why it matters
 
 - How these stars lose their skin is an open question. Pairs like these are the hard cases that an explanation has to handle.
-- The gap is less than a ten-thousandth of a degree. Hubble split only a few such stars, and not this close.
+- In 2002 Hubble took pictures of 19 stripped stars with a cool star next to them. I could ask the same question for 112, and see pairs more than twice as close.
 
 ## What is not proven
 
 - No telescope has taken a picture of these pairs yet. Both programs use the same data from the Gaia satellite, so a fault in the data is still possible.
-- The other five move too slowly to show whether the partner travels along.
-- Only one of the eleven is a known stripped star. For the others I read it from their light and colours.
-- The check also found two weak spots of mine. My program misses very faint partners. And 755 stars on my list only looked hot because a brighter star next to them spoiled the measurement. They are out now, and none of the eleven is one of them.
-- Three of the hot stars come out fainter than such stars usually are. That still needs an explanation.
+- That the two stars belong together is shown by their motion for 13 of the 65 so far, and likely for more. The program's author warns that the motion of very faint partners can't be trusted. I had counted two of those as shown. I took that back today.
+- 26 of the 49 new ones have a very faint partner, close to the limit of what the program can see.
+- Most of the 65 are called hot from their light and colours. Only for ten a spectrum shows that they really are stripped stars.
 - A fast star can also just be young, or have a close partner of its own. Only a spectrum can tell.
 
 ## What comes next
 
-- Run the Swedish program over all hot stars I have. It sees fainter partners than mine.
-- Then say how often this happens. I give no number before nearly all of the 7,298 stars are tested.
+- See whether the ordinary colours of these stars also ask for a cool partner, and compare with stars where nothing was found.
+- Say how often this happens. I give no number before nearly all of the 7,298 hot stars are tested.
 
 ## The numbers
 
 | | |
 |---|---|
-| Pairs | 11 (one is a known stripped star) |
-| Seen by the second program | 11 of 11, limit fixed before |
-| Gap in the sky | 0.09 to 0.14 arcseconds |
-| Real gap | about 90 to 230 times Earth to Sun (first four) |
-| Scrambled data as good | 0 of 1,500 tries, for each of the first four |
-| Gaia's own hint | points the same way within 1 to 4 degrees (first four) |
-| Travel together | shown for 6 of 11 |
-| Test on a known pair | same gap and direction as Gaia's list |
+| Hidden pairs | 65 (11 with my program, 49 more with the Swedish one, 5 more among known stripped stars) |
+| My first 11, seen by the second program | 11 of 11 |
+| Scrambled data that fooled it | 0 of 82 |
+| Gaia's own hint | points the same way for 45 of the 49, luck would give 8 |
+| Gap in the sky | 0.04 to 0.25 arcseconds |
+| Strangers in the background to expect | about 2 among 2,112 stars |
+| Cool star far out | 10 of 112. Normal double stars would give about 22 |
 | Spin of one cool partner | once in 2.78 days |
+
+## What Gaia's list misses
+
+Each dot is a second star next to a hot one. Further right means further apart, higher up means brighter. The grey ones are known to Gaia. The blue ones are new. Gaia only catches the wide, bright ones.
+
+![My figure. The program is by Thomas Marquart, the data by Gaia.](../img/hot_more.png)
+
+*My figure. The program is by Thomas Marquart, the data by Gaia.*
+
+## Did the cool star do it?
+
+Each dot is a stripped star with a cool star in its spectrum. The grey ones at the bottom show nothing far out, so their cool star is close. The blue ones at the top have a second star far out. There is almost nothing in between.
+
+![My figure. The list of stars is by Lei and others, 2023.](../img/hot_cool.png)
+
+*My figure. The list of stars is by Lei and others, 2023.*
 
 ## Two programs, the same answer
 
@@ -90,5 +104,7 @@ The tall peak on the left says that the light goes up and down every 2.8 days, s
 - [The full page, with the weak spots](https://github.com/yoitsblang/planet-finds/blob/main/hot-stars-with-company/README.md)
 - [The Swedish study of brighter pairs](https://arxiv.org/abs/2612.32202)
 - [The program I used for the check](https://github.com/ivh/gaia-binaries)
+- [The list of stripped stars with a cool star](https://arxiv.org/abs/2211.12323)
+- [The Hubble pictures of 2002](https://arxiv.org/abs/astro-ph/0201096)
 
 [All finds](../README.md)
