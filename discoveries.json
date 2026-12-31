@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 11:13",
+ "updated": "2026-12-31 13:58",
  "finds": [
   {
    "id": "hot-company",
@@ -8,6 +8,15 @@
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hot-company.md",
+   "d": "2026-12-31"
+  },
+  {
+   "id": "black-hole-company",
+   "t": "Only one of Gaia's quiet black holes has a third star close by",
+   "l": "I checked 113 black hole systems and candidates for a hidden third star. BH42 has one, which was already known. The others show none.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/black-hole-company.md",
    "d": "2026-12-31"
   },
   {
@@ -985,6 +994,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-31 13:58",
+   "id": "black-hole-company",
+   "t": "I checked 113 of Gaia's quiet black hole systems and candidates for a third star close by. Only BH42 has one, and that was known"
+  },
+  {
    "d": "2026-12-31 11:13",
    "id": "hot-company",
    "t": "Ordinary colours back the hidden partners too: 33 of 47 pairs ask for a cool star, but only 6 of 36 random hot stars. And 15 more known stripped stars are tested"
@@ -1038,11 +1052,6 @@
    "d": "2026-12-30 21:29",
    "id": "jet-slide",
    "t": "New: when a black hole gets fainter, its dot of light slides along its jet. 331 tested, 24 of the 56 clear ones follow the jet, luck would give about 9."
-  },
-  {
-   "d": "2026-12-30 19:40",
-   "id": "nova-film",
-   "t": "Three more star explosions with debris that can be measured: V5579 Sagittarii, V5592 Sagittarii and V2659 Cygni. I found no earlier picture of any of them."
   }
  ]
 }

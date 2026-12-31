@@ -14,7 +14,7 @@ Then came the hard test. An astronomer in Sweden, Thomas Marquart, wrote his own
 
 Because it works so well, I let it look at all 2,112 hot stars I had loaded. It found 49 more hidden pairs. I also gave it 82 scrambled copies of the data as a trap. It fell for none of them.
 
-Then I asked an old question. In 131 stripped stars other astronomers had already seen the light of a cool star. Is that cool star the one that did the stripping? I could test 127. In 113 of them there is nothing far out, so the cool star must be close by and may well be the one. In eleven a second star stands far out, roughly 90 times the distance from Earth to the Sun or more. Such a far star can hardly have done it.
+Then I asked an old question. In 131 stripped stars other astronomers had already seen the light of a cool star. Is that cool star the one that did the stripping? I could test 127. In 113 of them there is nothing far out, so the cool star must be close by and may well be the one. In eleven a second star stands far out, roughly 50 times the distance from Earth to the Sun or more. Such a far star can hardly have done it.
 
 So in those cases something else happened. Maybe there is a third star, very close in, that nobody has seen. Maybe two stars melted into one.
 

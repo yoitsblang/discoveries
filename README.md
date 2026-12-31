@@ -5,6 +5,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | Find | In one line | How sure |
 |---|---|---|
 | [65 stripped stars with a hidden partner too far away to blame](finds/hot-company.md) | Some hot stars are the bare core of a giant that lost its skin. In 65 of them a second star hides in the same dot of light, too far out to have pulled the skin off. Gaia lists each of them as one star. | Strong |
+| [Only one of Gaia's quiet black holes has a third star close by](finds/black-hole-company.md) | I checked 113 black hole systems and candidates for a hidden third star. BH42 has one, which was already known. The others show none. | Strong |
 | [When a black hole fades, its dot slides along its jet](finds/jet-slide.md) | Big black holes shoot out thin jets. I checked 1,507 of them visit by visit, in two separate tests: when one gets fainter, its dot of light moves a tiny bit along the jet, on average. | Solid |
 | [Six star explosions, measured from space](finds/nova-film.md) | A satellite that never sent home real pictures of these stars still saw their debris grow. One cloud has been flying for five years and hasn't slowed down. | Solid |
 | [Four hidden companions, given away by a moving dot](finds/moving-dot.md) | Four stars looked like single dots. When they fade, the dot shifts to the side. In V542 Cygni I could then pull the dot apart: a steady third star sits right beside an erupting pair. A second program now sees it too. | Strong |
@@ -117,6 +118,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **31 December 2026:** I checked 113 of Gaia's quiet black hole systems and candidates for a third star close by. Only BH42 has one, and that was known
 - **31 December 2026:** Ordinary colours back the hidden partners too: 33 of 47 pairs ask for a cool star, but only 6 of 36 random hot stars. And 15 more known stripped stars are tested
 - **31 December 2026:** 54 more stripped stars with a hidden partner, 65 in all. And for 112 of them I could check whether the cool star next to it did the stripping: in ten it stands too far away
 - **31 December 2026:** Someone else's program confirms all my hot star pairs. There are eleven now, and in at least four of them the two stars travel together
