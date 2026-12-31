@@ -117,6 +117,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **31 December 2026:** One of the four hot stars and its hidden partner are now shown to travel together, so the partner is no stranger in the background.
 - **30 December 2026:** A fourth pair, and this one is a known stripped star: PG 1536+097B. Its partner looks like our Sun.
 - **30 December 2026:** One of the three hidden partners spins once in 2.8 days, far too fast for its kind. Two telescopes see it.
 - **30 December 2026:** Three hot stars with a hidden partner too far out to have stripped them. An astronomer in Sweden has been asked to check.
