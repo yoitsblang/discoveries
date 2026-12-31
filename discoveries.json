@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-30 22:55",
+ "updated": "2026-12-30 23:02",
  "finds": [
   {
    "id": "hot-company",
-   "t": "Three stripped stars with a partner too far away to blame",
-   "l": "Some hot stars are the bare core of a giant that lost its skin. In three of them I found a second star hiding in the same dot of light, but it sits too far out to have pulled the skin off.",
+   "t": "Four stripped stars with a partner too far away to blame",
+   "l": "Some hot stars are the bare core of a giant that lost its skin. In four of them I found a second star hiding in the same dot of light, but it sits too far out to have pulled the skin off.",
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hot-company.md",
@@ -985,6 +985,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-30 23:02",
+   "id": "hot-company",
+   "t": "A fourth pair, and this one is a known stripped star: PG 1536+097B. Its partner looks like our Sun."
+  },
+  {
    "d": "2026-12-30 22:55",
    "id": "hot-company",
    "t": "One of the three hidden partners spins once in 2.8 days, far too fast for its kind. Two telescopes see it."
@@ -1038,11 +1043,6 @@
    "d": "2026-12-30 11:58",
    "id": "two-surveys",
    "t": "DESI looked at 60,316 of these quasars twice. On 99 of them it contradicts itself by more than ten percent and marks both answers clean, and 60 of those are the same line-naming mistake. No second survey is needed to show it."
-  },
-  {
-   "d": "2026-12-30 11:46",
-   "id": "old-glass",
-   "t": "The first eclipse of the star-pair forecast could not be scored yet: the public measurements from ASAS-SN run about three weeks behind, so the night of 28 December is not published. The scoring now waits for each star's own data instead of counting days."
   }
  ]
 }
