@@ -22,7 +22,7 @@ To see what a "none" is worth, I put made-up stars into the real images. At a me
 ## What is not proven
 
 - Very faint third stars, very close ones and much wider ones would be missed. The computer models put most of them much further out than I can see.
-- At first I had searched the seven brightest systems only half as far out as I thought, and without made-up stars. I made up for both on the same day. The result stayed the same.
+- At first I had searched the seven brightest systems only out to 0.25 arcseconds, not as far as the others, and without made-up stars. I made up for both on the same day. The result stayed the same.
 - Of the 113, only 26 are on the solid list. Many of the others are probably not black holes at all.
 - No published search of this kind turned up when I looked. That doesn't prove nobody did one.
 
@@ -40,7 +40,7 @@ To see what a "none" is worth, I put made-up stars into the real images. At a me
 | Gap at BH42 | 353.5 thousandths of an arcsecond, the astronomers have 354 |
 | Its share of the light | 4.5 percent, the astronomers have 4.4 |
 | Made-up stars found (3 percent of the light, 0.15 arcseconds) | 96 of 106 |
-| The same test on the seven bright systems | 21 of 21 found |
+| Made-up stars around the seven bright systems (3 and 10 percent of the light) | 21 of 21 found |
 | Solid cases where such a star would show | 25 of 26 |
 | Reach | about 100 to 400 times the distance from Earth to the Sun, at a typical distance |
 
