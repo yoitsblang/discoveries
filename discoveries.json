@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-30 19:40",
+ "updated": "2026-12-30 21:29",
  "finds": [
   {
-   "id": "moving-dot",
-   "t": "Three hidden companions, given away by a moving dot",
-   "l": "Three stars looked like single dots. When they fade, the dot shifts to the side. In V542 Cygni I could then pull the dot apart: a steady third star sits right beside an erupting pair.",
+   "id": "jet-slide",
+   "t": "When a black hole fades, its dot slides along its jet",
+   "l": "Big black holes shoot out thin jets. I checked 331 of them visit by visit: when one gets fainter, its dot of light moves a tiny bit along the jet, on average.",
    "s": 2,
    "a": "Space",
-   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/moving-dot.md",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/jet-slide.md",
    "d": "2026-12-30"
   },
   {
@@ -17,6 +17,15 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/nova-film.md",
+   "d": "2026-12-30"
+  },
+  {
+   "id": "moving-dot",
+   "t": "Three hidden companions, given away by a moving dot",
+   "l": "Three stars looked like single dots. When they fade, the dot shifts to the side. In V542 Cygni I could then pull the dot apart: a steady third star sits right beside an erupting pair.",
+   "s": 2,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/moving-dot.md",
    "d": "2026-12-30"
   },
   {
@@ -967,6 +976,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-30 21:29",
+   "id": "jet-slide",
+   "t": "New: when a black hole gets fainter, its dot of light slides along its jet. 331 tested, 24 of the 56 clear ones follow the jet, luck would give about 9."
+  },
+  {
    "d": "2026-12-30 19:40",
    "id": "nova-film",
    "t": "Three more star explosions with debris that can be measured: V5579 Sagittarii, V5592 Sagittarii and V2659 Cygni. I found no earlier picture of any of them."
@@ -1020,11 +1034,6 @@
    "d": "2026-12-30 10:36",
    "id": "two-surveys",
    "t": "Eight quasars listed by Sloan at the edge of the visible universe are nearby galaxies: the picture decides ten of the disagreements outright."
-  },
-  {
-   "d": "2026-12-30 10:12",
-   "id": "two-surveys",
-   "t": "The surveys' quality flags catch most of these errors but are blind to the commonest one: 1,343 serious disagreements survive with both flags clean."
   }
  ]
 }
