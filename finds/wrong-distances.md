@@ -28,7 +28,7 @@ NASA's own database still shows the wrong distance for 203 of them. Its team got
 
 ## What comes next
 
-- The keeper of the biggest quasar list asked for a full check. It is done: see "A million quasars checked".
+- The same check for the whole list of a million quasars is done: see "A million quasars checked".
 
 ## The numbers
 

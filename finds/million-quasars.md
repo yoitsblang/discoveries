@@ -19,7 +19,7 @@ The list also has 66,026 objects that are only probably quasars. 21,561 of them 
 ## Why it matters
 
 - People use this list to pick targets for telescopes and to test the laws of nature.
-- The keeper of the list asked for a table he can put into the next version. He has it now.
+- All corrections are in one table, ready to use for anybody who works with the list.
 
 ## What is not proven
 
