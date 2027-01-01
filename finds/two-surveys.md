@@ -62,6 +62,8 @@ And when the two surveys agree, can both be wrong? We asked a third telescope th
 - The duplicate good-row flag is the one served by SPARCL. We did not read DESI's own catalogue files, so we cannot say the survey's own column behaves the same way. That is exactly what we asked the service.
 - Five decided objects is the bar and not a comfortable margin. Two of the five are only just over the resolved threshold and one sits on a bright star's bleed trail. All three facts are on the page and visible in the picture.
 - For the other 105 of those 210 quasars the third telescope couldn't see the line well enough. A shared mistake could still hide there, or among fainter quasars.
+- For 52 of the 108 the colours could not decide, so they are counted for neither side.
+- Two smaller spikes are real but unsettled: [O III] 4959 against 5007, and [O II] against [O III]. Those shift the distance too little for colours to judge.
 
 ## What comes next
 
@@ -110,6 +112,11 @@ And when the two surveys agree, can both be wrong? We asked a third telescope th
 | Their middle disagreement in (1+z) | 0.66, worst 3.33 |
 | Self-clashes the picture rule can reach | 58 of 1,246 |
 | Of those, decided | 5 (the pass mark set in advance was 5) |
+| Galaxies measured by both surveys | 856,705 |
+| Of those, clean on both sides | 839,964 |
+| Clean ones where the two disagree by more than 1 % | 2,260 (0.27 %) |
+| Galaxies where SDSS read one line as another | 108 |
+| The colour test's verdict on those | 54 for DESI, 2 for SDSS |
 
 ## The third witness
 
@@ -190,6 +197,22 @@ The query did not name a data release. The service holds DESI-EDR and DESI-DR1, 
 What stands: the 60,316 repeats and the 198 disagreements were built from DESI-DR1 alone from the start. The 198 pairs sit at 191 positions. All 191 were asked again with the release fixed. In 191 of 191 the two clashing rows have different exposure times, so they are two observations. In 167 one of the two is primary, in 24 both are, always from different phases or programs. So the 99 serious clashes are not 99 wrong published redshifts.
 
 The lesson: always name the data release when asking this service.
+
+## The same test on 856,705 galaxies: one mistake caught 108 times
+
+After the quasars we did the same thing with galaxies: 14.7 million distances from one survey against 2.8 million from the other, keeping only galaxies both had measured, within one arcsecond, with nothing else nearby. That left 856,705 galaxies. Both surveys call 839,964 of them clean. For 2,260 of those the two distances differ by more than one per cent.
+
+The trick that worked for quasars does not work for galaxies, and we wrote that down before we pulled a single galaxy. A galaxy's known lines are bunched together, so two thirds of any disagreement lands on some line swap by luck alone. The blanket number is worthless here, and we do not quote it.
+
+What does work is looking for spikes. Three stand out, and one is huge: 108 galaxies where the two distances differ by exactly the factor you get if you mistake the [O II] line for H-alpha. Only 3.4 were expected.
+
+In all 108, it is DESI that puts the galaxy further away. So one survey is reading that line as [O II] and the other as H-alpha, and one of them is wrong every time.
+
+The galaxy's own colour settles it. We built the colour-against-distance track from the galaxies the two surveys agree on, then asked which of the two answers each galaxy's colour fits. It could answer for 56 of the 108, and it chose DESI 54 times.
+
+Then we tried to break that. A colour test might simply like the further of two answers. So we planted a false answer at exactly that factor in 40,000 galaxies whose distance is not in doubt. The test falls for a false answer that is too far away 27 times in 100, and for one that is too close only once in 100. The bias is real and it works against us, and it still cannot explain 54 out of 56. The odds come out about a hundred million billion billion to one for DESI.
+
+So SDSS has 108 galaxies filed at the wrong distance, and its own warning flag says nothing is wrong with any of them. The confusion itself is an old and well-known trap, written about since 1995. The list of 108 is ours.
 
 ## Links
 

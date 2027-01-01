@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 23:01",
+ "updated": "2027-01-01 13:06",
  "finds": [
   {
    "id": "exploding-company",
@@ -80,7 +80,7 @@
    "s": 3,
    "a": "Life",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/duck-bacterium.md",
-   "d": "2026-12-31"
+   "d": "2027-01-01"
   },
   {
    "id": "last-meals",
@@ -89,7 +89,7 @@
    "s": 3,
    "a": "Life",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/last-meals.md",
-   "d": "2026-12-31"
+   "d": "2027-01-01"
   },
   {
    "id": "counted-up-germs",
@@ -179,7 +179,7 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/mixups.md",
-   "d": "2026-12-31"
+   "d": "2027-01-01"
   },
   {
    "id": "official-names",
@@ -224,7 +224,7 @@
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/falling-gas.md",
-   "d": "2026-12-31"
+   "d": "2027-01-01"
   },
   {
    "id": "wrong-distances",
@@ -305,7 +305,7 @@
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/quasar-twice.md",
-   "d": "2026-12-31"
+   "d": "2027-01-01"
   },
   {
    "id": "cosmic-strings",
@@ -314,7 +314,7 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/cosmic-strings.md",
-   "d": "2026-12-31"
+   "d": "2027-01-01"
   },
   {
    "id": "left-or-right",
@@ -638,7 +638,7 @@
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/missed-nova.md",
-   "d": "2026-12-31"
+   "d": "2027-01-01"
   },
   {
    "id": "hidden-partners",
@@ -647,7 +647,7 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hidden-partners.md",
-   "d": "2026-12-31"
+   "d": "2027-01-01"
   },
   {
    "id": "white-dwarfs",
@@ -683,7 +683,7 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/not-planets.md",
-   "d": "2026-12-31"
+   "d": "2027-01-01"
   },
   {
    "id": "planet-clocks",
@@ -692,7 +692,7 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/planet-clocks.md",
-   "d": "2026-12-31"
+   "d": "2027-01-01"
   },
   {
    "id": "locked-doubles",
@@ -1016,10 +1016,15 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/two-surveys.md",
-   "d": "2026-12-31"
+   "d": "2027-01-01"
   }
  ],
  "news": [
+  {
+   "d": "2027-01-01 13:06",
+   "id": "two-surveys",
+   "t": "The same test on 856,705 galaxies found 108 where Sloan read one spectral line as another and filed the galaxy at the wrong distance; the galaxies' own colours back DESI 54 to 2."
+  },
   {
    "d": "2026-12-31 23:01",
    "id": "two-surveys",
@@ -1074,11 +1079,6 @@
    "d": "2026-12-31 11:13",
    "id": "hot-company",
    "t": "Ordinary colours back the hidden partners too: 33 of 47 pairs ask for a cool star, but only 6 of 36 random hot stars. And 15 more known stripped stars are tested"
-  },
-  {
-   "d": "2026-12-31 09:09",
-   "id": "hot-company",
-   "t": "54 more stripped stars with a hidden partner, 65 in all. And for 112 of them I could check whether the cool star next to it did the stripping: in ten it stands too far away"
   }
  ]
 }
