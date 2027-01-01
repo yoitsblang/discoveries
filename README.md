@@ -5,6 +5,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | Find | In one line | How sure |
 |---|---|---|
 | [Over 2,000 open medical trials that a search near home can't see](finds/hidden-trials.md) | The US government's trial list puts hospitals in Rome, Milan, Munich and other cities in the wrong place. People looking near home miss trials that are open right now. | Solid |
+| [A million quasars checked: 651 are in the wrong place](finds/million-quasars.md) | I compared the largest hand-kept list of quasars with two big sky surveys. Nearly all of it holds up. 651 distances are wrong, and 21,561 maybes are now real quasars. | Solid |
 | [Exploding stars with a secret companion](finds/exploding-company.md) | A dead star that keeps flaring up is supposed to have one partner. In eleven of them I see another star right beside the pair, and in several of them it hides in the same dot of light. | Strong |
 | [A hidden third star next to a white dwarf](finds/third-star.md) | Other astronomers had just found that this dot of light is a white dwarf heating a red dwarf beside it. I found that a third star sits in the same dot. | Strong |
 | [Only one of Gaia's quiet black holes has a third star close by](finds/black-hole-company.md) | I checked 113 black hole systems and candidates for a hidden third star. BH42 has one, which was already known. The others show none. | Strong |
@@ -122,6 +123,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **1 January 2027:** New: a list of a million quasars checked against two big surveys. 651 distances are wrong, 21,561 maybes are real.
 - **1 January 2027:** New: over 2,000 open medical trials that a search near home can't see, because the hospital is in the wrong place on the map
 - **1 January 2027:** Corrected: one galaxy result from this afternoon was too strong. Sloan is wrong in 53 galaxies, DESI in 4, and 48 are open.
 - **1 January 2027:** The same test on 760,729 galaxies found 105 that sit at two distances because one oxygen line can pass for hydrogen. (Corrected: the first version said 108, all of them Sloan's mistake.)

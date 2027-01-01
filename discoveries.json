@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 16:40",
+ "updated": "2027-01-01 18:24",
  "finds": [
   {
    "id": "hidden-trials",
@@ -8,6 +8,15 @@
    "s": 3,
    "a": "Safety",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hidden-trials.md",
+   "d": "2027-01-01"
+  },
+  {
+   "id": "million-quasars",
+   "t": "A million quasars checked: 651 are in the wrong place",
+   "l": "I compared the largest hand-kept list of quasars with two big sky surveys. Nearly all of it holds up. 651 distances are wrong, and 21,561 maybes are now real quasars.",
+   "s": 3,
+   "a": "Space",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/million-quasars.md",
    "d": "2027-01-01"
   },
   {
@@ -1030,6 +1039,11 @@
  ],
  "news": [
   {
+   "d": "2027-01-01 18:24",
+   "id": "million-quasars",
+   "t": "New: a list of a million quasars checked against two big surveys. 651 distances are wrong, 21,561 maybes are real."
+  },
+  {
    "d": "2027-01-01 16:40",
    "id": "hidden-trials",
    "t": "New: over 2,000 open medical trials that a search near home can't see, because the hospital is in the wrong place on the map"
@@ -1083,11 +1097,6 @@
    "d": "2026-12-31 15:30",
    "id": "nova-film",
    "t": "Corrected: the early size of Nova Delphini fits the line after all. I had measured a growing ring as if it stood still"
-  },
-  {
-   "d": "2026-12-31 14:25",
-   "id": "black-hole-company",
-   "t": "The seven brightest black hole systems are now tested with made-up stars too: 21 of 21 found, and still no third star"
   }
  ]
 }
