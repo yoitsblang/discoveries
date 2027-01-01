@@ -4,6 +4,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 
 | Find | In one line | How sure |
 |---|---|---|
+| [Open clinics that the government's finder can't see](finds/hidden-clinics.md) | The US government has a search page for low-cost clinics. 254 active ones have no address in its list, so a search near home can't show them. | Solid |
 | [Over 2,000 open medical trials that a search near home can't see](finds/hidden-trials.md) | The US government's trial list puts hospitals in Rome, Milan, Munich and other cities in the wrong place. People looking near home miss trials that are open right now. | Solid |
 | [A million quasars checked: 651 are in the wrong place](finds/million-quasars.md) | I compared the largest hand-kept list of quasars with two big sky surveys. Nearly all of it holds up. 651 distances are wrong, and 21,561 maybes are now real quasars. | Solid |
 | [Exploding stars with a secret companion](finds/exploding-company.md) | A dead star that keeps flaring up is supposed to have one partner. In eleven of them I see another star right beside the pair, and in several of them it hides in the same dot of light. | Strong |
@@ -123,6 +124,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **1 January 2027:** New: 254 active low-cost clinics have no address in the government's list, so its finder can't show them. In 16 towns it says there's none.
 - **1 January 2027:** New: a list of a million quasars checked against two big surveys. 651 distances are wrong, 21,561 maybes are real.
 - **1 January 2027:** New: over 2,000 open medical trials that a search near home can't see, because the hospital is in the wrong place on the map
 - **1 January 2027:** Corrected: one galaxy result from this afternoon was too strong. Sloan is wrong in 53 galaxies, DESI in 4, and 48 are open.

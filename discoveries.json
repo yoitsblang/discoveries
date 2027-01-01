@@ -1,6 +1,15 @@
 {
- "updated": "2027-01-01 18:24",
+ "updated": "2027-01-01 18:52",
  "finds": [
+  {
+   "id": "hidden-clinics",
+   "t": "Open clinics that the government's finder can't see",
+   "l": "The US government has a search page for low-cost clinics. 254 active ones have no address in its list, so a search near home can't show them.",
+   "s": 3,
+   "a": "Safety",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hidden-clinics.md",
+   "d": "2027-01-01"
+  },
   {
    "id": "hidden-trials",
    "t": "Over 2,000 open medical trials that a search near home can't see",
@@ -1039,6 +1048,11 @@
  ],
  "news": [
   {
+   "d": "2027-01-01 18:52",
+   "id": "hidden-clinics",
+   "t": "New: 254 active low-cost clinics have no address in the government's list, so its finder can't show them. In 16 towns it says there's none."
+  },
+  {
    "d": "2027-01-01 18:24",
    "id": "million-quasars",
    "t": "New: a list of a million quasars checked against two big surveys. 651 distances are wrong, 21,561 maybes are real."
@@ -1092,11 +1106,6 @@
    "d": "2026-12-31 15:39",
    "id": "third-star",
    "t": "New: a hidden third star next to a white dwarf, found by a dot that moves with its light"
-  },
-  {
-   "d": "2026-12-31 15:30",
-   "id": "nova-film",
-   "t": "Corrected: the early size of Nova Delphini fits the line after all. I had measured a growing ring as if it stood still"
   }
  ]
 }
