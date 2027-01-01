@@ -121,7 +121,8 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
-- **1 January 2027:** The same test on 856,705 galaxies found 108 where Sloan read one spectral line as another and filed the galaxy at the wrong distance; the galaxies' own colours back DESI 54 to 2.
+- **1 January 2027:** Corrected: one galaxy result from this afternoon was too strong. Sloan is wrong in 53 galaxies, DESI in 4, and 48 are open.
+- **1 January 2027:** The same test on 760,729 galaxies found 105 that sit at two distances because one oxygen line can pass for hydrogen. (Corrected: the first version said 108, all of them Sloan's mistake.)
 - **31 December 2026:** When two big surveys agree, they are right: a third telescope backs them 104 of 105 times
 - **31 December 2026:** Hubble pictures back up three of our quasar pairs
 - **31 December 2026:** We found the galaxy that makes one quasar look like two, in old pictures from Hawaii

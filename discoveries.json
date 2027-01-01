@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 13:06",
+ "updated": "2027-01-01 13:27",
  "finds": [
   {
    "id": "exploding-company",
@@ -1021,9 +1021,14 @@
  ],
  "news": [
   {
+   "d": "2027-01-01 13:27",
+   "id": "two-surveys",
+   "t": "Corrected: one galaxy result from this afternoon was too strong. Sloan is wrong in 53 galaxies, DESI in 4, and 48 are open."
+  },
+  {
    "d": "2027-01-01 13:06",
    "id": "two-surveys",
-   "t": "The same test on 856,705 galaxies found 108 where Sloan read one spectral line as another and filed the galaxy at the wrong distance; the galaxies' own colours back DESI 54 to 2."
+   "t": "The same test on 760,729 galaxies found 105 that sit at two distances because one oxygen line can pass for hydrogen. (Corrected: the first version said 108, all of them Sloan's mistake.)"
   },
   {
    "d": "2026-12-31 23:01",
@@ -1074,11 +1079,6 @@
    "d": "2026-12-31 13:58",
    "id": "black-hole-company",
    "t": "I checked 113 of Gaia's quiet black hole systems and candidates for a third star close by. Only BH42 has one, and that was known"
-  },
-  {
-   "d": "2026-12-31 11:13",
-   "id": "hot-company",
-   "t": "Ordinary colours back the hidden partners too: 33 of 47 pairs ask for a cool star, but only 6 of 36 random hot stars. And 15 more known stripped stars are tested"
   }
  ]
 }
