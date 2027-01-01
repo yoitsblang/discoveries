@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 22:42",
+ "updated": "2026-12-31 23:01",
  "finds": [
   {
    "id": "exploding-company",
@@ -1016,10 +1016,15 @@
    "s": 3,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/two-surveys.md",
-   "d": "2026-12-30"
+   "d": "2026-12-31"
   }
  ],
  "news": [
+  {
+   "d": "2026-12-31 23:01",
+   "id": "two-surveys",
+   "t": "When two big surveys agree, they are right: a third telescope backs them 104 of 105 times"
+  },
   {
    "d": "2026-12-31 22:42",
    "id": "twin-quasars",
@@ -1074,11 +1079,6 @@
    "d": "2026-12-31 09:09",
    "id": "hot-company",
    "t": "54 more stripped stars with a hidden partner, 65 in all. And for 112 of them I could check whether the cool star next to it did the stripping: in ten it stands too far away"
-  },
-  {
-   "d": "2026-12-31 08:31",
-   "id": "hot-company",
-   "t": "Someone else's program confirms all my hot star pairs. There are eleven now, and in at least four of them the two stars travel together"
   }
  ]
 }

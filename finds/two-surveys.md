@@ -36,6 +36,8 @@ And one thing we got wrong in public, for about an hour and a half this afternoo
 
 One more result: the picture rule, the one with the measured error rate of 0.074 percent, turned on these self-clashes. We wrote the rule, the thresholds and the pass mark down before fetching a single image, and the pass mark was five. Of the 1,246 self-clashes only 58 fall in the range where the rule was tested. Of those, three have no object in the imaging, forty are not resolved, ten are resolved but too faint. Five are decided, which is exactly the pass mark, so we report it as weak and claim no rate from it. All five are the same mistake: hydrogen alpha, the strongest line in a nearby galaxy, read as an ultraviolet line. The clearest is a big bright elliptical galaxy, magnitude 16.2, that Sloan measured twice and recorded at 0.0581 and at 4.7232, both marked clean. Sloan prints the right one.
 
+And when the two surveys agree, can both be wrong? We asked a third telescope that sees in the infrared, for 210 bright quasars. It gave a clear answer for 105 of them. 104 times it backs the surveys, and the last one is a near miss.
+
 ## Why it matters
 
 - These are not obscure objects. They are in the public catalogues people build samples from, and a wrong distance on a quasar moves it by billions of light-years.
@@ -59,6 +61,7 @@ One more result: the picture rule, the one with the measured error rate of 0.074
 - Sloan's repeats are found by object identifier and DESI's by identical coordinates, which is the one way the two halves of the self-test are not identical. It was written down before the test ran.
 - The duplicate good-row flag is the one served by SPARCL. We did not read DESI's own catalogue files, so we cannot say the survey's own column behaves the same way. That is exactly what we asked the service.
 - Five decided objects is the bar and not a comfortable margin. Two of the five are only just over the resolved threshold and one sits on a bright star's bleed trail. All three facts are on the page and visible in the picture.
+- For the other 105 of those 210 quasars the third telescope couldn't see the line well enough. A shared mistake could still hide there, or among fainter quasars.
 
 ## What comes next
 
@@ -107,6 +110,14 @@ One more result: the picture rule, the one with the measured error rate of 0.074
 | Their middle disagreement in (1+z) | 0.66, worst 3.33 |
 | Self-clashes the picture rule can reach | 58 of 1,246 |
 | Of those, decided | 5 (the pass mark set in advance was 5) |
+
+## The third witness
+
+Here the two surveys agree, but the Gaia satellite was sure of another value (orange). The infrared telescope SPHEREx (blue) sides with the surveys all 69 times it could tell.
+
+![Data: SDSS, DESI, ESA Gaia DR4, NASA SPHEREx. Chart: this project.](../img/third_witness.jpg)
+
+*Data: SDSS, DESI, ESA Gaia DR4, NASA SPHEREx. Chart: this project.*
 
 ## The question we started with, and got wrong
 
@@ -185,5 +196,6 @@ The lesson: always name the data release when asking this service.
 - [The full page, list and code](https://github.com/yoitsblang/missed-explosions/blob/main/two_surveys/README.md)
 - [The 2,675 disagreements, as a table](https://github.com/yoitsblang/missed-explosions/blob/main/two_surveys/data/disagree_list.csv)
 - [The quasar distances work this grew out of](https://github.com/yoitsblang/missed-explosions/blob/main/quasar_distances/README.md)
+- [The third witness: page and table](https://github.com/yoitsblang/missed-explosions/blob/main/surveys_agree/README.md)
 
 [All finds](../README.md)
