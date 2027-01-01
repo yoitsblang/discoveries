@@ -16,6 +16,8 @@ The Gaia satellite watched such pairs from 2014 to 2020. In 11 of them the two d
 
 One of them, J0131+3624, I found on no list. If it is one quasar, a galaxy must stand in front. So we looked at old pictures of a telescope in Hawaii, took the two dots away in the computer, and there it was: a fuzzy red galaxy right between them.
 
+Then the Hubble telescope's pictures put us to the test. In two pairs we had called one quasar, Hubble shows the galaxy in between. And one pair we leaned to call two, J1449-2025, looks like two galaxies crashing into each other, each with its own feeding black hole.
+
 ## Why it matters
 
 - Such lenses weigh galaxies, including the dark matter in them, and help to measure how fast the universe grows.
@@ -25,6 +27,7 @@ One of them, J0131+3624, I found on no list. If it is one quasar, a galaxy must 
 
 - The idea is not ours alone. Gaia's own team and Varun Mathur published versions of it this same month, before us. New here are the measured leak and some of the pairs.
 - J0131+3624 is a strong candidate, not proven. Somebody has to take a spectrum of each dot. The galaxy also stands a bit closer to the brighter dot than the simplest lens would have it. And one long list of known lenses could not be read by our program.
+- J1449-2025 is judged by eye and from a weak hint in the flicker, so it is likely, not proven. Two more pairs stay open in Hubble's pictures, and in one pair Hubble shows a galaxy where our flicker could not tell.
 
 ## What comes next
 
@@ -40,6 +43,15 @@ One of them, J0131+3624, I found on no list. If it is one quasar, a galaxy must 
 | Can't tell | 54 |
 | Known lenses among the best matches | 6 of 6 in the saved lens list are real |
 | The galaxy in J0131+3624 | about 7% of the near-infrared light |
+| Distance between the two black holes in J1449-2025 | about 26,000 light-years |
+
+## What Hubble saw
+
+Two pairs with the lens galaxy between the dots, and one pair that is two colliding galaxies. I wrote down what to expect before I opened the pictures.
+
+![Pictures: NASA/ESA Hubble Space Telescope, programs led by C. Lemon and Y. Shen. Chart: this project.](../img/twin_hubble.jpg)
+
+*Pictures: NASA/ESA Hubble Space Telescope, programs led by C. Lemon and Y. Shen. Chart: this project.*
 
 ## The galaxy in between
 

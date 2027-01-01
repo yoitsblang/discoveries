@@ -121,6 +121,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **31 December 2026:** Hubble pictures back up three of our quasar pairs
 - **31 December 2026:** We found the galaxy that makes one quasar look like two, in old pictures from Hawaii
 - **31 December 2026:** 11 pairs of bright dots are really one quasar seen twice: both dots flicker in step
 - **31 December 2026:** Slow asteroids: a second, separate test agrees, and the number is now about 10%

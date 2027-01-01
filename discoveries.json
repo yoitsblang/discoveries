@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 22:24",
+ "updated": "2026-12-31 22:42",
  "finds": [
   {
    "id": "exploding-company",
@@ -1021,6 +1021,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-31 22:42",
+   "id": "twin-quasars",
+   "t": "Hubble pictures back up three of our quasar pairs"
+  },
+  {
    "d": "2026-12-31 22:24",
    "id": "twin-quasars",
    "t": "We found the galaxy that makes one quasar look like two, in old pictures from Hawaii"
@@ -1074,11 +1079,6 @@
    "d": "2026-12-31 08:31",
    "id": "hot-company",
    "t": "Someone else's program confirms all my hot star pairs. There are eleven now, and in at least four of them the two stars travel together"
-  },
-  {
-   "d": "2026-12-31 08:00",
-   "id": "jet-slide",
-   "t": "A black hole whose flares seem to happen out in its jet (strong candidate)"
   }
  ]
 }
