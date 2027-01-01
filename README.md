@@ -82,7 +82,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [New timetables for 50 planets](finds/planet-clocks.md) | If you want to watch a planet cross its star, you need to know when. Many public timetables have run off by now. | Solid |
 | [46 asteroids that look like pairs](finds/locked-doubles.md) | They are in every catalog as single rocks. Each one looks like two, circling face to face and hiding each other twice per turn. | Strong |
 | [Asteroids that seem to have a hidden moon](finds/hidden-moons.md) | 40 asteroids wobble in a neat little circle, the way they would if a moon was pulling on them. 21 of them are on no list I could find. | Strong |
-| [Slow asteroids are listed too big](finds/asteroid-sizes.md) | I built a ruler out of light to measure asteroids. It shows that slowly spinning ones are listed 11 to 15% too big in some of the lists everybody uses. | Strong |
+| [Slow asteroids are listed too big](finds/asteroid-sizes.md) | I built a ruler out of light to measure asteroids. It shows that slowly spinning ones are listed about 10% too big in some of the lists everybody uses. | Strong |
 | [A famous sky survey sent in the wrong time for three years](finds/telescope-clocks.md) | The ZTF telescope in California reported its asteroid positions about 15 seconds too early from 2017 to 2020. I found it by using the asteroids themselves as a clock. | Solid |
 | [No crowd of hidden comets](finds/dark-comets.md) | Some rocks near Earth are secretly comets. I checked the paths of 150,017 asteroids farther out for the same thing. At most 1 in 18,000 can be like the big ones we know. | Strong |
 | [A smashed asteroid: are the pieces still flying apart?](finds/family-spread.md) | Corrected. I said this was seen and gave an age of 175 million years. A tougher check found two problems, so I took that back. The pattern is real, but the cause is open. | Still testing |
@@ -120,6 +120,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **31 December 2026:** Slow asteroids: a second, separate test agrees, and the number is now about 10%
 - **31 December 2026:** New: eleven flaring dead stars with another star right beside them, and the nova of 1855 is two stars
 - **31 December 2026:** New: a hidden third star next to a white dwarf, found by a dot that moves with its light
 - **31 December 2026:** Corrected: the early size of Nova Delphini fits the line after all. I had measured a growing ring as if it stood still

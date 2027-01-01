@@ -1,6 +1,6 @@
 # Slow asteroids are listed too big
 
-**I built a ruler out of light to measure asteroids. It shows that slowly spinning ones are listed 11 to 15% too big in some of the lists everybody uses.**
+**I built a ruler out of light to measure asteroids. It shows that slowly spinning ones are listed about 10% too big in some of the lists everybody uses.**
 
 *Space. Strong: one proof is still missing.*
 
@@ -12,9 +12,11 @@ There's another way. The sunny side of an asteroid is brighter than the rest, so
 
 The ruler agrees with the lists to about 10%. Then I looked at asteroids that turn slowly. The Sun bakes one side for longer, so that side gets hotter than the usual heat rule expects, and the rock looks bigger than it is.
 
-That is what came out. In lists where the heat rule was fixed, slow spinners are 11 to 15% too big. That's a third to a half too much volume. In lists where the rule was fitted, they're about right.
+That is what came out. In lists where the heat rule was fixed, slow spinners are about 10% too big. That's about a third too much volume. In lists where the rule was fitted, they're about right.
 
 I also left Gaia out completely and compared the published lists with each other. Same answer.
+
+On New Year's Eve I tested it again in a separate way: with the width of Gaia's images instead of the position of the light. Same answer, about 10%.
 
 ## Why it matters
 
@@ -24,6 +26,7 @@ I also left Gaia out completely and compared the published lists with each other
 
 ## What is not proven
 
+- The first version said 11 to 15%. It used Gaia's own spin periods, and many of the long ones are wrong. With better periods it's about 10%.
 - The idea that slow spinners look too hot is old. New is the independent check and how big the error is.
 - The ruler itself is only good to about 10%, and it is meant for groups. For one asteroid it's rough.
 - Most asteroids show about 10% less offset than a smooth ball should. I can't explain that yet.
