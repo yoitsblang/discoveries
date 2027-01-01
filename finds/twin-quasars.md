@@ -1,6 +1,6 @@
 # Twins or one and the same?
 
-**Two bright dots side by side can be two quasars, or one quasar seen twice. In 11 pairs both dots flicker together, so it is one.**
+**Two bright dots side by side can be two quasars, or one quasar seen twice. In 11 pairs both dots flicker together, so it is one. In one of them I also found the galaxy that bends the light.**
 
 *Space. Strong: one proof is still missing.*
 
@@ -12,7 +12,9 @@ Either there really are two, or a galaxy in front bends the light like a lens an
 
 But quasars flicker, each in its own way. If both dots get brighter and fainter together for five years, it is one quasar.
 
-The Gaia satellite watched such pairs from 2014 to 2020. In 11 of them the two dots flicker almost exactly alike. Two of the 11 had been left undecided by people who took their spectra. One, J0131+3624, I found on no list.
+The Gaia satellite watched such pairs from 2014 to 2020. In 11 of them the two dots flicker almost exactly alike. Two of the 11 had been left undecided by people who took their spectra.
+
+One of them, J0131+3624, I found on no list. If it is one quasar, a galaxy must stand in front. So we looked at old pictures of a telescope in Hawaii, took the two dots away in the computer, and there it was: a fuzzy red galaxy right between them.
 
 ## Why it matters
 
@@ -22,11 +24,11 @@ The Gaia satellite watched such pairs from 2014 to 2020. In 11 of them the two d
 ## What is not proven
 
 - The idea is not ours alone. Gaia's own team and Varun Mathur published versions of it this same month, before us. New here are the measured leak and some of the pairs.
-- Proof would be a picture of the galaxy in front, or two matching spectra. J0131+3624 is a candidate until then.
+- J0131+3624 is a strong candidate, not proven. Somebody has to take a spectrum of each dot. The galaxy also stands a bit closer to the brighter dot than the simplest lens would have it. And one long list of known lenses could not be read by our program.
 
 ## What comes next
 
-- Look for the galaxy in front of J0131+3624 in sharper pictures.
+- A spectrum of both dots of J0131+3624 from a big telescope.
 
 ## The numbers
 
@@ -37,6 +39,15 @@ The Gaia satellite watched such pairs from 2014 to 2020. In 11 of them the two d
 | One quasar, likely | 4 |
 | Can't tell | 54 |
 | Known lenses among the best matches | 6 of 6 in the saved lens list are real |
+| The galaxy in J0131+3624 | about 7% of the near-infrared light |
+
+## The galaxy in between
+
+Top row in near-infrared light, bottom row in green. On the right the two dots are taken away. The red galaxy stays behind in infrared and is missing in green.
+
+![Pictures: Canada-France-Hawaii Telescope, 2009 and 2010. Chart: this project.](../img/twin_galaxy.jpg)
+
+*Pictures: Canada-France-Hawaii Telescope, 2009 and 2010. Chart: this project.*
 
 ## The flicker
 

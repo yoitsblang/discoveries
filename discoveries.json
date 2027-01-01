@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 22:05",
+ "updated": "2026-12-31 22:24",
  "finds": [
   {
    "id": "exploding-company",
@@ -292,7 +292,7 @@
   {
    "id": "twin-quasars",
    "t": "Twins or one and the same?",
-   "l": "Two bright dots side by side can be two quasars, or one quasar seen twice. In 11 pairs both dots flicker together, so it is one.",
+   "l": "Two bright dots side by side can be two quasars, or one quasar seen twice. In 11 pairs both dots flicker together, so it is one. In one of them I also found the galaxy that bends the light.",
    "s": 2,
    "a": "Space",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/twin-quasars.md",
@@ -1021,6 +1021,11 @@
  ],
  "news": [
   {
+   "d": "2026-12-31 22:24",
+   "id": "twin-quasars",
+   "t": "We found the galaxy that makes one quasar look like two, in old pictures from Hawaii"
+  },
+  {
    "d": "2026-12-31 22:05",
    "id": "twin-quasars",
    "t": "11 pairs of bright dots are really one quasar seen twice: both dots flicker in step"
@@ -1074,11 +1079,6 @@
    "d": "2026-12-31 08:00",
    "id": "jet-slide",
    "t": "A black hole whose flares seem to happen out in its jet (strong candidate)"
-  },
-  {
-   "d": "2026-12-31 07:55",
-   "id": "jet-slide",
-   "t": "The flicker of a black hole tells where its dot should sit, checked with radio telescopes"
   }
  ]
 }

@@ -36,7 +36,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 | [A dying star, listed as a newborn](finds/misfiled-nebula.md) | Since 1994 it has been in the lists as a young star. It looks like the glowing cloud of a dying one, about 30,000 light-years away. | Strong |
 | [We weighed 25 galaxies: two thirds is dark](finds/weighed-galaxies.md) | Galaxies that bend light can be weighed. In 25 of them, whose distance nobody had, about two thirds of the weight in the middle is not stars. It is dark matter. | Solid |
 | [The missing number for five cosmic clocks](finds/lens-clocks.md) | Some galaxies bend a quasar's light so that it arrives twice, months apart. That works like a clock for the universe. For five of them nobody had the galaxy's distance. Now there is one. | Strong |
-| [Twins or one and the same?](finds/twin-quasars.md) | Two bright dots side by side can be two quasars, or one quasar seen twice. In 11 pairs both dots flicker together, so it is one. | Strong |
+| [Twins or one and the same?](finds/twin-quasars.md) | Two bright dots side by side can be two quasars, or one quasar seen twice. In 11 pairs both dots flicker together, so it is one. In one of them I also found the galaxy that bends the light. | Strong |
 | [One quasar, seen twice](finds/quasar-twice.md) | A galaxy bends the light of a quasar behind it, and we see the quasar two times. The galaxy's light traveled 2.7 billion years, the quasar's 9.1 billion. | Strong |
 | [Is there a crack in space? None found](finds/cosmic-strings.md) | Some theories say the Big Bang left hair-thin cracks in space. Every galaxy behind one would be seen twice. We checked 1.37 million pairs of twins. No crack. | Solid |
 | [Does the universe prefer left or right? No](finds/left-or-right.md) | Somebody counted that more galaxies turn clockwise than the other way. We counted 56,198 spirals in the first pictures of the Euclid telescope: 28,128 one way, 28,070 the other. | Solid |
@@ -121,6 +121,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **31 December 2026:** We found the galaxy that makes one quasar look like two, in old pictures from Hawaii
 - **31 December 2026:** 11 pairs of bright dots are really one quasar seen twice: both dots flicker in step
 - **31 December 2026:** Slow asteroids: a second, separate test agrees, and the number is now about 10%
 - **31 December 2026:** New: eleven flaring dead stars with another star right beside them, and the nova of 1855 is two stars
