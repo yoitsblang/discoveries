@@ -124,6 +124,7 @@ New finds in space and in nature, each explained twice: in plain words and in de
 **Solid:** two separate ways of checking agree. **Strong:** one proof is still missing. **Still testing:** the checks are still running.
 
 ## News
+- **1 January 2027:** The agency behind the clinic finder was told about the missing addresses
 - **1 January 2027:** New: 254 active low-cost clinics have no address in the government's list, so its finder can't show them. In 16 towns it says there's none.
 - **1 January 2027:** New: a list of a million quasars checked against two big surveys. 651 distances are wrong, 21,561 maybes are real.
 - **1 January 2027:** New: over 2,000 open medical trials that a search near home can't see, because the hospital is in the wrong place on the map

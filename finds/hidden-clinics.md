@@ -28,7 +28,7 @@ I picked 25 of these clinics at random and looked them up. 20 are open, none was
 
 ## What comes next
 
-- Tell the agency, if you say yes.
+- See if the agency answers or fixes it, and count again.
 
 ## The numbers
 

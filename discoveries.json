@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 18:52",
+ "updated": "2027-01-01 19:17",
  "finds": [
   {
    "id": "hidden-clinics",
@@ -1048,6 +1048,11 @@
  ],
  "news": [
   {
+   "d": "2027-01-01 19:17",
+   "id": "hidden-clinics",
+   "t": "The agency behind the clinic finder was told about the missing addresses"
+  },
+  {
    "d": "2027-01-01 18:52",
    "id": "hidden-clinics",
    "t": "New: 254 active low-cost clinics have no address in the government's list, so its finder can't show them. In 16 towns it says there's none."
@@ -1101,11 +1106,6 @@
    "d": "2026-12-31 17:31",
    "id": "exploding-company",
    "t": "New: eleven flaring dead stars with another star right beside them, and the nova of 1855 is two stars"
-  },
-  {
-   "d": "2026-12-31 15:39",
-   "id": "third-star",
-   "t": "New: a hidden third star next to a white dwarf, found by a dot that moves with its light"
   }
  ]
 }
