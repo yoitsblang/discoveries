@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 19:17",
+ "updated": "2027-01-01 20:26",
  "finds": [
   {
    "id": "hidden-clinics",
@@ -8,6 +8,15 @@
    "s": 3,
    "a": "Safety",
    "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/hidden-clinics.md",
+   "d": "2027-01-01"
+  },
+  {
+   "id": "missing-towers",
+   "t": "44 tall towers missing from the pilots' obstacle list",
+   "l": "The government keeps a list of tall things a plane could hit. 44 radio towers over 200 feet aren't on it, and aerial pictures show them standing.",
+   "s": 2,
+   "a": "Safety",
+   "u": "https://github.com/yoitsblang/discoveries/blob/main/finds/missing-towers.md",
    "d": "2027-01-01"
   },
   {
@@ -1048,6 +1057,11 @@
  ],
  "news": [
   {
+   "d": "2027-01-01 20:26",
+   "id": "missing-towers",
+   "t": "44 radio towers over 200 feet are missing from the FAA's obstacle list. Their shadows show them standing."
+  },
+  {
    "d": "2027-01-01 19:17",
    "id": "hidden-clinics",
    "t": "The agency behind the clinic finder was told about the missing addresses"
@@ -1101,11 +1115,6 @@
    "d": "2026-12-31 20:34",
    "id": "asteroid-sizes",
    "t": "Slow asteroids: a second, separate test agrees, and the number is now about 10%"
-  },
-  {
-   "d": "2026-12-31 17:31",
-   "id": "exploding-company",
-   "t": "New: eleven flaring dead stars with another star right beside them, and the nova of 1855 is two stars"
   }
  ]
 }
